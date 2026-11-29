@@ -110,7 +110,7 @@ const Tda = () => {
     return {
       date: value[INFO][DATE],
       event: value[INFO][NAME],
-      location: `${value[INFO][CITY]}, ${getCountryName(value[INFO][COUNTRY])}`,
+      location: value[INFO][COUNTRY] ? `${value[INFO][CITY]}, ${getCountryName(value[INFO][COUNTRY])}`: "Online",
       matches: matches,
       avgMatchGw: matches ? Math.round((value[INFO][TOTAL_GW] / matches) * 10) / 10 : null,
       avgMatchVp: matches ? Math.round((value[INFO][TOTAL_VP] / matches) * 10) / 10 : null,
