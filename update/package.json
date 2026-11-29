@@ -1,8 +1,7 @@
 {
   "type": "module",
   "dependencies": {
-    "@biomejs/biome": "^2.3.5",
-    "pickleparser": "^0.2.1",
-    "sqlite3": "^5.1.7"
+    "@biomejs/biome": "^2.6.9",
+    "pickleparser": "^0.2.1"
   }
 }
