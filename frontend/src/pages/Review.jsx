@@ -1,6 +1,5 @@
 import { useEffect, useState } from "react";
 import { useLoaderData, useLocation, useNavigate, useParams } from "react-router";
-import { useImmer } from "use-immer";
 import { useSnapshot } from "valtio";
 import {
   ButtonFloatClose,
@@ -50,8 +49,8 @@ const Review = () => {
   const { hash } = useLocation();
   const loaderData = useLoaderData();
 
-  const [deckFrom, setDeckFrom] = useImmer();
-  const [deckTo, setDeckTo] = useImmer();
+  const [deckFrom, setDeckFrom] = useState();
+  const [deckTo, setDeckTo] = useState();
   const [error, setError] = useState(false);
   const [isFoldedDescription, setIsFoldedDescription] = useState(true);
   const [urlDiff, setUrlDiff] = useState();
@@ -127,12 +126,16 @@ const Review = () => {
     if (count >= 0) {
       const cardSrc = card[ID] > 200000 ? CRYPT : LIBRARY;
 
-      setDeckFrom((draft) => {
-        draft[cardSrc][card[ID]] = {
-          c: card,
-          q: count,
-        };
-      });
+      setDeckFrom((prevState) => ({
+        ...prevState,
+        [cardSrc]: {
+          ...prevState[cardSrc],
+          [card[ID]]: {
+            c: card,
+            q: count,
+          },
+        },
+      }))
     }
   };
 
@@ -166,10 +169,11 @@ const Review = () => {
           [LIBRARY]: deckFrom[LIBRARY],
         }) !== JSON.stringify(deckWithHash)
       ) {
-        setDeckFrom((draft) => {
-          draft[CRYPT] = deckWithHash[CRYPT];
-          draft[LIBRARY] = deckWithHash[LIBRARY];
-        });
+        setDeckFrom((prevState) => ({
+          ...prevState,
+          [CRYPT]: deckWithHash[CRYPT],
+          [LIBRARY]: deckWithHash[LIBRARY],
+        }));
       }
     }
   }, [deckTo]);

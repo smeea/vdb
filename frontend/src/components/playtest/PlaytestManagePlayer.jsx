@@ -1,25 +1,27 @@
+import { useState } from "react";
 import { twMerge } from "tailwind-merge";
-import { useImmer } from "use-immer";
 import { PlaytestLanguageSelectShort, Toggle, Tr } from "@/components";
 import { ENABLED, LANG } from "@/constants";
 import { playtestServices } from "@/services";
 
 const PlaytestManagePlayer = ({ value }) => {
   const { username, lang, liaison, timestamp, added_by, added_date, is_admin, reports } = value;
-  const [state, setState] = useImmer({ [ENABLED]: true, [LANG]: lang });
+  const [state, setState] = useState({ [ENABLED]: true, [LANG]: lang });
 
   const toggleOnOff = () => {
     playtestServices.changePlaytester(username, ENABLED, !state[ENABLED]);
-    setState((draft) => {
-      draft[ENABLED] = !draft[ENABLED];
-    });
+    setState(prevState => ({
+      ...prevState,
+      [ENABLED]: !prevState[ENABLED]
+    }));
   };
 
   const changeLang = (e) => {
     playtestServices.changePlaytester(username, LANG, e.value);
-    setState((draft) => {
-      draft[LANG] = e.value;
-    });
+    setState((prevState) => ({
+      ...prevState,
+      [LANG]: e.value,
+    }));
   };
 
   return (

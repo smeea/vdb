@@ -1,5 +1,4 @@
 import { useState } from "react";
-import { useImmer } from "use-immer";
 import { Button, DeckProxyCrypt, DeckProxyLibrary, FlexGapped, Modal } from "@/components";
 import { CRYPT, HARD, ID, INVENTORY_TYPE, LIBRARY, PRINT, SET, SOFT } from "@/constants";
 import { inventoryStore, useApp, usedStore } from "@/context";
@@ -23,7 +22,7 @@ const DeckProxySelectModal = ({ deck, setShow }) => {
     setShowFloatingButtons(true);
   };
 
-  const [proxySelected, setProxySelected] = useImmer(() => {
+  const [proxySelected, setProxySelected] = useState(() => {
     const cards = {};
     Object.keys(deck[CRYPT]).forEach((cardid) => {
       cards[cardid] = {
@@ -46,10 +45,20 @@ const DeckProxySelectModal = ({ deck, setShow }) => {
   const [toggleState, setToggleState] = useState(false);
 
   const handleToggleSelect = () => {
-    setProxySelected((draft) => {
-      Object.keys(draft).forEach((cardid) => {
-        draft[cardid][PRINT] = !toggleState;
+    setProxySelected((prevState) => {
+      const newState = {};
+
+      Object.keys(prevState).forEach((cardid) => {
+        newState[cardid] = {
+          ...prevState[cardid],
+          [cardid]: {
+            ...prevState[cardid],
+            [PRINT]: !toggleState,
+          },
+        };
       });
+
+      return newState
     });
 
     setToggleState(!toggleState);
@@ -108,23 +117,37 @@ const DeckProxySelectModal = ({ deck, setShow }) => {
 
   const handleProxySelector = (e) => {
     const { value, name } = e.currentTarget;
-    setProxySelected((draft) => {
-      draft[value][name] = !draft[value][name];
-    });
+    setProxySelected((prevState) => ({
+      ...prevState,
+      [value]: {
+        ...prevState[value],
+        [name]: !prevState[value][name],
+      },
+    }));
   };
 
   const handleSetSelector = (e) => {
     const { id, value } = e;
-    setProxySelected((draft) => {
-      draft[id][SET] = value;
-    });
+
+    setProxySelected((prevState) => ({
+      ...prevState,
+      [id]: {
+        ...prevState[id],
+        [SET]: value,
+      },
+    }));
   };
 
   const handleProxyCounter = (_, card, q) => {
     if (q >= 0) {
-      setProxySelected((draft) => {
-        draft[card[ID]].q = q;
-      });
+
+      setProxySelected((prevState) => ({
+        ...prevState,
+        [card[ID]]: {
+          ...prevState[card[ID]],
+          q: q,
+        },
+      }));
     }
   };
 

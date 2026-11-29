@@ -1,6 +1,5 @@
 import { getMany, set, setMany, update } from "idb-keyval";
 import { createContext, useEffect, useState } from "react";
-import { useImmer } from "use-immer";
 import { useSnapshot } from "valtio";
 import limitedV5 from "@/assets/data/limitedV5.json";
 import {
@@ -182,8 +181,8 @@ export const AppProvider = ({ children }) => {
     playtestServices.updateProfile(target, value);
   };
 
-  const [cryptCardBase, setCryptCardBase] = useImmer();
-  const [libraryCardBase, setLibraryCardBase] = useImmer();
+  const [cryptCardBase, setCryptCardBase] = useState();
+  const [libraryCardBase, setLibraryCardBase] = useState();
   const [nativeCrypt, setNativeCrypt] = useState();
   const [nativeLibrary, setNativeLibrary] = useState();
   const [localizedCrypt, setLocalizedCrypt] = useState();
@@ -413,12 +412,20 @@ export const AppProvider = ({ children }) => {
   }, [userData, cryptCardBase, libraryCardBase]);
 
   const changeBaseTextToLocalizedText = (setCardBase, localizedInfo, nativeInfo) => {
-    setCardBase((draft) => {
-      Object.keys(draft).forEach((k) => {
+    setCardBase((prevState) => {
+      const newState = {}
+
+      Object.keys(prevState).forEach((k) => {
         const newInfo = localizedInfo[k] ?? nativeInfo[k];
-        draft[k][NAME] = newInfo[NAME];
-        draft[k][TEXT] = newInfo[TEXT];
+
+        newState[k] = {
+          ...prevState[k],
+          [NAME]: newInfo[NAME],
+          [TEXT]: newInfo[TEXT],
+        }
       });
+
+      return newState
     });
   };
 

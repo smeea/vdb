@@ -1,4 +1,4 @@
-import { useImmer } from "use-immer";
+import { useState } from "react";
 import { CardSelect, DeckCardQuantity, Modal } from "@/components";
 import { ID } from "@/constants";
 import { deckCardChange, inventoryCardChange, useApp } from "@/context";
@@ -6,7 +6,7 @@ import { deckCardChange, inventoryCardChange, useApp } from "@/context";
 const DeckImportBadCardsModal = ({ deckid, badCards, setBadCards, inInventory }) => {
   const { cryptCardBase, libraryCardBase, isMobile } = useApp();
 
-  const [cards, setCards] = useImmer(
+  const [cards, setCards] = useState(
     badCards.map(() => ({
       c: null,
       q: null,
@@ -20,19 +20,15 @@ const DeckImportBadCardsModal = ({ deckid, badCards, setBadCards, inInventory })
       } else {
         deckCardChange(deckid, card, q);
       }
-      const idx = cards.findIndex((c) => c.c === card);
-      setCards((draft) => {
-        draft[idx].q = q;
-      });
+      const index = cards.findIndex((c) => c.c === card);
+      setCards((prevState) => prevState.map((i, idx) => (idx === index ? { ...i, q: q } : i)));
     }
   };
 
-  const handleSetCard = (v, idx) => {
+  const handleSetCard = (v, index) => {
     const card = v.value > 200000 ? cryptCardBase[v.value] : libraryCardBase[v.value];
 
-    setCards((draft) => {
-      draft[idx] = { c: card, q: 0 };
-    });
+    setCards((prevState) => prevState.map((i, idx) => (idx === index ? { c: card, q: 0 } : i)));
   };
 
   return (

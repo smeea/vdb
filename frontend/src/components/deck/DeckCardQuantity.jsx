@@ -34,16 +34,16 @@ const DeckCardQuantity = ({
     [WISHLIST]: wishlist,
   } = useSnapshot(inventoryStore);
   const inInventory =
-    (card[ID] > 200000 ? inventoryCrypt[card[ID]]?.q : inventoryLibrary[card[ID]]?.q) ?? 0;
+    (card?.[ID] > 200000 ? inventoryCrypt[card?.[ID]]?.q : inventoryLibrary[card?.[ID]]?.q) ?? 0;
   const softUsedMax =
-    getSoftMax(card[ID] > 200000 ? usedCrypt[SOFT][card[ID]] : usedLibrary[SOFT][card[ID]]) ?? 0;
+    getSoftMax(card?.[ID] > 200000 ? usedCrypt[SOFT][card?.[ID]] : usedLibrary[SOFT][card?.[ID]]) ?? 0;
   const hardUsedTotal =
-    getHardTotal(card[ID] > 200000 ? usedCrypt[HARD][card[ID]] : usedLibrary[HARD][card[ID]]) ?? 0;
+    getHardTotal(card?.[ID] > 200000 ? usedCrypt[HARD][card?.[ID]] : usedLibrary[HARD][card?.[ID]]) ?? 0;
 
-  const wishlistLogic = wishlist?.[card[ID]]?.[LOGIC];
+  const wishlistLogic = wishlist?.[card?.[ID]]?.[LOGIC];
   const surplus =
     wishlistLogic === SURPLUS_USED
-      ? inInventory - (softUsedMax + hardUsedTotal + (wishlist[card[ID]]?.q || 0))
+      ? inInventory - (softUsedMax + hardUsedTotal + (wishlist[card?.[ID]]?.q || 0))
       : inInventory - (softUsedMax + hardUsedTotal);
 
   const inventoryColor = inProxy
