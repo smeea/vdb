@@ -6623,10 +6623,12 @@
         "path":"",
         "rulings":[
             {
-                "text":"If the combat continues or a new combat begins, the after combat effect does not happen/is not usable (e.g. {101507|Psyche!}, {101950|Telepathic Tracking}).\n(Partial reversal of RTR 20010711)",
+                "text":"If the combat continues or another combat is queued, the after combat effect does not happen/is not usable (e.g. {101507|Psyche!}, {101950|Telepathic Tracking}, {102328|Hedonism}). (Partial reversal of RTR 20010711).",
                 "refs":{
                     "RTR 20020501":"https://usenet.krcg.org/t/M1snoR2msbQ/#m0",
-                    "LSJ 19980109":"https://usenet.krcg.org/t/d2U51Uw0Hfg/#m1"
+                    "LSJ 19980109":"https://usenet.krcg.org/t/d2U51Uw0Hfg/#m1",
+                    "ANK 20250613":"https://www.vekn.net/forum/rules-questions/82396-queued-combats#114683",
+                    "ANK 20250613-2":"https://www.vekn.net/forum/rules-questions/82396-queued-combats#114687"
                 }
             },
             {
@@ -21720,6 +21722,7 @@
                 "text":"A vampire can have net negative votes, but net negative votes do not subtract from the total when votes are tallied.",
                 "refs":{
                     "ANK 20251125":"https://www.vekn.net/forum/rules-questions/82686-negative-values#115870",
+                    "ANK 20251220":"https://www.vekn.net/forum/rules-questions/82686-negative-values#116028",
                     "LSJ 20050221-2":"https://usenet.krcg.org/t/XJqubVDYzxQ/#m2"
                 }
             }
@@ -44177,10 +44180,12 @@
                 }
             },
             {
-                "text":"If the combat continues or a new combat begins, the after combat effect does not happen/is not usable (e.g. {101507|Psyche!}, {101950|Telepathic Tracking}).\n(Partial reversal of RTR 20010711)",
+                "text":"If the combat continues or another combat is queued, the after combat effect does not happen/is not usable (e.g. {101507|Psyche!}, {101950|Telepathic Tracking}, {102328|Hedonism}). (Partial reversal of RTR 20010711).",
                 "refs":{
                     "RTR 20020501":"https://usenet.krcg.org/t/M1snoR2msbQ/#m0",
-                    "LSJ 19980109":"https://usenet.krcg.org/t/d2U51Uw0Hfg/#m1"
+                    "LSJ 19980109":"https://usenet.krcg.org/t/d2U51Uw0Hfg/#m1",
+                    "ANK 20250613":"https://www.vekn.net/forum/rules-questions/82396-queued-combats#114683",
+                    "ANK 20250613-2":"https://www.vekn.net/forum/rules-questions/82396-queued-combats#114687"
                 }
             },
             {

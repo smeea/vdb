@@ -641,6 +641,7 @@
                 "text":"A vampire can have net negative votes, but net negative votes do not subtract from the total when votes are tallied.",
                 "refs":{
                     "ANK 20251125":"https://www.vekn.net/forum/rules-questions/82686-negative-values#115870",
+                    "ANK 20251220":"https://www.vekn.net/forum/rules-questions/82686-negative-values#116028",
                     "LSJ 20050221-2":"https://usenet.krcg.org/t/XJqubVDYzxQ/#m2"
                 }
             }
@@ -1508,7 +1509,8 @@
             {
                 "text":"[ANI] The optional press can only be used during the current round.",
                 "refs":{
-                    "TOM 19960521":"https://usenet.krcg.org/t/poYD3n0TKGo/#m4"
+                    "TOM 19960521":"https://usenet.krcg.org/t/poYD3n0TKGo/#m4",
+                    "ANK 20180110":"https://www.vekn.net/forum/rules-questions/76362-undead-persistence#84839"
                 }
             }
         ],
@@ -2520,7 +2522,8 @@
             {
                 "text":"[CHI] The optional press can only be used during the current round.",
                 "refs":{
-                    "TOM 19960521":"https://usenet.krcg.org/t/poYD3n0TKGo/#m4"
+                    "TOM 19960521":"https://usenet.krcg.org/t/poYD3n0TKGo/#m4",
+                    "ANK 20180110":"https://www.vekn.net/forum/rules-questions/76362-undead-persistence#84839"
                 }
             }
         ],
@@ -4521,6 +4524,12 @@
                 "refs":{
                     "LSJ 20010817":"https://usenet.krcg.org/t/wDLAn-jfdC8/#m1",
                     "PIB 20131013":"https://www.vekn.net/forum/rules-questions/55220-mimir-and-archon-investigation?start=0#55238"
+                }
+            },
+            {
+                "text":"Is played only after all blocks have been declined.",
+                "refs":{
+                    "LSJ 20070203":"https://usenet.krcg.org/t/37EYK3FA30k/#m2"
                 }
             }
         ],
@@ -6523,7 +6532,8 @@
             {
                 "text":"The optional press can only be used during the current round.",
                 "refs":{
-                    "TOM 19960521":"https://usenet.krcg.org/t/poYD3n0TKGo/#m4"
+                    "TOM 19960521":"https://usenet.krcg.org/t/poYD3n0TKGo/#m4",
+                    "ANK 20180110":"https://www.vekn.net/forum/rules-questions/76362-undead-persistence#84839"
                 }
             }
         ],
@@ -6630,7 +6640,8 @@
             {
                 "text":"The optional press can only be used during the current round.",
                 "refs":{
-                    "TOM 19960521":"https://usenet.krcg.org/t/poYD3n0TKGo/#m4"
+                    "TOM 19960521":"https://usenet.krcg.org/t/poYD3n0TKGo/#m4",
+                    "ANK 20180110":"https://www.vekn.net/forum/rules-questions/76362-undead-persistence#84839"
                 }
             }
         ],
@@ -9148,6 +9159,12 @@
                 "refs":{
                     "LSJ 20080612-3":"https://usenet.krcg.org/t/ZqfNrPzOz3g/#m1"
                 }
+            },
+            {
+                "text":"\"Inflicts\" means \"successfully inflicts\": damage prevented or done to a minion who is immune (eg. {102053|Tye Cooper}) does not place a clot counter.",
+                "refs":{
+                    "LSJ 20080820":"https://usenet.krcg.org/t/G-TY3oNSBkE/#m1"
+                }
             }
         ],
         "set":{
@@ -11414,7 +11431,8 @@
             {
                 "text":"[VIC] The optional press can only be used during the current round.",
                 "refs":{
-                    "TOM 19960521":"https://usenet.krcg.org/t/poYD3n0TKGo/#m4"
+                    "TOM 19960521":"https://usenet.krcg.org/t/poYD3n0TKGo/#m4",
+                    "ANK 20180110":"https://www.vekn.net/forum/rules-questions/76362-undead-persistence#84839"
                 }
             }
         ],
@@ -12157,7 +12175,8 @@
             {
                 "text":"[tha] The optional press can only be used during the current round.",
                 "refs":{
-                    "TOM 19960521":"https://usenet.krcg.org/t/poYD3n0TKGo/#m4"
+                    "TOM 19960521":"https://usenet.krcg.org/t/poYD3n0TKGo/#m4",
+                    "ANK 20180110":"https://www.vekn.net/forum/rules-questions/76362-undead-persistence#84839"
                 }
             }
         ],
@@ -14538,6 +14557,7 @@
                 "text":"A vampire can have net negative votes, but net negative votes do not subtract from the total when votes are tallied.",
                 "refs":{
                     "ANK 20251125":"https://www.vekn.net/forum/rules-questions/82686-negative-values#115870",
+                    "ANK 20251220":"https://www.vekn.net/forum/rules-questions/82686-negative-values#116028",
                     "LSJ 20050221-2":"https://usenet.krcg.org/t/XJqubVDYzxQ/#m2"
                 }
             }
@@ -15716,10 +15736,12 @@
                 }
             },
             {
-                "text":"[PRE] If the combat continues or a new combat begins, the after combat effect does not happen/is not usable (e.g. {101507|Psyche!}, {101950|Telepathic Tracking}).\n(Partial reversal of RTR 20010711)",
+                "text":"[PRE] If the combat continues or another combat is queued, the after combat effect does not happen/is not usable (e.g. {101507|Psyche!}, {101950|Telepathic Tracking}, {102328|Hedonism}). (Partial reversal of RTR 20010711).",
                 "refs":{
                     "RTR 20020501":"https://usenet.krcg.org/t/M1snoR2msbQ/#m0",
-                    "LSJ 19980109":"https://usenet.krcg.org/t/d2U51Uw0Hfg/#m1"
+                    "LSJ 19980109":"https://usenet.krcg.org/t/d2U51Uw0Hfg/#m1",
+                    "ANK 20250613":"https://www.vekn.net/forum/rules-questions/82396-queued-combats#114683",
+                    "ANK 20250613-2":"https://www.vekn.net/forum/rules-questions/82396-queued-combats#114687"
                 }
             },
             {
@@ -15790,11 +15812,13 @@
         "requirement":"",
         "rulings":[
             {
-                "text":"[ani] Is played after all combats are handled.",
+                "text":"[ani] Is played after all combats are handled (including queued combats, eg. {102328|Hedonism} or {101507|Psyche!}).",
                 "refs":{
                     "RTR 19980623":"https://usenet.krcg.org/t/tSpd9dtTElc/#m0",
                     "LSJ 20040219":"https://usenet.krcg.org/t/zFmoLa6tzWA/#m2",
-                    "ANK 20221130":"https://www.vekn.net/forum/rules-questions/80176-cats-guidance-before-psyche-combat?start=0#106906"
+                    "ANK 20221130":"https://www.vekn.net/forum/rules-questions/80176-cats-guidance-before-psyche-combat?start=0#106906",
+                    "ANK 20250613":"https://www.vekn.net/forum/rules-questions/82396-queued-combats#114683",
+                    "ANK 20250716":"https://www.vekn.net/forum/rules-questions/82396-queued-combats#114968"
                 }
             },
             {
@@ -16404,10 +16428,12 @@
         "requirement":"",
         "rulings":[
             {
-                "text":"[SPI] If the combat continues or a new combat begins, the after combat effect does not happen/is not usable (e.g. {101507|Psyche!}, {101950|Telepathic Tracking}).\n(Partial reversal of RTR 20010711)",
+                "text":"[SPI] If the combat continues or another combat is queued, the after combat effect does not happen/is not usable (e.g. {101507|Psyche!}, {101950|Telepathic Tracking}, {102328|Hedonism}). (Partial reversal of RTR 20010711).",
                 "refs":{
                     "RTR 20020501":"https://usenet.krcg.org/t/M1snoR2msbQ/#m0",
-                    "LSJ 19980109":"https://usenet.krcg.org/t/d2U51Uw0Hfg/#m1"
+                    "LSJ 19980109":"https://usenet.krcg.org/t/d2U51Uw0Hfg/#m1",
+                    "ANK 20250613":"https://www.vekn.net/forum/rules-questions/82396-queued-combats#114683",
+                    "ANK 20250613-2":"https://www.vekn.net/forum/rules-questions/82396-queued-combats#114687"
                 }
             },
             {
@@ -16420,7 +16446,8 @@
             {
                 "text":"[spi] The optional press can only be used during the current round.",
                 "refs":{
-                    "TOM 19960521":"https://usenet.krcg.org/t/poYD3n0TKGo/#m4"
+                    "TOM 19960521":"https://usenet.krcg.org/t/poYD3n0TKGo/#m4",
+                    "ANK 20180110":"https://www.vekn.net/forum/rules-questions/76362-undead-persistence#84839"
                 }
             },
             {
@@ -19246,7 +19273,8 @@
             {
                 "text":"[NEC] The optional press can only be used during the current round.",
                 "refs":{
-                    "TOM 19960521":"https://usenet.krcg.org/t/poYD3n0TKGo/#m4"
+                    "TOM 19960521":"https://usenet.krcg.org/t/poYD3n0TKGo/#m4",
+                    "ANK 20180110":"https://www.vekn.net/forum/rules-questions/76362-undead-persistence#84839"
                 }
             },
             {
@@ -19339,7 +19367,8 @@
             {
                 "text":"[tha] The optional press can only be used during the current round.",
                 "refs":{
-                    "TOM 19960521":"https://usenet.krcg.org/t/poYD3n0TKGo/#m4"
+                    "TOM 19960521":"https://usenet.krcg.org/t/poYD3n0TKGo/#m4",
+                    "ANK 20180110":"https://www.vekn.net/forum/rules-questions/76362-undead-persistence#84839"
                 }
             },
             {
@@ -20451,6 +20480,7 @@
                 "text":"A vampire can have net negative votes, but net negative votes do not subtract from the total when votes are tallied.",
                 "refs":{
                     "ANK 20251125":"https://www.vekn.net/forum/rules-questions/82686-negative-values#115870",
+                    "ANK 20251220":"https://www.vekn.net/forum/rules-questions/82686-negative-values#116028",
                     "LSJ 20050221-2":"https://usenet.krcg.org/t/XJqubVDYzxQ/#m2"
                 }
             }
@@ -20816,7 +20846,15 @@
         "path":"",
         "pool":0,
         "requirement":"",
-        "rulings":[],
+        "rulings":[
+            {
+                "text":"The press is provided by the combatant, so an effect preventing the minion from pressing (eg. inferior {101960|Terror Frenzy}) prevents using it.",
+                "refs":{
+                    "LSJ 19981130":"https://usenet.krcg.org/t/6iew9bqYFVY/#m5",
+                    "LSJ 20040618":"https://usenet.krcg.org/t/p-Xf1uFNdPE/#m40"
+                }
+            }
+        ],
         "set":{
             "Jyhad":{
                 "R":true
@@ -27234,7 +27272,8 @@
             {
                 "text":"The optional press can only be used during the current round.",
                 "refs":{
-                    "TOM 19960521":"https://usenet.krcg.org/t/poYD3n0TKGo/#m4"
+                    "TOM 19960521":"https://usenet.krcg.org/t/poYD3n0TKGo/#m4",
+                    "ANK 20180110":"https://www.vekn.net/forum/rules-questions/76362-undead-persistence#84839"
                 }
             },
             {
@@ -28372,7 +28411,8 @@
             {
                 "text":"[PRO] The optional press can only be used during the current round.",
                 "refs":{
-                    "TOM 19960521":"https://usenet.krcg.org/t/poYD3n0TKGo/#m4"
+                    "TOM 19960521":"https://usenet.krcg.org/t/poYD3n0TKGo/#m4",
+                    "ANK 20180110":"https://www.vekn.net/forum/rules-questions/76362-undead-persistence#84839"
                 }
             }
         ],
@@ -30100,6 +30140,12 @@
                 "refs":{
                     "ANK 20220503":"https://www.vekn.net/forum/rules-questions/39040-re-ex-nihilo-can-i-choose-to-burn-my-minion#105161"
                 }
+            },
+            {
+                "text":"Still burns if ranged aggravated damage is inflicted and the vampire is immune to it.",
+                "refs":{
+                    "ANK 20210324-2":"https://www.vekn.net/forum/rules-questions/79087-damage-immunity#101940"
+                }
             }
         ],
         "set":{
@@ -30446,7 +30492,8 @@
             {
                 "text":"[thn],[THN] The optional press can only be used during the current round.",
                 "refs":{
-                    "TOM 19960521":"https://usenet.krcg.org/t/poYD3n0TKGo/#m4"
+                    "TOM 19960521":"https://usenet.krcg.org/t/poYD3n0TKGo/#m4",
+                    "ANK 20180110":"https://www.vekn.net/forum/rules-questions/76362-undead-persistence#84839"
                 }
             }
         ],
@@ -38174,7 +38221,8 @@
             {
                 "text":"[CEL] The optional press can only be used during the current round.",
                 "refs":{
-                    "TOM 19960521":"https://usenet.krcg.org/t/poYD3n0TKGo/#m4"
+                    "TOM 19960521":"https://usenet.krcg.org/t/poYD3n0TKGo/#m4",
+                    "ANK 20180110":"https://www.vekn.net/forum/rules-questions/76362-undead-persistence#84839"
                 }
             }
         ],
@@ -38255,10 +38303,12 @@
                 }
             },
             {
-                "text":"If the combat continues or a new combat begins, the after combat effect does not happen/is not usable (e.g. {101507|Psyche!}, {101950|Telepathic Tracking}).\n(Partial reversal of RTR 20010711)",
+                "text":"If the combat continues or another combat is queued, the after combat effect does not happen/is not usable (e.g. {101507|Psyche!}, {101950|Telepathic Tracking}, {102328|Hedonism}). (Partial reversal of RTR 20010711).",
                 "refs":{
                     "RTR 20020501":"https://usenet.krcg.org/t/M1snoR2msbQ/#m0",
-                    "LSJ 19980109":"https://usenet.krcg.org/t/d2U51Uw0Hfg/#m1"
+                    "LSJ 19980109":"https://usenet.krcg.org/t/d2U51Uw0Hfg/#m1",
+                    "ANK 20250613":"https://www.vekn.net/forum/rules-questions/82396-queued-combats#114683",
+                    "ANK 20250613-2":"https://www.vekn.net/forum/rules-questions/82396-queued-combats#114687"
                 }
             },
             {
@@ -38541,10 +38591,12 @@
         "requirement":"",
         "rulings":[
             {
-                "text":"[VIS] If the combat continues or a new combat begins, the after combat effect does not happen/is not usable (e.g. {101507|Psyche!}, {101950|Telepathic Tracking}).\n(Partial reversal of RTR 20010711)",
+                "text":"[VIS] If the combat continues or another combat is queued, the after combat effect does not happen/is not usable (e.g. {101507|Psyche!}, {101950|Telepathic Tracking}, {102328|Hedonism}). (Partial reversal of RTR 20010711).",
                 "refs":{
                     "RTR 20020501":"https://usenet.krcg.org/t/M1snoR2msbQ/#m0",
-                    "LSJ 19980109":"https://usenet.krcg.org/t/d2U51Uw0Hfg/#m1"
+                    "LSJ 19980109":"https://usenet.krcg.org/t/d2U51Uw0Hfg/#m1",
+                    "ANK 20250613":"https://www.vekn.net/forum/rules-questions/82396-queued-combats#114683",
+                    "ANK 20250613-2":"https://www.vekn.net/forum/rules-questions/82396-queued-combats#114687"
                 }
             },
             {
@@ -39312,10 +39364,12 @@
         "requirement":"",
         "rulings":[
             {
-                "text":"[DOM] Can be played against a target with 10 or more pool and does not count against the limit in this case: it will only have a lingering effect (+3 bleed if the target happens to have 9 or less).",
+                "text":"[DOM] Can be played against a target with 10 or more pool and does not count against the limit in that case: it will only have a lingering effect (+3 bleed if the target later has 9 or less pool).",
                 "refs":{
                     "PIB 20110817":"https://www.vekn.net/forum/rules-questions/8405-foreshadowing-destruction-is-usable-at-dom-vs-10-pool#8414",
-                    "RTR 20191031":"https://www.vekn.net/2-uncategorised/465-vampire-elder-kindred-network-newsletter-october-2019"
+                    "RTR 20191031":"https://www.vekn.net/2-uncategorised/465-vampire-elder-kindred-network-newsletter-october-2019",
+                    "ANK 20191024":"https://www.vekn.net/forum/rules-questions/78044-about-bleed-modifiers#97541",
+                    "ANK 20191025-2":"https://www.vekn.net/forum/rules-questions/78044-about-bleed-modifiers#97574"
                 }
             },
             {
@@ -39592,10 +39646,12 @@
                 }
             },
             {
-                "text":"[PRO] If the combat continues or a new combat begins, the after combat effect does not happen/is not usable (e.g. {101507|Psyche!}, {101950|Telepathic Tracking}).\n(Partial reversal of RTR 20010711)",
+                "text":"[PRO] If the combat continues or another combat is queued, the after combat effect does not happen/is not usable (e.g. {101507|Psyche!}, {101950|Telepathic Tracking}, {102328|Hedonism}). (Partial reversal of RTR 20010711).",
                 "refs":{
                     "RTR 20020501":"https://usenet.krcg.org/t/M1snoR2msbQ/#m0",
-                    "LSJ 19980109":"https://usenet.krcg.org/t/d2U51Uw0Hfg/#m1"
+                    "LSJ 19980109":"https://usenet.krcg.org/t/d2U51Uw0Hfg/#m1",
+                    "ANK 20250613":"https://www.vekn.net/forum/rules-questions/82396-queued-combats#114683",
+                    "ANK 20250613-2":"https://www.vekn.net/forum/rules-questions/82396-queued-combats#114687"
                 }
             },
             {
@@ -39846,7 +39902,8 @@
             {
                 "text":"[PRO] The optional press can only be used during the current round.",
                 "refs":{
-                    "TOM 19960521":"https://usenet.krcg.org/t/poYD3n0TKGo/#m4"
+                    "TOM 19960521":"https://usenet.krcg.org/t/poYD3n0TKGo/#m4",
+                    "ANK 20180110":"https://www.vekn.net/forum/rules-questions/76362-undead-persistence#84839"
                 }
             }
         ],
@@ -40609,7 +40666,8 @@
             {
                 "text":"[SAN] The optional press can only be used during the current round.",
                 "refs":{
-                    "TOM 19960521":"https://usenet.krcg.org/t/poYD3n0TKGo/#m4"
+                    "TOM 19960521":"https://usenet.krcg.org/t/poYD3n0TKGo/#m4",
+                    "ANK 20180110":"https://www.vekn.net/forum/rules-questions/76362-undead-persistence#84839"
                 }
             }
         ],
@@ -43606,7 +43664,8 @@
             {
                 "text":"The optional press can only be used during the current round.",
                 "refs":{
-                    "TOM 19960521":"https://usenet.krcg.org/t/poYD3n0TKGo/#m4"
+                    "TOM 19960521":"https://usenet.krcg.org/t/poYD3n0TKGo/#m4",
+                    "ANK 20180110":"https://www.vekn.net/forum/rules-questions/76362-undead-persistence#84839"
                 }
             },
             {
@@ -46512,9 +46571,10 @@
         "requirement":"",
         "rulings":[
             {
-                "text":"[for]/[pre] Other effects that queue a combat cannot be used until the new combat begins.",
+                "text":"[for]/[pre] Other effects that queue a combat (eg. {101507|Psyche!}) cannot be used until the Hedonism combat.",
                 "refs":{
-                    "LSJ 20021121":"https://usenet.krcg.org/t/UddkVI7G8iA/#m10"
+                    "LSJ 20021121":"https://usenet.krcg.org/t/UddkVI7G8iA/#m10",
+                    "ANK 20250613":"https://www.vekn.net/forum/rules-questions/82396-queued-combats#114683"
                 }
             },
             {
@@ -46527,6 +46587,18 @@
                 "text":"[for]/[pre] The new combat is still part of the action (eg. {100908|Heidelberg Castle, Germany}\u00a0cannot be used between combats).",
                 "refs":{
                     "ANK 20170918-2":"https://www.vekn.net/forum/rules-questions/76178-siren-s-lure-and-heidelberg-castle-timing-question#83580"
+                }
+            },
+            {
+                "text":"[for]/[pre] The slave rule can be used after queuing a combat with {102328|Hedonism}.",
+                "refs":{
+                    "ANK 20251103":"https://www.vekn.net/forum/rules-questions/82396-queued-combats?start=18#115705"
+                }
+            },
+            {
+                "text":"[for]/[pre] {100916|Hidden Lurker} cannot be used after any subsequent block nor after the queued combat.",
+                "refs":{
+                    "ANK 20250613":"https://www.vekn.net/forum/rules-questions/82396-queued-combats#114683"
                 }
             },
             {
@@ -47132,7 +47204,8 @@
             {
                 "text":"[FOR] The optional press can only be used during the current round.",
                 "refs":{
-                    "TOM 19960521":"https://usenet.krcg.org/t/poYD3n0TKGo/#m4"
+                    "TOM 19960521":"https://usenet.krcg.org/t/poYD3n0TKGo/#m4",
+                    "ANK 20180110":"https://www.vekn.net/forum/rules-questions/76362-undead-persistence#84839"
                 }
             }
         ],
@@ -49282,7 +49355,8 @@
             {
                 "text":"[VIC] The optional press can only be used during the current round.",
                 "refs":{
-                    "TOM 19960521":"https://usenet.krcg.org/t/poYD3n0TKGo/#m4"
+                    "TOM 19960521":"https://usenet.krcg.org/t/poYD3n0TKGo/#m4",
+                    "ANK 20180110":"https://www.vekn.net/forum/rules-questions/76362-undead-persistence#84839"
                 }
             }
         ],
@@ -49334,7 +49408,8 @@
             {
                 "text":"[POT] The optional press can only be used during the current round.",
                 "refs":{
-                    "TOM 19960521":"https://usenet.krcg.org/t/poYD3n0TKGo/#m4"
+                    "TOM 19960521":"https://usenet.krcg.org/t/poYD3n0TKGo/#m4",
+                    "ANK 20180110":"https://www.vekn.net/forum/rules-questions/76362-undead-persistence#84839"
                 }
             },
             {
@@ -50025,7 +50100,8 @@
             {
                 "text":"[FOR] The optional press can only be used during the current round.",
                 "refs":{
-                    "TOM 19960521":"https://usenet.krcg.org/t/poYD3n0TKGo/#m4"
+                    "TOM 19960521":"https://usenet.krcg.org/t/poYD3n0TKGo/#m4",
+                    "ANK 20180110":"https://www.vekn.net/forum/rules-questions/76362-undead-persistence#84839"
                 }
             },
             {
@@ -52555,7 +52631,8 @@
             {
                 "text":"[ser] The optional press can only be used during the current round.",
                 "refs":{
-                    "TOM 19960521":"https://usenet.krcg.org/t/poYD3n0TKGo/#m4"
+                    "TOM 19960521":"https://usenet.krcg.org/t/poYD3n0TKGo/#m4",
+                    "ANK 20180110":"https://www.vekn.net/forum/rules-questions/76362-undead-persistence#84839"
                 }
             }
         ],
@@ -54346,10 +54423,12 @@
                 }
             },
             {
-                "text":"[OBF]/[PRE] If the combat continues or a new combat begins, the after combat effect does not happen/is not usable (e.g. {101507|Psyche!}, {101950|Telepathic Tracking}).\n(Partial reversal of RTR 20010711)",
+                "text":"[OBF]/[PRE] If the combat continues or another combat is queued, the after combat effect does not happen/is not usable (e.g. {101507|Psyche!}, {101950|Telepathic Tracking}, {102328|Hedonism}). (Partial reversal of RTR 20010711).",
                 "refs":{
                     "RTR 20020501":"https://usenet.krcg.org/t/M1snoR2msbQ/#m0",
-                    "LSJ 19980109":"https://usenet.krcg.org/t/d2U51Uw0Hfg/#m1"
+                    "LSJ 19980109":"https://usenet.krcg.org/t/d2U51Uw0Hfg/#m1",
+                    "ANK 20250613":"https://www.vekn.net/forum/rules-questions/82396-queued-combats#114683",
+                    "ANK 20250613-2":"https://www.vekn.net/forum/rules-questions/82396-queued-combats#114687"
                 }
             },
             {
@@ -54656,7 +54735,8 @@
             {
                 "text":"[VIC] The optional press can only be used during the current round.",
                 "refs":{
-                    "TOM 19960521":"https://usenet.krcg.org/t/poYD3n0TKGo/#m4"
+                    "TOM 19960521":"https://usenet.krcg.org/t/poYD3n0TKGo/#m4",
+                    "ANK 20180110":"https://www.vekn.net/forum/rules-questions/76362-undead-persistence#84839"
                 }
             }
         ],
@@ -54893,7 +54973,8 @@
             {
                 "text":"[vic] The optional press can only be used during the current round.",
                 "refs":{
-                    "TOM 19960521":"https://usenet.krcg.org/t/poYD3n0TKGo/#m4"
+                    "TOM 19960521":"https://usenet.krcg.org/t/poYD3n0TKGo/#m4",
+                    "ANK 20180110":"https://www.vekn.net/forum/rules-questions/76362-undead-persistence#84839"
                 }
             },
             {
@@ -57764,10 +57845,12 @@
                 }
             },
             {
-                "text":"[val]/[VAL] If the combat continues or a new combat begins, the after combat effect does not happen/is not usable (e.g. {101507|Psyche!}, {101950|Telepathic Tracking}).\n(Partial reversal of RTR 20010711)",
+                "text":"[val]/[VAL] If the combat continues or another combat is queued, the after combat effect does not happen/is not usable (e.g. {101507|Psyche!}, {101950|Telepathic Tracking}, {102328|Hedonism}). (Partial reversal of RTR 20010711).",
                 "refs":{
                     "RTR 20020501":"https://usenet.krcg.org/t/M1snoR2msbQ/#m0",
-                    "LSJ 19980109":"https://usenet.krcg.org/t/d2U51Uw0Hfg/#m1"
+                    "LSJ 19980109":"https://usenet.krcg.org/t/d2U51Uw0Hfg/#m1",
+                    "ANK 20250613":"https://www.vekn.net/forum/rules-questions/82396-queued-combats#114683",
+                    "ANK 20250613-2":"https://www.vekn.net/forum/rules-questions/82396-queued-combats#114687"
                 }
             },
             {
@@ -60350,7 +60433,8 @@
             {
                 "text":"[aus][obf] The optional press can only be used during the current round.",
                 "refs":{
-                    "TOM 19960521":"https://usenet.krcg.org/t/poYD3n0TKGo/#m4"
+                    "TOM 19960521":"https://usenet.krcg.org/t/poYD3n0TKGo/#m4",
+                    "ANK 20180110":"https://www.vekn.net/forum/rules-questions/76362-undead-persistence#84839"
                 }
             }
         ],
@@ -61696,7 +61780,8 @@
             {
                 "text":"[POT] The optional press can only be used during the current round.",
                 "refs":{
-                    "TOM 19960521":"https://usenet.krcg.org/t/poYD3n0TKGo/#m4"
+                    "TOM 19960521":"https://usenet.krcg.org/t/poYD3n0TKGo/#m4",
+                    "ANK 20180110":"https://www.vekn.net/forum/rules-questions/76362-undead-persistence#84839"
                 }
             },
             {
@@ -62228,10 +62313,12 @@
         "requirement":"",
         "rulings":[
             {
-                "text":"[CHI] If the combat continues or a new combat begins, the after combat effect does not happen/is not usable (e.g. {101507|Psyche!}, {101950|Telepathic Tracking}).\n(Partial reversal of RTR 20010711)",
+                "text":"[CHI] If the combat continues or another combat is queued, the after combat effect does not happen/is not usable (e.g. {101507|Psyche!}, {101950|Telepathic Tracking}, {102328|Hedonism}). (Partial reversal of RTR 20010711).",
                 "refs":{
                     "RTR 20020501":"https://usenet.krcg.org/t/M1snoR2msbQ/#m0",
-                    "LSJ 19980109":"https://usenet.krcg.org/t/d2U51Uw0Hfg/#m1"
+                    "LSJ 19980109":"https://usenet.krcg.org/t/d2U51Uw0Hfg/#m1",
+                    "ANK 20250613":"https://www.vekn.net/forum/rules-questions/82396-queued-combats#114683",
+                    "ANK 20250613-2":"https://www.vekn.net/forum/rules-questions/82396-queued-combats#114687"
                 }
             },
             {
@@ -63604,10 +63691,12 @@
                 }
             },
             {
-                "text":"[VAL] If the combat continues or a new combat begins, the after combat effect does not happen/is not usable (e.g. {101507|Psyche!}, {101950|Telepathic Tracking}).\n(Partial reversal of RTR 20010711)",
+                "text":"[VAL] If the combat continues or another combat is queued, the after combat effect does not happen/is not usable (e.g. {101507|Psyche!}, {101950|Telepathic Tracking}, {102328|Hedonism}). (Partial reversal of RTR 20010711).",
                 "refs":{
                     "RTR 20020501":"https://usenet.krcg.org/t/M1snoR2msbQ/#m0",
-                    "LSJ 19980109":"https://usenet.krcg.org/t/d2U51Uw0Hfg/#m1"
+                    "LSJ 19980109":"https://usenet.krcg.org/t/d2U51Uw0Hfg/#m1",
+                    "ANK 20250613":"https://www.vekn.net/forum/rules-questions/82396-queued-combats#114683",
+                    "ANK 20250613-2":"https://www.vekn.net/forum/rules-questions/82396-queued-combats#114687"
                 }
             },
             {
@@ -64012,10 +64101,12 @@
                 }
             },
             {
-                "text":"If the combat continues or a new combat begins, the after combat effect does not happen/is not usable (e.g. {101507|Psyche!}, {101950|Telepathic Tracking}).\n(Partial reversal of RTR 20010711)",
+                "text":"If the combat continues or another combat is queued, the after combat effect does not happen/is not usable (e.g. {101507|Psyche!}, {101950|Telepathic Tracking}, {102328|Hedonism}). (Partial reversal of RTR 20010711).",
                 "refs":{
                     "RTR 20020501":"https://usenet.krcg.org/t/M1snoR2msbQ/#m0",
-                    "LSJ 19980109":"https://usenet.krcg.org/t/d2U51Uw0Hfg/#m1"
+                    "LSJ 19980109":"https://usenet.krcg.org/t/d2U51Uw0Hfg/#m1",
+                    "ANK 20250613":"https://www.vekn.net/forum/rules-questions/82396-queued-combats#114683",
+                    "ANK 20250613-2":"https://www.vekn.net/forum/rules-questions/82396-queued-combats#114687"
                 }
             }
         ],
@@ -65411,6 +65502,7 @@
                 "text":"A vampire can have net negative votes, but net negative votes do not subtract from the total when votes are tallied.",
                 "refs":{
                     "ANK 20251125":"https://www.vekn.net/forum/rules-questions/82686-negative-values#115870",
+                    "ANK 20251220":"https://www.vekn.net/forum/rules-questions/82686-negative-values#116028",
                     "LSJ 20050221-2":"https://usenet.krcg.org/t/XJqubVDYzxQ/#m2"
                 }
             }
@@ -66981,9 +67073,10 @@
                 }
             },
             {
-                "text":"Can be played by an unlocked older vampire to avoid a new combat queued after a preceding combat, if the opponent is still the acting vampire.",
+                "text":"Cannot be used to cancel a combat queued by {102328|Hedonism} or {101786|Siren's Lure}, as it is not entering combat with an acting minion.",
                 "refs":{
-                    "LSJ 19991025":"https://usenet.krcg.org/t/R94tyTGJ6VQ/#m0"
+                    "LSJ 19991025":"https://usenet.krcg.org/t/R94tyTGJ6VQ/#m0",
+                    "ANK 20250710":"https://www.vekn.net/forum/rules-questions/82396-queued-combats?start=12#114910"
                 }
             },
             {
@@ -68496,10 +68589,12 @@
                 }
             },
             {
-                "text":"[OBT] If the combat continues or a new combat begins, the after combat effect does not happen/is not usable (e.g. {101507|Psyche!}, {101950|Telepathic Tracking}).\n(Partial reversal of RTR 20010711)",
+                "text":"[OBT] If the combat continues or another combat is queued, the after combat effect does not happen/is not usable (e.g. {101507|Psyche!}, {101950|Telepathic Tracking}, {102328|Hedonism}). (Partial reversal of RTR 20010711).",
                 "refs":{
                     "RTR 20020501":"https://usenet.krcg.org/t/M1snoR2msbQ/#m0",
-                    "LSJ 19980109":"https://usenet.krcg.org/t/d2U51Uw0Hfg/#m1"
+                    "LSJ 19980109":"https://usenet.krcg.org/t/d2U51Uw0Hfg/#m1",
+                    "ANK 20250613":"https://www.vekn.net/forum/rules-questions/82396-queued-combats#114683",
+                    "ANK 20250613-2":"https://www.vekn.net/forum/rules-questions/82396-queued-combats#114687"
                 }
             },
             {
@@ -69619,10 +69714,12 @@
         "requirement":"",
         "rulings":[
             {
-                "text":"[OBL] If the combat continues or a new combat begins, the after combat effect does not happen/is not usable (e.g. {101507|Psyche!}, {101950|Telepathic Tracking}).\n(Partial reversal of RTR 20010711)",
+                "text":"[OBL] If the combat continues or another combat is queued, the after combat effect does not happen/is not usable (e.g. {101507|Psyche!}, {101950|Telepathic Tracking}, {102328|Hedonism}). (Partial reversal of RTR 20010711).",
                 "refs":{
                     "RTR 20020501":"https://usenet.krcg.org/t/M1snoR2msbQ/#m0",
-                    "LSJ 19980109":"https://usenet.krcg.org/t/d2U51Uw0Hfg/#m1"
+                    "LSJ 19980109":"https://usenet.krcg.org/t/d2U51Uw0Hfg/#m1",
+                    "ANK 20250613":"https://www.vekn.net/forum/rules-questions/82396-queued-combats#114683",
+                    "ANK 20250613-2":"https://www.vekn.net/forum/rules-questions/82396-queued-combats#114687"
                 }
             }
         ],
@@ -71265,7 +71362,8 @@
             {
                 "text":"[DEM] The optional press can only be used during the current round.",
                 "refs":{
-                    "TOM 19960521":"https://usenet.krcg.org/t/poYD3n0TKGo/#m4"
+                    "TOM 19960521":"https://usenet.krcg.org/t/poYD3n0TKGo/#m4",
+                    "ANK 20180110":"https://www.vekn.net/forum/rules-questions/76362-undead-persistence#84839"
                 }
             }
         ],
@@ -72829,7 +72927,8 @@
             {
                 "text":"The optional press can only be used during the current round.",
                 "refs":{
-                    "TOM 19960521":"https://usenet.krcg.org/t/poYD3n0TKGo/#m4"
+                    "TOM 19960521":"https://usenet.krcg.org/t/poYD3n0TKGo/#m4",
+                    "ANK 20180110":"https://www.vekn.net/forum/rules-questions/76362-undead-persistence#84839"
                 }
             }
         ],
@@ -81662,7 +81761,8 @@
             {
                 "text":"[cel] The optional press can only be used during the current round.",
                 "refs":{
-                    "TOM 19960521":"https://usenet.krcg.org/t/poYD3n0TKGo/#m4"
+                    "TOM 19960521":"https://usenet.krcg.org/t/poYD3n0TKGo/#m4",
+                    "ANK 20180110":"https://www.vekn.net/forum/rules-questions/76362-undead-persistence#84839"
                 }
             }
         ],
@@ -82457,6 +82557,12 @@
                     "ANK 20200925":"https://www.vekn.net/forum/rules-questions/78861-revelation-of-wrath#100820",
                     "ANK 20211105":"https://www.vekn.net/forum/rules-questions/79460-sarrasin-corruption-and-effect-triggers#103791"
                 }
+            },
+            {
+                "text":"Also counts damage the minion is immune to.",
+                "refs":{
+                    "ANK 20210324-2":"https://www.vekn.net/forum/rules-questions/79087-damage-immunity#101940"
+                }
             }
         ],
         "set":{
@@ -83010,7 +83116,8 @@
             {
                 "text":"[thn],[THN] The optional press can only be used during the current round.",
                 "refs":{
-                    "TOM 19960521":"https://usenet.krcg.org/t/poYD3n0TKGo/#m4"
+                    "TOM 19960521":"https://usenet.krcg.org/t/poYD3n0TKGo/#m4",
+                    "ANK 20180110":"https://www.vekn.net/forum/rules-questions/76362-undead-persistence#84839"
                 }
             },
             {
@@ -83073,10 +83180,12 @@
                 }
             },
             {
-                "text":"If the combat continues or a new combat begins, the after combat effect does not happen/is not usable (e.g. {101507|Psyche!}, {101950|Telepathic Tracking}).\n(Partial reversal of RTR 20010711)",
+                "text":"If the combat continues or another combat is queued, the after combat effect does not happen/is not usable (e.g. {101507|Psyche!}, {101950|Telepathic Tracking}, {102328|Hedonism}). (Partial reversal of RTR 20010711).",
                 "refs":{
                     "RTR 20020501":"https://usenet.krcg.org/t/M1snoR2msbQ/#m0",
-                    "LSJ 19980109":"https://usenet.krcg.org/t/d2U51Uw0Hfg/#m1"
+                    "LSJ 19980109":"https://usenet.krcg.org/t/d2U51Uw0Hfg/#m1",
+                    "ANK 20250613":"https://www.vekn.net/forum/rules-questions/82396-queued-combats#114683",
+                    "ANK 20250613-2":"https://www.vekn.net/forum/rules-questions/82396-queued-combats#114687"
                 }
             },
             {
@@ -88060,10 +88169,12 @@
                 }
             },
             {
-                "text":"[PRE][SER] If the combat continues or a new combat begins, the after combat effect does not happen/is not usable (e.g. {101507|Psyche!}, {101950|Telepathic Tracking}).\n(Partial reversal of RTR 20010711)",
+                "text":"[PRE][SER] If the combat continues or another combat is queued, the after combat effect does not happen/is not usable (e.g. {101507|Psyche!}, {101950|Telepathic Tracking}, {102328|Hedonism}). (Partial reversal of RTR 20010711).",
                 "refs":{
                     "RTR 20020501":"https://usenet.krcg.org/t/M1snoR2msbQ/#m0",
-                    "LSJ 19980109":"https://usenet.krcg.org/t/d2U51Uw0Hfg/#m1"
+                    "LSJ 19980109":"https://usenet.krcg.org/t/d2U51Uw0Hfg/#m1",
+                    "ANK 20250613":"https://www.vekn.net/forum/rules-questions/82396-queued-combats#114683",
+                    "ANK 20250613-2":"https://www.vekn.net/forum/rules-questions/82396-queued-combats#114687"
                 }
             },
             {
@@ -88466,10 +88577,12 @@
         "requirement":"",
         "rulings":[
             {
-                "text":"[OBT] If the combat continues or a new combat begins, the after combat effect does not happen/is not usable (e.g. {101507|Psyche!}, {101950|Telepathic Tracking}).\n(Partial reversal of RTR 20010711)",
+                "text":"[OBT] If the combat continues or another combat is queued, the after combat effect does not happen/is not usable (e.g. {101507|Psyche!}, {101950|Telepathic Tracking}, {102328|Hedonism}). (Partial reversal of RTR 20010711).",
                 "refs":{
                     "RTR 20020501":"https://usenet.krcg.org/t/M1snoR2msbQ/#m0",
-                    "LSJ 19980109":"https://usenet.krcg.org/t/d2U51Uw0Hfg/#m1"
+                    "LSJ 19980109":"https://usenet.krcg.org/t/d2U51Uw0Hfg/#m1",
+                    "ANK 20250613":"https://www.vekn.net/forum/rules-questions/82396-queued-combats#114683",
+                    "ANK 20250613-2":"https://www.vekn.net/forum/rules-questions/82396-queued-combats#114687"
                 }
             },
             {
@@ -89001,7 +89114,8 @@
             {
                 "text":"[PRO] The optional press can only be used during the current round.",
                 "refs":{
-                    "TOM 19960521":"https://usenet.krcg.org/t/poYD3n0TKGo/#m4"
+                    "TOM 19960521":"https://usenet.krcg.org/t/poYD3n0TKGo/#m4",
+                    "ANK 20180110":"https://www.vekn.net/forum/rules-questions/76362-undead-persistence#84839"
                 }
             }
         ],
@@ -89271,7 +89385,8 @@
             {
                 "text":"[OBT] The optional press can only be used during the current round.",
                 "refs":{
-                    "TOM 19960521":"https://usenet.krcg.org/t/poYD3n0TKGo/#m4"
+                    "TOM 19960521":"https://usenet.krcg.org/t/poYD3n0TKGo/#m4",
+                    "ANK 20180110":"https://www.vekn.net/forum/rules-questions/76362-undead-persistence#84839"
                 }
             }
         ],
@@ -90393,7 +90508,8 @@
             {
                 "text":"[THA] The optional press can only be used during the current round.",
                 "refs":{
-                    "TOM 19960521":"https://usenet.krcg.org/t/poYD3n0TKGo/#m4"
+                    "TOM 19960521":"https://usenet.krcg.org/t/poYD3n0TKGo/#m4",
+                    "ANK 20180110":"https://www.vekn.net/forum/rules-questions/76362-undead-persistence#84839"
                 }
             }
         ],
@@ -90429,9 +90545,10 @@
         "requirement":"",
         "rulings":[
             {
-                "text":"Is played and inflicts damage after the strikes have been resolved and inflicted damage, before any other pair of strikes and before the press step.",
+                "text":"Is played and inflicts damage after both strikes have been resolved and inflicted damage, before any additional strike or press.",
                 "refs":{
-                    "ANK 20171225":"https://www.vekn.net/forum/rules-questions/76349-shoulder-drop?start=0#84655"
+                    "ANK 20171225":"https://www.vekn.net/forum/rules-questions/76349-shoulder-drop?start=0#84655",
+                    "ANK 20171226":"https://www.vekn.net/forum/rules-questions/76349-shoulder-drop#84662"
                 }
             }
         ],
@@ -91131,6 +91248,13 @@
                 "text":"[mel]/[MEL] The new combat is still part of the action (eg. {100908|Heidelberg Castle, Germany} cannot be used between combats).",
                 "refs":{
                     "ANK 20170918-2":"https://www.vekn.net/forum/rules-questions/76178-siren-s-lure-and-heidelberg-castle-timing-question#83580"
+                }
+            },
+            {
+                "text":"[mel]/[MEL] The new combat starts after action resolution, by card text. This takes precedence over the rulebook rules on queued combat.",
+                "refs":{
+                    "ANK 20250614":"https://www.vekn.net/forum/rules-questions/82396-queued-combats?start=6#114696",
+                    "RBK resolve-the-action":"https://archon.vekn.net/help/rules#3-resolve-the-action"
                 }
             },
             {
@@ -94962,7 +95086,8 @@
             {
                 "text":"The optional press can only be used during the current round.",
                 "refs":{
-                    "TOM 19960521":"https://usenet.krcg.org/t/poYD3n0TKGo/#m4"
+                    "TOM 19960521":"https://usenet.krcg.org/t/poYD3n0TKGo/#m4",
+                    "ANK 20180110":"https://www.vekn.net/forum/rules-questions/76362-undead-persistence#84839"
                 }
             }
         ],
@@ -95310,7 +95435,8 @@
             {
                 "text":"[ani] The optional press can only be used during the current round.",
                 "refs":{
-                    "TOM 19960521":"https://usenet.krcg.org/t/poYD3n0TKGo/#m4"
+                    "TOM 19960521":"https://usenet.krcg.org/t/poYD3n0TKGo/#m4",
+                    "ANK 20180110":"https://www.vekn.net/forum/rules-questions/76362-undead-persistence#84839"
                 }
             },
             {
@@ -101432,7 +101558,8 @@
             {
                 "text":"The optional press can only be used during the current round.",
                 "refs":{
-                    "TOM 19960521":"https://usenet.krcg.org/t/poYD3n0TKGo/#m4"
+                    "TOM 19960521":"https://usenet.krcg.org/t/poYD3n0TKGo/#m4",
+                    "ANK 20180110":"https://www.vekn.net/forum/rules-questions/76362-undead-persistence#84839"
                 }
             }
         ],
@@ -101587,7 +101714,8 @@
             {
                 "text":"[POT] The optional press can only be used during the current round.",
                 "refs":{
-                    "TOM 19960521":"https://usenet.krcg.org/t/poYD3n0TKGo/#m4"
+                    "TOM 19960521":"https://usenet.krcg.org/t/poYD3n0TKGo/#m4",
+                    "ANK 20180110":"https://www.vekn.net/forum/rules-questions/76362-undead-persistence#84839"
                 }
             }
         ],
@@ -101956,10 +102084,12 @@
         "requirement":"",
         "rulings":[
             {
-                "text":"[mel] If the combat continues or a new combat begins, the after combat effect does not happen/is not usable (e.g. {101507|Psyche!}, {101950|Telepathic Tracking}).\n(Partial reversal of RTR 20010711)",
+                "text":"[mel] If the combat continues or another combat is queued, the after combat effect does not happen/is not usable (e.g. {101507|Psyche!}, {101950|Telepathic Tracking}, {102328|Hedonism}). (Partial reversal of RTR 20010711).",
                 "refs":{
                     "RTR 20020501":"https://usenet.krcg.org/t/M1snoR2msbQ/#m0",
-                    "LSJ 19980109":"https://usenet.krcg.org/t/d2U51Uw0Hfg/#m1"
+                    "LSJ 19980109":"https://usenet.krcg.org/t/d2U51Uw0Hfg/#m1",
+                    "ANK 20250613":"https://www.vekn.net/forum/rules-questions/82396-queued-combats#114683",
+                    "ANK 20250613-2":"https://www.vekn.net/forum/rules-questions/82396-queued-combats#114687"
                 }
             },
             {
@@ -102182,10 +102312,12 @@
         "requirement":"",
         "rulings":[
             {
-                "text":"[CEL] If the combat continues or a new combat begins, the after combat effect does not happen/is not usable (e.g. {101507|Psyche!}, {101950|Telepathic Tracking}).\n(Partial reversal of RTR 20010711)",
+                "text":"[CEL] If the combat continues or another combat is queued, the after combat effect does not happen/is not usable (e.g. {101507|Psyche!}, {101950|Telepathic Tracking}, {102328|Hedonism}). (Partial reversal of RTR 20010711).",
                 "refs":{
                     "RTR 20020501":"https://usenet.krcg.org/t/M1snoR2msbQ/#m0",
-                    "LSJ 19980109":"https://usenet.krcg.org/t/d2U51Uw0Hfg/#m1"
+                    "LSJ 19980109":"https://usenet.krcg.org/t/d2U51Uw0Hfg/#m1",
+                    "ANK 20250613":"https://www.vekn.net/forum/rules-questions/82396-queued-combats#114683",
+                    "ANK 20250613-2":"https://www.vekn.net/forum/rules-questions/82396-queued-combats#114687"
                 }
             },
             {
@@ -102851,7 +102983,8 @@
             {
                 "text":"[DOM] The optional press can only be used during the current round.",
                 "refs":{
-                    "TOM 19960521":"https://usenet.krcg.org/t/poYD3n0TKGo/#m4"
+                    "TOM 19960521":"https://usenet.krcg.org/t/poYD3n0TKGo/#m4",
+                    "ANK 20180110":"https://www.vekn.net/forum/rules-questions/76362-undead-persistence#84839"
                 }
             }
         ],
@@ -103046,6 +103179,12 @@
                 "text":"A minion that cannot play or use presses (eg. {201021|Mukhtar Bey}) can play it and does provide the presses, the minion is not the one pressing.",
                 "refs":{
                     "LSJ 20040521":"https://usenet.krcg.org/t/Giv8nDnYVGo/#m2"
+                }
+            },
+            {
+                "text":"The press is provided by the combat itself, not by either combatant, so both can press to end.",
+                "refs":{
+                    "LSJ 19981130":"https://usenet.krcg.org/t/6iew9bqYFVY/#m5"
                 }
             },
             {
@@ -104811,9 +104950,16 @@
         "requirement":"",
         "rulings":[
             {
+                "text":"Damage dodged or prevented is not successfully inflicted.",
+                "refs":{
+                    "LSJ 20020215":"https://usenet.krcg.org/t/FArran2SmSQ/#m1"
+                }
+            },
+            {
                 "text":"[POT] The optional press can only be used during the current round.",
                 "refs":{
-                    "TOM 19960521":"https://usenet.krcg.org/t/poYD3n0TKGo/#m4"
+                    "TOM 19960521":"https://usenet.krcg.org/t/poYD3n0TKGo/#m4",
+                    "ANK 20180110":"https://www.vekn.net/forum/rules-questions/76362-undead-persistence#84839"
                 }
             }
         ],
@@ -105236,7 +105382,8 @@
             {
                 "text":"[for] The optional press can only be used during the current round.",
                 "refs":{
-                    "TOM 19960521":"https://usenet.krcg.org/t/poYD3n0TKGo/#m4"
+                    "TOM 19960521":"https://usenet.krcg.org/t/poYD3n0TKGo/#m4",
+                    "ANK 20180110":"https://www.vekn.net/forum/rules-questions/76362-undead-persistence#84839"
                 }
             },
             {
@@ -105867,10 +106014,12 @@
                 }
             },
             {
-                "text":"[PRE] If the combat continues or a new combat begins, the after combat effect does not happen/is not usable (e.g. {101507|Psyche!}, {101950|Telepathic Tracking}).\n(Partial reversal of RTR 20010711)",
+                "text":"[PRE] If the combat continues or another combat is queued, the after combat effect does not happen/is not usable (e.g. {101507|Psyche!}, {101950|Telepathic Tracking}, {102328|Hedonism}). (Partial reversal of RTR 20010711).",
                 "refs":{
                     "RTR 20020501":"https://usenet.krcg.org/t/M1snoR2msbQ/#m0",
-                    "LSJ 19980109":"https://usenet.krcg.org/t/d2U51Uw0Hfg/#m1"
+                    "LSJ 19980109":"https://usenet.krcg.org/t/d2U51Uw0Hfg/#m1",
+                    "ANK 20250613":"https://www.vekn.net/forum/rules-questions/82396-queued-combats#114683",
+                    "ANK 20250613-2":"https://www.vekn.net/forum/rules-questions/82396-queued-combats#114687"
                 }
             }
         ],
@@ -106859,7 +107008,8 @@
             {
                 "text":"[CEL] The optional press can only be used during the current round.",
                 "refs":{
-                    "TOM 19960521":"https://usenet.krcg.org/t/poYD3n0TKGo/#m4"
+                    "TOM 19960521":"https://usenet.krcg.org/t/poYD3n0TKGo/#m4",
+                    "ANK 20180110":"https://www.vekn.net/forum/rules-questions/76362-undead-persistence#84839"
                 }
             }
         ],
@@ -111160,6 +111310,12 @@
                 "refs":{
                     "ANK 20201229-2":"https://www.vekn.net/forum/rules-questions/78958-weighted-walking-stick-with-1-counter-remaining#101326"
                 }
+            },
+            {
+                "text":"Damage done to a minion who is immune to it is still inflicted (unsuccessfully), so counters are still burned.",
+                "refs":{
+                    "ANK 20210324-1":"https://www.vekn.net/forum/rules-questions/79087-damage-immunity#101937"
+                }
             }
         ],
         "set":{
@@ -111258,7 +111414,8 @@
             {
                 "text":"[POT] The optional press can only be used during the current round.",
                 "refs":{
-                    "TOM 19960521":"https://usenet.krcg.org/t/poYD3n0TKGo/#m4"
+                    "TOM 19960521":"https://usenet.krcg.org/t/poYD3n0TKGo/#m4",
+                    "ANK 20180110":"https://www.vekn.net/forum/rules-questions/76362-undead-persistence#84839"
                 }
             }
         ],
