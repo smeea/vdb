@@ -66,6 +66,7 @@ import {
   SHOW_LEGACY_IMAGE,
   SHOW_PLAYTEST_IMAGES,
   SHOW_PLAYTEST_NAMES,
+  SHOW_EMPTY_REPORTS,
   SRC,
   SURPLUS_KEY,
   TDA_SEARCH_SORT,
@@ -136,6 +137,7 @@ export const AppProvider = ({ children }) => {
     [RECENT_DECKS]: recentDecks,
     [SHOW_PLAYTEST_NAMES]: showPlaytestNames,
     [SHOW_PLAYTEST_IMAGES]: showPlaytestImages,
+    [SHOW_EMPTY_REPORTS]: showEmptyReports,
   } = useSnapshot(settings);
 
   const toggleShowImage = () => (settings[SHOW_IMAGE] = !showImage);
@@ -147,6 +149,7 @@ export const AppProvider = ({ children }) => {
   const toggleLimitedOnlyDecks = () => (settings[LIMITED_ONLY_DECKS] = !limitedOnlyDecks);
   const toggleShowPlaytestNames = () => (settings[SHOW_PLAYTEST_NAMES] = !showPlaytestNames);
   const toggleShowPlaytestImages = () => (settings[SHOW_PLAYTEST_IMAGES] = !showPlaytestImages);
+  const toggleShowEmptyReports = () => (settings[SHOW_EMPTY_REPORTS] = !showEmptyReports);
 
   const setCryptSearchSort = (value) => (settings[CRYPT_SEARCH_SORT] = value);
   const setCryptDeckSort = (value) => (settings[CRYPT_DECK_SORT] = value);
@@ -582,6 +585,8 @@ export const AppProvider = ({ children }) => {
         toggleShowPlaytestNames,
         showPlaytestImages,
         toggleShowPlaytestImages,
+        showEmptyReports,
+        toggleShowEmptyReports,
         showFloatingButtons,
         setShowFloatingButtons,
         showMenuButtons,

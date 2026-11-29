@@ -38,6 +38,8 @@ const PlaytestReportsAll = () => {
     toggleShowPlaytestNames,
     showPlaytestImages,
     toggleShowPlaytestImages,
+    showEmptyReports,
+    toggleShowEmptyReports,
     preconDecks,
     cryptCardBase,
     libraryCardBase,
@@ -195,6 +197,11 @@ const PlaytestReportsAll = () => {
               <div className="print:hide flex whitespace-nowrap">
                 <Toggle isOn={!showPlaytestNames} handleClick={toggleShowPlaytestNames}>
                   Hide Usernames
+                </Toggle>
+              </div>
+              <div className="print:hide flex whitespace-nowrap">
+                <Toggle isOn={!showEmptyReports} handleClick={toggleShowEmptyReports}>
+                  Hide Empty Reports
                 </Toggle>
               </div>
             </div>

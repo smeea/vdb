@@ -45,13 +45,14 @@ const Report = ({ id, text, score, isPlayed }) => {
 };
 
 const PlaytestReportEntry = ({ value }) => {
-  const { username } = useApp();
+  const { showEmptyReports, username } = useApp();
 
   return (
     <div className="flex basis-full flex-col gap-4">
       {Object.keys(value)
         .sort((a, b) => value[a][TEXT] < value[b][TEXT])
         .sort((a, b) => value[a][SCORE] < value[b][SCORE])
+        .filter((id) => showEmptyReports || value[id][TEXT].trim())
         .map((id) => {
           return (
             <div
