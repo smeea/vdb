@@ -14,7 +14,7 @@ import {
 import { getIsPlaytest } from "@/utils";
 
 const importDeck = async (deckText, cryptCardBase, libraryCardBase, isPlaytester) => {
-  const { default: unidecode } = await import("unidecode");
+  const { transliterate } = await import("transliteration/latin");
 
   const cardbase = {};
   Object.values(cryptCardBase).forEach((card) => {
@@ -36,7 +36,7 @@ const importDeck = async (deckText, cryptCardBase, libraryCardBase, isPlaytester
   });
 
   const minifyCardName = (n) => {
-    let name = unidecode(n).toLowerCase();
+    let name = transliterate(n).toLowerCase();
     if (name.startsWith("the ")) {
       name = `${name.replace(/^the /, "")}, the`;
     }

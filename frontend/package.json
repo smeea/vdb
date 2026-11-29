@@ -40,7 +40,7 @@
     "recharts": "^3.11.2",
     "tailwind-merge": "^3.7.1",
     "tailwindcss": "^4.3.5",
-    "unidecode": "^1.1.0",
+    "transliteration": "^2.7.0",
     "valtio": "^2.3.2",
     "valtio-persist": "^2.2.5",
     "vite": "^8.4.0",

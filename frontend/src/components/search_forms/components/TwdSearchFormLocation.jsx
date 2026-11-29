@@ -17,7 +17,7 @@ const TwdSearchFormLocation = ({ value, form }) => {
 
   const loadOptions = async (inputValue, target) => {
     if (inputValue.length >= 3) {
-      const { default: unidecode } = await import("unidecode");
+      const { transliterate } = await import("transliteration/latin");
       const data = target === "cities" ? cities : countries;
 
       return data
@@ -25,9 +25,9 @@ const TwdSearchFormLocation = ({ value, form }) => {
           if (target === "cities" && !v.includes(value.country)) {
             return false;
           }
-          return unidecode(v.replace(/,.*$/, ""))
+          return transliterate(v.replace(/,.*$/, ""))
             .toLowerCase()
-            .includes(unidecode(inputValue).toLowerCase());
+            .includes(transliterate(inputValue).toLowerCase());
         })
         .map((v) => {
           return {

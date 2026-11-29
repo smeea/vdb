@@ -12,10 +12,10 @@ const TwdSearchFormPlayer = ({ inPda, value, form }) => {
 
   const loadOptions = async (inputValue) => {
     if (inputValue.length >= 3) {
-      const { default: unidecode } = await import("unidecode");
+      const { transliterate } = await import("transliteration/latin");
 
       return players
-        .filter((v) => unidecode(v).toLowerCase().includes(unidecode(inputValue).toLowerCase()))
+        .filter((v) => transliterate(v).toLowerCase().includes(transliterate(inputValue).toLowerCase()))
         .map((v) => {
           return {
             label: v,
