@@ -10,7 +10,6 @@ import {
   SCORE,
   TEXT,
   USERNAME,
-  XLSX,
 } from "@/constants";
 
 export const submitReport = (id, value, isPrecon) => {
@@ -40,8 +39,7 @@ export const updateProfile = (target, value) => {
 };
 
 export const exportXlsx = async (reports, users, cryptCardBase, libraryCardBase, preconDecks) => {
-  const xlsx = await import("xlsx");
-  const workbook = xlsx.utils.book_new();
+  const { default: writeExcelFile } = await import("write-excel-file/browser");
 
   const cardsData = Object.keys(reports)
     .filter((id) => !Number.isNaN(Number(id)))
@@ -60,55 +58,63 @@ export const exportXlsx = async (reports, users, cryptCardBase, libraryCardBase,
   const generalData = reports[GENERAL];
 
   const getSheet = (data) => {
-    const reports = Object.entries(data).map((value) => {
-      const [username, report] = value;
-      const user = users[username];
+    return [
+      [  "User",   "Is Played",   "Score",   "Report",   "Games",   "Liaison"],
+      ...Object.entries(data).map((value) => {
+        const [username, report] = value;
+        const user = users[username];
 
-      return {
-        User: username,
-        "Is Played": report.isPlayed ? "Y" : "N",
-        Score: report[SCORE],
-        Report: report[TEXT],
-        Games: user.games,
-        Liaison: user.liaison,
-      };
-    });
-
-    return xlsx.utils.json_to_sheet(reports);
+        return [
+          username,
+          report.isPlayed ? "Y" : "N",
+          report[SCORE],
+          report[TEXT],
+          user.games,
+          user.liaison,
+        ];
+      })
+    ];
   };
 
-  const generalReports = Object.keys(generalData).map((username) => {
-    const user = users[username];
 
-    return {
-      User: username,
-      Report: generalData[username],
-      Games: user.games,
-      Liaison: user.liaison,
-    };
+  const sheetData = [];
+
+  sheetData.push({
+    sheet: "General",
+    data: [
+      ["User", "Report", "Games", "Liaison"],
+      ...Object.keys(generalData).map((username) => {
+        return [
+          username,
+          generalData[username],
+          users[username].games,
+          users[username].liaison,
+        ]
+      })
+    ]
   });
-  const generalSheet = xlsx.utils.json_to_sheet(generalReports);
-  generalSheet["!cols"] = [{ wch: 15 }, { wch: 60 }, { wch: 8 }, { wch: 15 }];
-  xlsx.utils.book_append_sheet(workbook, generalSheet, "General");
 
   Object.entries(preconsData).forEach((i) => {
     const [id, reportsData] = i;
     if (!preconDecks[`${PLAYTEST}:${id}`]) return;
-    const sheet = getSheet(reportsData);
-    sheet["!cols"] = [{ wch: 15 }, { wch: 8 }, { wch: 8 }, { wch: 60 }, { wch: 8 }, { wch: 15 }];
-    const sheetName = `P ${preconDecks[`${PLAYTEST}:${id}`][NAME].replace(/\W+/g, " ").substring(0, 20)}`;
-    xlsx.utils.book_append_sheet(workbook, sheet, sheetName);
+
+    sheetData.push({
+      sheet: `P ${preconDecks[`${PLAYTEST}:${id}`][NAME].replace(/\W+/g, " ").substring(0, 20)}`,
+      data: getSheet(reportsData),
+    });
   });
+
 
   Object.entries(cardsData).forEach((i) => {
     const [cardid, reportsData] = i;
     const cardBase = cardid > 200000 ? cryptCardBase : libraryCardBase;
     if (!cardBase[cardid]) return;
-    const sheet = getSheet(reportsData);
-    sheet["!cols"] = [{ wch: 15 }, { wch: 8 }, { wch: 8 }, { wch: 60 }, { wch: 8 }, { wch: 15 }];
-    const sheetName = `${cardid > 200000 ? "C" : "L"} ${cardBase[cardid][NAME].replace(/\W+/g, " ").substring(0, 20)}`;
-    xlsx.utils.book_append_sheet(workbook, sheet, sheetName);
+
+    sheetData.push({
+      sheet: `${cardid > 200000 ? "C" : "L"} ${cardBase[cardid][NAME].replace(/\W+/g, " ").substring(0, 20)}`,
+      data: getSheet(reportsData),
+    });
   });
 
-  return xlsx.write(workbook, { type: "array", bookType: XLSX });
+  return await writeExcelFile(sheetData).toBlob()
 };

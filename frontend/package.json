@@ -47,6 +47,7 @@
     "vite-plugin-compression2": "^2.5.4",
     "vite-plugin-pwa": "^2.0.0",
     "vite-plugin-svgr": "^5.2.0",
+    "write-excel-file": "^4.1.6",
     "xlsx": "https://cdn.sheetjs.com/xlsx-0.20.3/xlsx-0.20.3.tgz"
   },
   "allowScripts": {
