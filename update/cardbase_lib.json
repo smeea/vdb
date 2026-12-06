@@ -58,7 +58,7 @@
             }
         },
         "text":"Weapon: gun.\nStrike: 2R damage, with 1 optional maneuver each combat.",
-        "twd":441,
+        "twd":442,
         "type":"Equipment",
         "v5":true
     },
@@ -125,7 +125,7 @@
             }
         },
         "text":"Unique mortal with 2 life. 1 strength, 0 bleed.\nYou can burn 47th Street Royals to reduce a bleed against you by 3.",
-        "twd":8,
+        "twd":9,
         "type":"Ally",
         "v5":true
     },
@@ -776,7 +776,7 @@
             }
         },
         "text":"+1 stealth action.\n(D) Enter combat with a minion. At the end of that combat, if only one combatant is ready, the controller of the opposing minion burns 1 pool.",
-        "twd":9,
+        "twd":10,
         "type":"Action",
         "v5":true
     },
@@ -1640,7 +1640,7 @@
             }
         },
         "text":"Only usable during a bleed action.\n[pre] +1 bleed, with an additional +1 bleed if this vampire is Toreador (limited).\n[PRE] +2 bleed, with an additional +1 bleed if this vampire is Toreador (limited).",
-        "twd":307,
+        "twd":308,
         "type":"Action Modifier",
         "v5":true
     },
@@ -1917,7 +1917,7 @@
             }
         },
         "text":"Unique location.\nAfter an Banu Haqim you control successfully bleeds a Methuselah, put the pool lost by that Methuselah on this card. During the polling step of a political action, you can burn X counters from this card to give a vampire you control +X votes.",
-        "twd":62,
+        "twd":64,
         "type":"Master",
         "v5":true
     },
@@ -2868,7 +2868,7 @@
             }
         },
         "text":"Unique. Requires a ready Anarch.\nPut this card in play. You can lock this card to give an Anarch you control +1 intercept. You can lock this card after an Anarch successfully hunts to add 1 blood to that Anarch.",
-        "twd":244,
+        "twd":246,
         "type":"Master",
         "v5":true
     },
@@ -2930,7 +2930,7 @@
             }
         },
         "text":"Unique location.\nYou can lock this card to give an Anarch +1 stealth.",
-        "twd":316,
+        "twd":318,
         "type":"Master",
         "v5":true
     },
@@ -2990,7 +2990,7 @@
             }
         },
         "text":"Put this card in play. A Methuselah not controlling a ready Anarch burns 1 pool during their unlock phase. Vampires can call a referendum to burn this card as a +1 stealth political action.",
-        "twd":210,
+        "twd":211,
         "type":"Master",
         "v5":true
     },
@@ -3053,7 +3053,7 @@
             }
         },
         "text":"+1 stealth action. Requires a ready, non-anarch, titled vampire.\nThis vampire becomes Anarch. If he or she had a city title, put this card on him or her as a title card to represent the title of baron of the same city. Minions without titles cannot block this action.",
-        "twd":4,
+        "twd":5,
         "type":"Action",
         "v5":false
     },
@@ -3164,7 +3164,7 @@
             }
         },
         "text":"Successful referendum means each Methuselah burns 1 pool for each minion they control.",
-        "twd":452,
+        "twd":458,
         "type":"Political Action",
         "v5":true
     },
@@ -3420,7 +3420,7 @@
             }
         },
         "text":"Only one Ancient Influence can be played or called in a game.\nSuccessful referendum means each Methuselah can choose a ready vampire they control. Each Methuselah gains pool equal to their chosen vampire's capacity, then burns 5 pool.",
-        "twd":482,
+        "twd":485,
         "type":"Political Action",
         "v5":true
     },
@@ -3480,7 +3480,7 @@
             }
         },
         "text":"Successful referendum means each Methuselah burns 1 pool for each minion they control.",
-        "twd":469,
+        "twd":475,
         "type":"Political Action",
         "v5":true
     },
@@ -4263,7 +4263,7 @@
             }
         },
         "text":"+1 stealth action. Unique.\nPut this card in play. You can lock Aranthebes to give a minion controlled by your predator -1 stealth. While Aranthebes is unlocked, vampires with capacity 4 or less get -1 bleed against you. Vampires with capacity 5 or more can shuffle Aranthebes into your library as a (D) action.",
-        "twd":542,
+        "twd":543,
         "type":"Action",
         "v5":true
     },
@@ -4557,7 +4557,7 @@
             }
         },
         "text":"Out-of-turn. Only usable if a minion is bleeding you and the bleed amount is 4 or more, after blocks are declined.\nBurn the acting minion. (The action is not successful.)",
-        "twd":813,
+        "twd":818,
         "type":"Master",
         "v5":true
     },
@@ -4982,7 +4982,7 @@
             }
         },
         "text":"+1 stealth action.\n[ani] Put this card in play. During your unlock phase, your prey burns 1 pool. You can burn only 1 pool each turn with Army of Rats cards. Minions can burn this card as a (D) action.",
-        "twd":318,
+        "twd":320,
         "type":"Action",
         "v5":true
     },
@@ -5075,7 +5075,7 @@
             }
         },
         "text":"Unique location. Requires a ready primogen.\nAfter a primogen you control performs a successful action, you can lock this location to unlock that primogen. Titled Camarilla vampires can steal this location as a (D) action.",
-        "twd":0,
+        "twd":2,
         "type":"Master",
         "v5":true
     },
@@ -5672,7 +5672,7 @@
             }
         },
         "text":"Only one Ashur Tablets can be played each turn.\nPut this card in play. If you control three copies of this card, remove all copies in play (even controlled by other Methuselahs) from the game to gain 3 pool and choose up to thirteen library cards from your ash heap; move one of the chosen cards to your hand and shuffle the others into your library.",
-        "twd":580,
+        "twd":584,
         "type":"Master",
         "v5":false
     },
@@ -5768,7 +5768,7 @@
             }
         },
         "text":"Unique location. Hunting ground.\nDuring your unlock phase, a ready vampire you control can gain 1 blood. A vampire can gain blood from only one hunting ground each turn.",
-        "twd":103,
+        "twd":104,
         "type":"Master",
         "v5":true
     },
@@ -6700,7 +6700,7 @@
             }
         },
         "text":"Unique location.\nLock to give a Gangrel you control +1 stealth.",
-        "twd":224,
+        "twd":226,
         "type":"Master",
         "v5":true
     },
@@ -6774,7 +6774,7 @@
             }
         },
         "text":"Requires a baron. Only usable if a minion is bleeding you, after blocks are declined.\nLock this reacting vampire. Change the target of the bleed to another Methuselah other than the acting minion's controller (that Methuselah can attempt to block).",
-        "twd":351,
+        "twd":359,
         "type":"Reaction",
         "v5":true
     },
@@ -7063,7 +7063,7 @@
             }
         },
         "text":"Choose a ready younger vampire. Successful referendum means the chosen vampire is moved to the uncontrolled region (breaking any temporary control effects); any cards and counters on the chosen vampire stay with them but are out of play as long as the chosen vampire remains uncontrolled.",
-        "twd":647,
+        "twd":652,
         "type":"Political Action",
         "v5":true
     },
@@ -7205,7 +7205,7 @@
             }
         },
         "text":"Unique location.\nYou can lock this location if a minion you control successfully blocks; during the resulting combat, neither combatant can use equipment and during the first round of that combat, both combatants take 1R environmental damage during normal strike resolution.",
-        "twd":0,
+        "twd":1,
         "type":"Master",
         "v5":true
     },
@@ -7324,7 +7324,7 @@
             }
         },
         "text":"Unique location.\nYou can lock this card to discard a card (draw up afterward).",
-        "twd":518,
+        "twd":521,
         "type":"Master",
         "v5":true
     },
@@ -7747,7 +7747,7 @@
             }
         },
         "text":"Only usable before range is determined. A vampire can play only one Bear's Skin each combat.\n[ani][pro] This round, this vampire gets +1 strength and can prevent 1 damage.\n[ANI][PRO] This combat, this vampire gets +1 strength and can prevent 1 damage each round.",
-        "twd":24,
+        "twd":25,
         "type":"Combat",
         "v5":true
     },
@@ -7950,7 +7950,7 @@
             }
         },
         "text":"Only usable on the first round of combat.\n[obf] Maneuver.\n[OBF] Strike: dodge.",
-        "twd":67,
+        "twd":68,
         "type":"Combat",
         "v5":false
     },
@@ -8341,7 +8341,7 @@
             }
         },
         "text":"Only usable during the polling step of a political action.\n[pre] This vampire gets +2 votes.\n[PRE] This vampire gets +4 votes.",
-        "twd":287,
+        "twd":288,
         "type":"Action Modifier",
         "v5":true
     },
@@ -8707,7 +8707,7 @@
             }
         },
         "text":"Event.\nEach Methuselah gets +2 hand size for each victory point he or she has.",
-        "twd":103,
+        "twd":105,
         "type":"Event",
         "v5":false
     },
@@ -8788,7 +8788,7 @@
             }
         },
         "text":"Unique location. Requires a ready Sabbat vampire.\nOnce each turn, a Sabbat vampire can call a referendum to have their controller gain 2 pool as a +1 stealth political action. Changeling allies can burn this location as a +1 stealth (D) action.",
-        "twd":83,
+        "twd":84,
         "type":"Master",
         "v5":true
     },
@@ -9305,7 +9305,7 @@
             }
         },
         "text":"[obt] +1 stealth.\n[OBT] Only usable by a ready vampire other than the acting minion if a minion attempts to block. Lock this modifying vampire to have that attempt fail; the blocking minion cannot attempt to block this action again.",
-        "twd":95,
+        "twd":96,
         "type":"Action Modifier",
         "v5":false
     },
@@ -9372,7 +9372,7 @@
             }
         },
         "text":"Unique master.\nPut this card into play. During your unlock phase, lock this card or burn 1 pool. You may lock this card to cancel a non-out-of-turn master card played by another Methuselah as that card is played. That card has no effect (no cost is paid), and that Methuselah gains another master phase action.",
-        "twd":94,
+        "twd":96,
         "type":"Master",
         "v5":false
     },
@@ -10531,7 +10531,7 @@
             }
         },
         "text":"Put this card on a vampire you control. During their master phase, this vampire's controller can move 1 blood from this vampire to their pool or from their pool to this vampire.",
-        "twd":1336,
+        "twd":1338,
         "type":"Master",
         "v5":true
     },
@@ -11134,7 +11134,7 @@
             }
         },
         "text":"Unique equipment.\nThe vampire with this equipment may burn this card to prevent 2 points of damage in combat or to gain 2 blood (ignore excess blood).",
-        "twd":43,
+        "twd":45,
         "type":"Equipment",
         "v5":false
     },
@@ -12279,7 +12279,7 @@
             }
         },
         "text":"Only usable during a bleed action.\n[dom] +1 bleed (limited).\n[DOM] +1 stealth and +1 bleed (limited).",
-        "twd":490,
+        "twd":492,
         "type":"Action Modifier",
         "v5":true
     },
@@ -12852,7 +12852,7 @@
             }
         },
         "text":"Requires an Anarch. More than one Discipline can be used to play this card. (D) Bleed.\n[ani] The bleed is with +1 bleed.\n[obf] If the bleed is successful, you can lock a minion controlled by the target Methuselah.\n[pre] If the bleed is successful, add 1 blood to a vampire in your uncontrolled region.",
-        "twd":48,
+        "twd":49,
         "type":"Action",
         "v5":true
     },
@@ -12911,7 +12911,7 @@
             }
         },
         "text":"[nec] [ACTION MODIFIER] Only usable during an action to recruit or employ a wraith. +2 stealth.\n[NEC] [COMBAT] Strike: 1 aggravated damage.",
-        "twd":75,
+        "twd":76,
         "type":"Action Modifier/Combat",
         "v5":false
     },
@@ -13227,7 +13227,7 @@
             }
         },
         "text":"Unique location.\n+1 hand size. Minions you control can unlock after resolution of a successful action to equip with a non-electronic, non-vehicle, non-weapon equipment card from your hand; a minion can unlock only once this way each turn. Non-electronic, non-vehicle, non-weapon equipment cards cost minions you control -1 blood or pool to equip.",
-        "twd":59,
+        "twd":61,
         "type":"Master",
         "v5":true
     },
@@ -14295,7 +14295,7 @@
             }
         },
         "text":"+1 stealth action.\n[aus][dem] Add 2 blood to a younger vampire with Dementation [dem] in your uncontrolled region.\n[AUS][DEM] As above, but add 3 blood.",
-        "twd":66,
+        "twd":67,
         "type":"Action",
         "v5":false
     },
@@ -14568,7 +14568,7 @@
             }
         },
         "text":"Unique. Requires a justicar or Inner Circle member.\nPut this card in play with 4 counters. During a political action performed by a Camarilla vampire you control or its polling step, you can burn 1 counter from this card to give the acting vampire +1 stealth or to give each non-Camarilla vampire -1 vote. If this card has no counters, burn it.",
-        "twd":62,
+        "twd":64,
         "type":"Master",
         "v5":true
     },
@@ -14763,7 +14763,7 @@
             }
         },
         "text":"Requires a titled Camarilla vampire.\nChoose a Methuselah and allocate 5 points among two or more other Methuselahs. Successful referendum means each Methuselah burns 1 pool for each point allocated and the chosen Methuselah gains 1 pool.",
-        "twd":105,
+        "twd":113,
         "type":"Political Action",
         "v5":true
     },
@@ -15062,7 +15062,7 @@
             }
         },
         "text":"Unique location.\nYou can lock this location after resolution of a successful action requiring Hecata or Oblivion [obl] to add 1 blood to a Hecata you control.",
-        "twd":24,
+        "twd":25,
         "type":"Master",
         "v5":true
     },
@@ -15289,7 +15289,7 @@
             }
         },
         "text":"Requires a ready Anarch. Unique location. Hunting ground.\nDuring your unlock phase, a ready Anarch you control can gain 1 blood, and, if you control a ready baron, another ready Anarch you control can gain 1 blood as well. A vampire can gain blood from only one hunting ground each turn.",
-        "twd":349,
+        "twd":357,
         "type":"Master",
         "v5":true
     },
@@ -15342,7 +15342,7 @@
             }
         },
         "text":"Unique mortal with 2 life. 0 strength, 0 bleed.\nCarlton can strike: 1R damage. Once each combat, he can strike: dodge. Carlton gets +1 intercept against vampires. During your discard phase, you can burn Carlton to burn a vampire who has committed diablerie since your last turn.",
-        "twd":860,
+        "twd":861,
         "type":"Ally",
         "v5":false
     },
@@ -15489,7 +15489,7 @@
             }
         },
         "text":"Only usable before range is determined. A vampire can play only one Carrion Crows each combat.\n[ani] This combat, the opposing minion takes 1R environmental damage each round during normal strike resolution.\n[ANI] As above, but for 2R environmental damage.",
-        "twd":449,
+        "twd":451,
         "type":"Combat",
         "v5":true
     },
@@ -16683,7 +16683,7 @@
             }
         },
         "text":"Only usable if this minion is blocked, before block resolution.\nUnlock this minion. The action ends (unsuccessfully). This minion cannot perform the same action again this turn.",
-        "twd":256,
+        "twd":257,
         "type":"Action Modifier",
         "v5":true
     },
@@ -17347,7 +17347,7 @@
             }
         },
         "text":"+1 stealth political action.\n[pre] This vampire calls a referendum listed on a political action card in your hand (play that card) or allowed by an effect in play. If the referendum passes, then the next referendum called by any vampire thereafter passes automatically.\n[PRE] As above, and this vampire gains 2 votes in that first referendum.",
-        "twd":30,
+        "twd":31,
         "type":"Action",
         "v5":false
     },
@@ -17593,7 +17593,7 @@
             }
         },
         "text":"+1 stealth action. Requires a non-sterile baron.\nPut this card in play. It becomes a 1-capacity (non-unique) Anarch vampire of the same clan as the acting vampire and must hunt this turn. You can search your library (shuffle afterward), hand and/or ash heap for a Discipline master card and put it on this new vampire.",
-        "twd":40,
+        "twd":41,
         "type":"Action",
         "v5":true
     },
@@ -18744,7 +18744,7 @@
             }
         },
         "text":"[obf] +1 stealth.\n[OBF] Only usable by a ready vampire other than the acting minion. The acting minion gets +1 stealth.",
-        "twd":742,
+        "twd":747,
         "type":"Action Modifier",
         "v5":true
     },
@@ -18828,7 +18828,7 @@
             }
         },
         "text":"Requires a prince, justicar or Inner Circle member. Only usable during the polling step of a political action before votes and ballots are cast.\nNon-Camarilla vampires cannot cast votes or ballots during this referendum.",
-        "twd":38,
+        "twd":39,
         "type":"Action Modifier",
         "v5":true
     },
@@ -18920,7 +18920,7 @@
             }
         },
         "text":"Unique location.\nAn Anarch can burn 1 blood once as they announce a bleed action to get +1 bleed during that action.",
-        "twd":281,
+        "twd":284,
         "type":"Master",
         "v5":true
     },
@@ -19335,7 +19335,7 @@
             }
         },
         "text":"Requires a titled Sabbat vampire.\nChoose a Methuselah or a location. If this acting vampire is a cardinal or regent, you can choose both instead. Successful referendum means the chosen Methuselah burns 3 pool and the chosen location is burned.",
-        "twd":27,
+        "twd":29,
         "type":"Political Action",
         "v5":true
     },
@@ -20560,7 +20560,7 @@
             }
         },
         "text":"Only usable during a bleed action.\n[dom] +2 bleed (limited).\n[DOM] +3 bleed (limited).",
-        "twd":1175,
+        "twd":1179,
         "type":"Action Modifier",
         "v5":true
     },
@@ -20756,7 +20756,7 @@
             }
         },
         "text":"Only usable during a bleed action.\n[dem] +1 bleed (limited).\n[DEM] +1 stealth and +1 bleed (limited).",
-        "twd":159,
+        "twd":160,
         "type":"Action Modifier",
         "v5":false
     },
@@ -20796,7 +20796,7 @@
             }
         },
         "text":"[obf] Reduce a younger vampire's or an ally's bleed against you by 1.\n[OBF] Only usable during a referendum before any votes and ballots are cast. Not usable on a referendum that is automatically passing. The acting vampire cannot cast any votes or ballots in this referendum. If the referendum requires a titled vampire, the referendum fails.",
-        "twd":73,
+        "twd":76,
         "type":"Reaction",
         "v5":false
     },
@@ -21324,7 +21324,7 @@
             }
         },
         "text":"+1 stealth action. Requires an Anarch. Unique.\nPut this card in play with 1 counter. During your unlock phase, add 1 counter to this card. During each other Methuselah's unlock phase, that Methuselah burns X pool and/or cards at random from their hand, where X is the number of counters on this card. Vampires can burn this card as a (D) action that costs 1 pool.",
-        "twd":161,
+        "twd":163,
         "type":"Action",
         "v5":true
     },
@@ -21614,7 +21614,7 @@
             }
         },
         "text":"Unique location.\nDuring a political action, any Methuselah can lock this location to give an acting vampire they control +1 stealth; other Methuselahs must give you 1 pool to use this effect.",
-        "twd":0,
+        "twd":1,
         "type":"Master",
         "v5":true
     },
@@ -21677,7 +21677,7 @@
             }
         },
         "text":"Equipment.\nPut 4 blood counters on this card. During your unlock phase, if the vampire with this equipment is ready, you may move 1 blood from this card to this vampire. Burn this card when it has no counters.",
-        "twd":35,
+        "twd":37,
         "type":"Equipment",
         "v5":false
     },
@@ -21790,7 +21790,7 @@
             }
         },
         "text":"Master: trifle.\nPut this card on any Black Hand vampire. This vampire may lock this card to prevent 1 point of damage in combat or to gain a blood. This card doesn't unlock as normal. This vampire may burn a blood to unlock this card during his or her unlock phase.",
-        "twd":18,
+        "twd":19,
         "type":"Master",
         "v5":false,
         "trifle":true
@@ -22232,7 +22232,7 @@
             }
         },
         "text":"Unique. Trifle.\nPut this card in play. You can lock this card to add 2 blood to a ready vampire you control. During your discard phase, your predator takes control of The Coven.",
-        "twd":645,
+        "twd":654,
         "type":"Master",
         "v5":true,
         "trifle":true
@@ -22586,7 +22586,7 @@
             }
         },
         "text":"+1 stealth action.\nX is the number of copies of this card you control. Put this card in play. During your unlock phase, your prey burns 1 pool. Minions can burn this card as a (D) action.",
-        "twd":27,
+        "twd":28,
         "type":"Action",
         "v5":true
     },
@@ -22629,7 +22629,7 @@
             }
         },
         "text":"Unique location.\nYou can lock this card as a vampire you control announces an undirected action to give that vampire +1 stealth, even if stealth is not yet needed.",
-        "twd":312,
+        "twd":316,
         "type":"Master",
         "v5":true
     },
@@ -22717,7 +22717,7 @@
             }
         },
         "text":"Requires an Anarch. Only usable after resolution of a successful action requiring an Anarch or making this vampire Anarch.\n[pro] Unlock this Anarch.\n[qui] Unlock another ready Anarch.\n[tha] Put this card in play. During your minion phase, you can burn 1 pool to unlock a ready Anarch you control.",
-        "twd":59,
+        "twd":60,
         "type":"Action Modifier",
         "v5":false
     },
@@ -23726,7 +23726,7 @@
             }
         },
         "text":"Unique mortal with 3 life. Requires an Anarch.\nIf this Anarch is blocked, they can burn 1 life from this retainer before block resolution to lock the blocking minion and continue the action as if unblocked. This retainer inflicts 1R damage on the opposing minion each round of combat during normal strike resolution.",
-        "twd":35,
+        "twd":36,
         "type":"Retainer",
         "v5":true
     },
@@ -23828,7 +23828,7 @@
             }
         },
         "text":"Only usable on a successful referendum.\nThe next referendum a vampire you control calls this turn passes automatically.",
-        "twd":76,
+        "twd":78,
         "type":"Action Modifier",
         "v5":false
     },
@@ -24127,7 +24127,7 @@
             }
         },
         "text":"Archetype. Trifle.\nPut this card on a vampire you control. Once each turn, after an action (successful or not) is resolved during which this vampire used 3 or more Disciplines to play cards, this vampire can either burn 1 blood to unlock or gain 1 blood. A vampire can have only one archetype.",
-        "twd":113,
+        "twd":115,
         "type":"Master",
         "v5":true,
         "trifle":true
@@ -24677,7 +24677,7 @@
             }
         },
         "text":"Out-of-turn.\nCancel a minion card as it is played, its cost is not paid, and put this card in play. That card cannot be played again this turn. The next card played that would cancel another Methuselah's minion card as it is played is canceled, its cost is not paid, and this card is burned instead.",
-        "twd":156,
+        "twd":158,
         "type":"Master",
         "v5":false
     },
@@ -25335,7 +25335,7 @@
             }
         },
         "text":"[obf] Only usable during a bleed action. +1 bleed (limited).\n[OBF] Only usable during the polling step of a political action. Force another vampire to abstain. After action resolution, if the referendum was successful, you can draw 1 card.",
-        "twd":0,
+        "twd":3,
         "type":"Action Modifier",
         "v5":true
     },
@@ -25814,7 +25814,7 @@
             }
         },
         "text":"Requires an Anarch.\n[ani] Only usable during an action directed at you (or a card you control). +2 intercept.\n[for] Reduce a bleed against you by 2.\n[pro] Only usable by a locked vampire. This vampire burns 1 blood to unlock.",
-        "twd":210,
+        "twd":214,
         "type":"Reaction",
         "v5":true
     },
@@ -25894,7 +25894,7 @@
             }
         },
         "text":"[ani] (D) Bleed with +1 bleed.\n[ANI] Frenzy. (D) Enter combat with and lock a vampire. The target vampire is considered the acting minion during that combat.",
-        "twd":318,
+        "twd":320,
         "type":"Action",
         "v5":true
     },
@@ -26097,7 +26097,7 @@
             }
         },
         "text":"Only usable if a minion is bleeding you, after blocks are declined.\n[dom] Lock this reacting vampire. Change the target of the bleed to another Methuselah other than the acting minion's controller (that Methuselah can attempt to block).\n[DOM] As above, but do not lock this vampire.",
-        "twd":1738,
+        "twd":1746,
         "type":"Reaction",
         "v5":true
     },
@@ -26201,7 +26201,7 @@
             }
         },
         "text":"Only usable during the polling step of a political action.\nCancel the referendum. Unlock the acting vampire. If a political action card [POLITICAL ACTION] was played to call this referendum, return it to its owner's hand (discard down afterward). Minions controlled by the acting Methuselah cannot perform the same political action again this turn.",
-        "twd":1243,
+        "twd":1251,
         "type":"Reaction",
         "v5":true
     },
@@ -26467,7 +26467,7 @@
             }
         },
         "text":"[dem] [COMBAT] Press.\n[DEM] [ACTION MODIFIER] +1 stealth.",
-        "twd":103,
+        "twd":104,
         "type":"Action Modifier/Combat",
         "v5":false
     },
@@ -26558,7 +26558,7 @@
             }
         },
         "text":"Unique.\nPut this card on a ready vampire you control. This vampire gets +1 strength. This vampire gets +1 stealth during diablerie actions. This vampire cannot recruit allies or employ retainers.",
-        "twd":78,
+        "twd":79,
         "type":"Master",
         "v5":true
     },
@@ -26719,7 +26719,7 @@
             }
         },
         "text":"+1 stealth action.\n[obt] Put this card on this vampire, then put this vampire and any other cards and counters on them out of play (breaking any temporary control effects; this card remains in play). During your influence phase, this vampire can gain 2 blood and you can choose to burn this card to return the vampire to play (in the same region as they were before), locked.\n[OBT] As above, but the vampire is unlocked as they return to play.",
-        "twd":5,
+        "twd":6,
         "type":"Action",
         "v5":false
     },
@@ -27488,7 +27488,7 @@
             }
         },
         "text":"Only one D\u00eda de los Muertos can be played in a game.\nThe first referendum a Sabbat vampire you control calls on this turn passes automatically (skip the polling step).",
-        "twd":48,
+        "twd":49,
         "type":"Master",
         "v5":true
     },
@@ -27722,7 +27722,7 @@
             }
         },
         "text":"Out-of-turn.\nCancel a minion card as it is played, and its cost is not paid. (If it was an action card, the acting minion does not lock. If it was a strike card, the minion chooses another strike.)",
-        "twd":1590,
+        "twd":1600,
         "type":"Master",
         "v5":false
     },
@@ -28034,7 +28034,7 @@
             }
         },
         "text":"+1 stealth action.\nAdd 2 blood to a younger Harbinger of Skulls in your uncontrolled region, or search your crypt for a Harbinger of Skulls, reveal them, and move them to your uncontrolled region (shuffle afterward).",
-        "twd":18,
+        "twd":19,
         "type":"Action",
         "v5":false
     },
@@ -28386,7 +28386,7 @@
             }
         },
         "text":"Choose a location and a Methuselah. Successful referendum means the chosen Methuselah takes control of the chosen location.",
-        "twd":209,
+        "twd":210,
         "type":"Political Action",
         "v5":true
     },
@@ -28863,7 +28863,7 @@
             }
         },
         "text":"Animal with 1 life.\nMinions in combat with the employer cannot strike: combat ends.",
-        "twd":45,
+        "twd":46,
         "type":"Retainer",
         "v5":true
     },
@@ -29109,7 +29109,7 @@
             }
         },
         "text":"[pot] or [pre] Only usable if a minion attempts to block. The blocking minion gets -1 intercept.\n[POT] or [PRE] Only usable as the action is announced. Choose a vampire. The chosen vampire cannot block this action.",
-        "twd":22,
+        "twd":23,
         "type":"Action Modifier",
         "v5":true
     },
@@ -29364,7 +29364,7 @@
             }
         },
         "text":"Requires an Anarch. Only usable at close range.\n[obf] Strike: burn equipment or retainer with first strike.\n[pro] Strike: hand strike, aggravated.\n[ser] Strike: steal 2 blood or life (becoming blood).",
-        "twd":143,
+        "twd":145,
         "type":"Combat",
         "v5":false
     },
@@ -29399,7 +29399,7 @@
             }
         },
         "text":"Unique werewolf with 3 life. 1 strength, 1 bleed.\nDouble Deuce has +1 stealth. If Double Deuce has 2 or fewer life during your unlock phase, he gains 1 life.",
-        "twd":35,
+        "twd":36,
         "type":"Ally",
         "v5":true
     },
@@ -30113,7 +30113,7 @@
             }
         },
         "text":"Unique.\nPut this card in play. Add 1 counter to this card each time you lock it. You can lock this card to get +2 hand size until the end of the turn. You can lock this card during your unlock phase to gain 1 pool if you have the Edge. You can lock this card to add 1 blood to a vampire in your uncontrolled region. Burn this card if it has 3 counters.",
-        "twd":2361,
+        "twd":2374,
         "type":"Master",
         "v5":true
     },
@@ -30574,7 +30574,7 @@
             }
         },
         "text":"Requires an Anarch.\n[ani] Strike: hand strike at +1 damage. This strike cannot be dodged.\n[cel] Strike: dodge, with 1 additional strike (limited).\n[pot] Strike: hand strike at +2 damage.",
-        "twd":62,
+        "twd":63,
         "type":"Combat",
         "v5":true
     },
@@ -30748,7 +30748,7 @@
             }
         },
         "text":"[pro] +1 stealth.\n[PRO] +2 stealth.",
-        "twd":387,
+        "twd":390,
         "type":"Action Modifier",
         "v5":true
     },
@@ -30799,7 +30799,7 @@
             }
         },
         "text":"[pro] Strike: combat ends.\n[PRO] As above, and unlock this vampire before combat ends.",
-        "twd":538,
+        "twd":545,
         "type":"Combat",
         "v5":true
     },
@@ -30950,7 +30950,7 @@
             }
         },
         "text":"Requires an Anarch.\nChoose one or more Methuselahs. Successful referendum means each chosen Methuselah burns 1 pool, plus 3 additional pool if they control a ready titled vampire. In this referendum, each priscus gets -1 ballot, each non-priscus titled vampire gets -1 vote, and burning the Edge is worth 1 additional vote.",
-        "twd":62,
+        "twd":64,
         "type":"Political Action",
         "v5":false
     },
@@ -31198,7 +31198,7 @@
             }
         },
         "text":"Unique location.\nLock during your influence phase to add 1 blood to a Gangrel in your uncontrolled region.",
-        "twd":273,
+        "twd":277,
         "type":"Master",
         "v5":true
     },
@@ -31562,7 +31562,7 @@
             }
         },
         "text":"[obf] +1 stealth.\n[OBF] Only usable if a minion attempts to block. That attempt fails and the blocking minion cannot attempt to block this action again.",
-        "twd":866,
+        "twd":877,
         "type":"Action Modifier",
         "v5":true
     },
@@ -32074,7 +32074,7 @@
             }
         },
         "text":"Only usable by a locked vampire.\nThis vampire unlocks and attempts to block.",
-        "twd":89,
+        "twd":90,
         "type":"Reaction",
         "v5":false
     },
@@ -32114,7 +32114,7 @@
             }
         },
         "text":"Unique location.\nYou can lock this location to give a Lasombra you control +1 stealth.",
-        "twd":152,
+        "twd":153,
         "type":"Master",
         "v5":true
     },
@@ -32244,7 +32244,7 @@
             }
         },
         "text":"Unique location.\nYou can lock this location during the polling step of a political action to give each titled Camarilla vampire you control +1 vote.",
-        "twd":83,
+        "twd":85,
         "type":"Master",
         "v5":true
     },
@@ -32275,7 +32275,7 @@
             }
         },
         "text":"Requires a primogen.\n[REACTION] +1 intercept.\n[REACTION] Only usable by a locked primogen. This primogen unlocks and attempts to block.",
-        "twd":0,
+        "twd":2,
         "type":"Reaction",
         "v5":true
     },
@@ -32379,7 +32379,7 @@
             }
         },
         "text":"Wraith with 2 life. 2 strength, 1 bleed.\nDuring your unlock phase, if you control fewer copies of Emerald Legionnaire than ready unique Harbinger of Skulls, you can remove 7 cards in your ash heap from the game to move an Emerald Legionnaire from your ash heap to the ready region with 2 life.",
-        "twd":90,
+        "twd":91,
         "type":"Ally",
         "v5":false
     },
@@ -32608,7 +32608,7 @@
             }
         },
         "text":"Requires a Sabbat vampire.\nChoose one or more Methuselahs. Successful referendum means each chosen Methuselah burns 1 pool, plus 3 additional pool if they control a ready vampire with capacity 8 or more.",
-        "twd":13,
+        "twd":14,
         "type":"Political Action",
         "v5":true
     },
@@ -32813,7 +32813,7 @@
             }
         },
         "text":"[pre][pro] +1 stealth.\n[PRE][PRO] As above, and once this action, you can burn 1 of your corruption counters from a blocking minion to have their block attempt fail, and they cannot attempt to block this action again.",
-        "twd":68,
+        "twd":70,
         "type":"Action Modifier",
         "v5":true
     },
@@ -33073,7 +33073,7 @@
             }
         },
         "text":"Unique. Requires a vampire with capacity 10 or more. Only usable after resolution of a successful bleed against your prey.\nPut this card on this vampire. This vampire gets +1 bleed. During any Methuselah's minion phase, this vampire can lock this card to take an action.",
-        "twd":547,
+        "twd":549,
         "type":"Action Modifier",
         "v5":false
     },
@@ -33120,7 +33120,7 @@
             }
         },
         "text":"Unique location.\nLock to get +1 hand size this turn. Lock during your influence phase to get +1 transfer.",
-        "twd":110,
+        "twd":111,
         "type":"Master",
         "v5":false
     },
@@ -33367,7 +33367,7 @@
             }
         },
         "text":"[obf] or [pre] (D) Bleed with +1 bleed.\n[OBF] or [PRE] As above, and if the bleed is successful (for 1 or more), this vampire can burn 1 blood to draw 1 card from your crypt.",
-        "twd":2,
+        "twd":3,
         "type":"Action",
         "v5":true
     },
@@ -33533,7 +33533,7 @@
             }
         },
         "text":"[pre] (D) Bleed with +1 bleed.\n[PRE] +1 stealth action. (D) Steal an ally controlled by another Methuselah.",
-        "twd":708,
+        "twd":709,
         "type":"Action",
         "v5":true
     },
@@ -33713,7 +33713,7 @@
             }
         },
         "text":"Unique master.\nPut this card in play. Lock this card to move a library card from your prey's ash heap to this card, face down. You may look at that card at any time. You may play the card from the Fragments as if playing it from your hand (requirements and cost, if any, apply as normal). When that card is burned, remove it from the game instead. Only 1 card can be on this card at a time. Any vampire with a capacity above 4 can steal the Fragments (and any card on it) for his or her controller as a (D) action.",
-        "twd":229,
+        "twd":231,
         "type":"Master",
         "v5":false
     },
@@ -34069,7 +34069,7 @@
             }
         },
         "text":"+1 stealth action. Unique.\n[pot][pre] Put this card in play and unlock this vampire. Minions you control get +1 strength. Burn this card during your unlock phase.\n[POT][PRE] As above, and you can burn this card to cancel an action card requiring Dementation [dem], Dominate [dom] or Presence [pre] that would target you (or a card you control) as it is played.",
-        "twd":5,
+        "twd":6,
         "type":"Action",
         "v5":false
     },
@@ -34637,7 +34637,7 @@
             }
         },
         "text":"Requires a primogen or prince.\nChoose up to two minions. Successful referendum means the chosen minions cannot play reaction cards, block or cast votes or ballots this turn.",
-        "twd":7,
+        "twd":8,
         "type":"Political Action",
         "v5":true
     },
@@ -34919,7 +34919,7 @@
             }
         },
         "text":"[aus] Only usable during an action directed at you (or a card you control). +2 intercept.\n[AUS] Only usable by a locked vampire. This vampire wakes (they ignore the requirement to be unlocked for playing reaction cards and attempting to block until the end of the action).",
-        "twd":862,
+        "twd":867,
         "type":"Reaction",
         "v5":true
     },
@@ -35020,7 +35020,7 @@
             }
         },
         "text":"Only usable during a bleed action.\n[dem] +1 bleed (limited).\n[DEM] +2 bleed (limited).",
-        "twd":158,
+        "twd":159,
         "type":"Action Modifier",
         "v5":false
     },
@@ -35215,7 +35215,7 @@
             }
         },
         "text":"Only usable by a locked Gangrel.\nThis Gangrel unlocks and attempts to block. During this action, this Gangrel can burn 1 blood to get +1 intercept. Lock this Gangrel after action resolution if they did not block this action.",
-        "twd":117,
+        "twd":119,
         "type":"Reaction",
         "v5":true
     },
@@ -35300,7 +35300,7 @@
             }
         },
         "text":"[obf] +1 stealth.\n[OBF] As above, and minions who attempt to block this action and fail become locked before action resolution.",
-        "twd":896,
+        "twd":907,
         "type":"Action Modifier",
         "v5":true
     },
@@ -35514,7 +35514,7 @@
             }
         },
         "text":"Master: unique trifle.\nPut this card in play. If you have fewer than 3 pool, you may use a master phase action to burn this card and gain 4 pool.",
-        "twd":45,
+        "twd":46,
         "type":"Master",
         "v5":false,
         "trifle":true
@@ -35960,7 +35960,7 @@
             }
         },
         "text":"Unique.\nPut this card on a ready vampire. After this vampire goes to torpor, their controller burns 3 pool. During each Methuselah's unlock phase, if this vampire is in torpor, that Methuselah burns 1 pool.",
-        "twd":858,
+        "twd":860,
         "type":"Master",
         "v5":true
     },
@@ -36063,7 +36063,7 @@
             }
         },
         "text":"Trifle.\nReveal the top card of your crypt. If it is a Hecata, draw it and add 1 blood to it; otherwise, move it to the bottom of your crypt.",
-        "twd":22,
+        "twd":23,
         "type":"Master",
         "v5":true,
         "trifle":true
@@ -36561,7 +36561,7 @@
             }
         },
         "text":"Government.\nIf an ally is burned in combat with an acting vampire, add 1 counter to this card and inflict 2 unpreventable environmental damage on the acting vampire after the combat ends. If this card has 4 counters, burn it.",
-        "twd":251,
+        "twd":252,
         "type":"Event",
         "v5":false
     },
@@ -36602,7 +36602,7 @@
             }
         },
         "text":"Put this card on a ready justicar or Inner Circle member and lock them. During this vampire's unlock phase, they burn 5 blood. If they cannot burn the blood, they are burned; otherwise, their controller moves this card to another justicar or Inner Circle member, or burns this card if there are no others.",
-        "twd":141,
+        "twd":142,
         "type":"Master",
         "v5":false
     },
@@ -37095,7 +37095,7 @@
             }
         },
         "text":"Unique melee weapon.\nStrike: strength+1 aggravated damage.",
-        "twd":21,
+        "twd":22,
         "type":"Equipment",
         "v5":true
     },
@@ -37216,7 +37216,7 @@
             }
         },
         "text":"Unique.\nPut this card in play. Once each turn, you can burn 1 pool to get +3 votes during the polling step of any referendum.",
-        "twd":46,
+        "twd":47,
         "type":"Master",
         "v5":true
     },
@@ -37393,7 +37393,7 @@
             }
         },
         "text":"+1 stealth action. Requires an Anarch.\nUnlock this vampire, choose a Discipline they have at superior, and put this card on another ready non-titled vampire you control. The attached vampire is considered Anarch and gets +1 level of the chosen Discipline. If the attached vampire changes sect, burn this card. A vampire can have only one Field Training.",
-        "twd":42,
+        "twd":43,
         "type":"Action",
         "v5":false
     },
@@ -37478,7 +37478,7 @@
             }
         },
         "text":"+1 stealth action. Requires a prince or justicar.\nAdd 4 blood to another vampire.",
-        "twd":83,
+        "twd":84,
         "type":"Action",
         "v5":true
     },
@@ -38044,7 +38044,7 @@
             }
         },
         "text":"Unique master. Requires a ready anarch.\nPut this card in play. When a minion opposing an anarch in combat leaves the ready region, the controller of that anarch may move a counter from the bank to a vampire in his or her uncontrolled region. Any vampire may call a referendum to burn this card as a +1 stealth political action.",
-        "twd":17,
+        "twd":18,
         "type":"Master",
         "v5":false
     },
@@ -38195,7 +38195,7 @@
             }
         },
         "text":"Only one Flaming Candle can be played or equipped in a game.\nThis vampire can burn 1 blood and the Flaming Candle as they announce an action to make that action unblockable by vampires.",
-        "twd":19,
+        "twd":20,
         "type":"Equipment",
         "v5":true
     },
@@ -38260,7 +38260,7 @@
             }
         },
         "text":"[cel] Maneuver or press.\n[CEL] Maneuver with 1 optional press.",
-        "twd":152,
+        "twd":154,
         "type":"Combat",
         "v5":true
     },
@@ -38490,7 +38490,7 @@
             }
         },
         "text":"Only usable before range is determined.\n[pro] This combat, if a damage is successfully inflicted on this vampire in a given round, any additional damage inflicted on this vampire in the same round is automatically prevented. Aggravated damage cannot be prevented this way.\n[PRO] As above, but aggravated damage is prevented this way as well.",
-        "twd":114,
+        "twd":115,
         "type":"Combat",
         "v5":true
     },
@@ -38719,7 +38719,7 @@
             }
         },
         "text":"Only usable before range is determined. A vampire can play only one Focus the Blood each combat.\nPut this card and 1 blood on this Banu Haqim. This vampire can burn this card to reduce the cost of a combat card they play by 1 blood.",
-        "twd":9,
+        "twd":10,
         "type":"Combat",
         "v5":false
     },
@@ -39210,7 +39210,7 @@
             }
         },
         "text":"A vampire can play only one Forced March each turn.\n[cel][for] Only usable after resolution of a successful action. Unlock this vampire.\n[CEL][FOR] +1 stealth. After action resolution, if the action was successful, this vampire can burn 1 blood to unlock.",
-        "twd":261,
+        "twd":262,
         "type":"Action Modifier",
         "v5":false
     },
@@ -39401,7 +39401,7 @@
             }
         },
         "text":"Only usable during a bleed action.\n[dom] +1 bleed (limited).\n[DOM] +3 bleed if the target Methuselah has 9 or fewer pool (limited).",
-        "twd":494,
+        "twd":497,
         "type":"Action Modifier",
         "v5":true
     },
@@ -39571,7 +39571,7 @@
             }
         },
         "text":"Not usable during a bleed action.\n[obf] +2 stealth.\n[OBF] +3 stealth.",
-        "twd":499,
+        "twd":504,
         "type":"Action Modifier",
         "v5":true
     },
@@ -39718,7 +39718,7 @@
             }
         },
         "text":"[pro] Strike: dodge.\n[PRO] Strike: combat ends. After combat ends, if this vampire was blocked, they can burn 1 blood to continue the action with +1 stealth as if unblocked, even if stealth is not yet needed. A vampire can play only one Form of Mist at superior each action.",
-        "twd":533,
+        "twd":540,
         "type":"Combat",
         "v5":true
     },
@@ -39774,7 +39774,7 @@
             }
         },
         "text":"[pro] [ACTION MODIFIER] Only usable if a minion attempts to block. The blocking minion gets -1 intercept. If this action is blocked, this vampire gets 1 optional maneuver and cannot use equipment during the resulting combat.\n[PRO] [REACTION] +1 intercept. If this vampire blocks, they get 1 optional maneuver and cannot use equipment during the resulting combat.",
-        "twd":278,
+        "twd":283,
         "type":"Action Modifier/Reaction",
         "v5":true
     },
@@ -39808,7 +39808,7 @@
             }
         },
         "text":"[pro] [COMBAT] Strike: steal 1 blood or life (becoming blood).\n[PRO] [ACTION MODIFIER] Only usable as the action is announced. +1 stealth, even if stealth is not yet needed.",
-        "twd":29,
+        "twd":30,
         "type":"Action Modifier/Combat",
         "v5":true
     },
@@ -39913,7 +39913,7 @@
             }
         },
         "text":"Only usable before range is determined. A vampire can play only one Form of the Wolf each combat.\n[pro] This vampire gets +1 strength this combat.\n[PRO] As above, and this vampire gains 1 optional press this combat.",
-        "twd":10,
+        "twd":11,
         "type":"Combat",
         "v5":true
     },
@@ -40068,7 +40068,7 @@
             }
         },
         "text":"Unique location.\nYou can lock this card to give a Ravnos +1 stealth.",
-        "twd":75,
+        "twd":76,
         "type":"Master",
         "v5":true
     },
@@ -40100,7 +40100,7 @@
             }
         },
         "text":"Unique.\nPut this card in play. After a vampire who follows the Path of Cathari you control bleeds, if the bleed is successful (for 1 or more), add 1 counter to this card; otherwise, burn 1 counter from this card. After a vampire who follows the Path of Cathari you control performs an action, you can burn 2 counters from this card to unlock them.",
-        "twd":5,
+        "twd":6,
         "type":"Master",
         "v5":true
     },
@@ -40283,7 +40283,7 @@
             }
         },
         "text":"+1 stealth action. Requires a prince or justicar.\nAdd 3 blood to a younger vampire in your uncontrolled region.",
-        "twd":66,
+        "twd":68,
         "type":"Action",
         "v5":true
     },
@@ -40599,7 +40599,7 @@
             }
         },
         "text":"Only usable after action resolution.\n[for] Only usable if the action was successful. Unlock this vampire.\n[FOR] Only usable if the action was blocked. Unlock this vampire.",
-        "twd":799,
+        "twd":804,
         "type":"Action Modifier",
         "v5":true
     },
@@ -40920,7 +40920,7 @@
             }
         },
         "text":"Put this card in play. Each ready minion you control can enter combat with a minion controlled by your prey as a (D) action. You gain 1 pool after a ready minion controlled by your prey is burned or sent to torpor. During your influence phase, burn this card and burn 1 pool for each ready minion controlled by your prey.",
-        "twd":93,
+        "twd":95,
         "type":"Master",
         "v5":true
     },
@@ -41448,7 +41448,7 @@
             }
         },
         "text":"Unique.\nPut this card in play. Gangrel you control get +1 strength. Non-Ravnos minions can burn this card as a (D) action.",
-        "twd":58,
+        "twd":60,
         "type":"Master",
         "v5":true
     },
@@ -41540,7 +41540,7 @@
             }
         },
         "text":"Unique location.\nYou can lock this location and burn 1 pool during your unlock phase to exchange one card from your hand for one card in your ash heap requiring an Anarch. You can lock this location before range is determined to end a combat involving an Anarch you control and another Anarch.",
-        "twd":301,
+        "twd":305,
         "type":"Master",
         "v5":true
     },
@@ -42411,7 +42411,7 @@
             }
         },
         "text":"Only one Giant's Blood can be played in a game.\nChoose a vampire. The chosen vampire gains enough blood to reach full capacity.",
-        "twd":1886,
+        "twd":1896,
         "type":"Master",
         "v5":true
     },
@@ -42629,7 +42629,7 @@
             }
         },
         "text":"[obf] [ACTION MODIFIER] +1 stealth.\n[obe] [ACTION MODIFIER][REACTION] Only usable if this vampire is about to enter combat with an ally. Lock that ally and end the action. (Do not lock this vampire if they are blocking.)\n[OBE] [ACTION MODIFIER] +1 stealth.",
-        "twd":43,
+        "twd":45,
         "type":"Action Modifier/Reaction",
         "v5":false
     },
@@ -43448,7 +43448,7 @@
             }
         },
         "text":"[dom] (D) Bleed with +2 bleed.\n[DOM] +1 stealth action. Add 3 blood to a younger vampire in your uncontrolled region.",
-        "twd":1263,
+        "twd":1270,
         "type":"Action",
         "v5":true
     },
@@ -44378,7 +44378,7 @@
             }
         },
         "text":"Requires a ready anarch. Do not replace until after combat.\nManeuver or press or burn 1 blood to cancel a combat card played by the opposing minion that would restrict this anarch's choice of strikes this round as it is played.",
-        "twd":60,
+        "twd":61,
         "type":"Combat",
         "v5":false
     },
@@ -44504,7 +44504,7 @@
             }
         },
         "text":"Only usable by a locked vampire during a bleed action directed at you.\n[ani] Unlock this vampire.\n[ANI] As above, with 1 optional maneuver during the resulting combat if this vampire blocks.",
-        "twd":175,
+        "twd":176,
         "type":"Reaction",
         "v5":true
     },
@@ -45558,7 +45558,7 @@
             }
         },
         "text":"Put this card in play. During a bleed action, an Banu Haqim you control can discard a combat card to get +1 bleed.",
-        "twd":70,
+        "twd":73,
         "type":"Master",
         "v5":true
     },
@@ -46100,7 +46100,7 @@
             }
         },
         "text":"Put this card on a ready vampire. Minions can enter combat with this vampire as a +1 stealth (D) action. This vampire can burn this card as a +1 stealth (D) action.",
-        "twd":316,
+        "twd":317,
         "type":"Master",
         "v5":true
     },
@@ -46359,7 +46359,7 @@
             }
         },
         "text":"Unique.\nIf the bearer is ready during your unlock phase, you can draw up to 3 cards without discarding and then move the same number of cards from your hand to the bottom of your library.",
-        "twd":1122,
+        "twd":1135,
         "type":"Equipment",
         "v5":true
     },
@@ -46393,7 +46393,7 @@
             }
         },
         "text":"+1 stealth action.\n[pre] Put this card on this vampire. This vampire gets +1 bleed. A vampire can have only one Heart of the City.\n[PRE] As above, but this vampire gets +2 bleed.",
-        "twd":123,
+        "twd":124,
         "type":"Action",
         "v5":true
     },
@@ -46701,7 +46701,7 @@
             }
         },
         "text":"Unique location.\nLock to move blood, equipment and/or retainers between any two ready vampires you control. Cannot be used during an action.",
-        "twd":286,
+        "twd":288,
         "type":"Master",
         "v5":false
     },
@@ -46977,7 +46977,7 @@
             }
         },
         "text":"+3 stealth action.\n[pot] Put this card on this vampire. This vampire gets +1 strength. This vampire can strike: burn equipment. Burn this card if this vampire is in torpor. A vampire can have only one Heroic Might.\n[POT] As above, with an additional +1 strength, and this vampire can strike: 2R damage.",
-        "twd":90,
+        "twd":91,
         "type":"Action",
         "v5":true
     },
@@ -47233,7 +47233,7 @@
             }
         },
         "text":"[for] Prevent X+1 damage.\n[FOR] As above, with 1 optional press.",
-        "twd":252,
+        "twd":253,
         "type":"Combat",
         "v5":true
     },
@@ -47482,7 +47482,7 @@
             }
         },
         "text":"[obf] [COMBAT] Cancel a combat card requiring Auspex [aus] as it is played, and its cost is not paid.\n[OBF] [ACTION MODIFIER] Cancel a reaction card requiring Auspex as it is played, and its cost is not paid.",
-        "twd":89,
+        "twd":90,
         "type":"Action Modifier/Combat",
         "v5":true
     },
@@ -48499,7 +48499,7 @@
             }
         },
         "text":"Only usable before range is determined.\n[tha] This round, this vampire can strike, ranged: steal 1 blood or life (becoming blood).\n[THA] As above, but for 2 blood or life (becoming blood).",
-        "twd":49,
+        "twd":51,
         "type":"Combat",
         "v5":true
     },
@@ -48606,7 +48606,7 @@
             }
         },
         "text":"[cel][tha] (D) Enter combat with a minion. This acting vampire gets 1 optional press during that combat.\n[CEL][THA] As above, and the opposing minion cannot strike: combat ends during the first round of that combat.",
-        "twd":42,
+        "twd":43,
         "type":"Action",
         "v5":true
     },
@@ -49477,7 +49477,7 @@
             }
         },
         "text":"Grapple. Only usable at close range before strikes are chosen. A vampire can play only one Immortal Grapple each round.\n[pot] Strikes that are not hand strikes cannot be used this round (by either combatant).\n[POT] As above, with 1 optional press. If another round of combat occurs, that round is at close range (skip the determine range step for that round).",
-        "twd":378,
+        "twd":380,
         "type":"Combat",
         "v5":true
     },
@@ -50139,7 +50139,7 @@
             }
         },
         "text":"[for] Prevent 1 damage.\n[FOR] Press, or prevent 1 damage with 1 optional press.",
-        "twd":169,
+        "twd":170,
         "type":"Combat",
         "v5":true
     },
@@ -50486,7 +50486,7 @@
             }
         },
         "text":"[cel] Press.\n[CEL] For the remainder of the combat, each time you replace a card (including when you draw to replace this card), draw an additional card and discard down to your hand size.",
-        "twd":68,
+        "twd":69,
         "type":"Combat",
         "v5":false
     },
@@ -50675,7 +50675,7 @@
             }
         },
         "text":"Allocate 3 points among one or more Methuselahs and choose one of those Methuselahs. Successful referendum means you look at the chosen Methuselah's hand and discard up to one card of your choice from it, and for each point allocated, each Methuselah burns 1 pool.",
-        "twd":0,
+        "twd":3,
         "type":"Political Action",
         "v5":true
     },
@@ -50742,7 +50742,7 @@
             }
         },
         "text":"Unique location.\n+2 transfers.",
-        "twd":1210,
+        "twd":1219,
         "type":"Master",
         "v5":true
     },
@@ -50981,7 +50981,7 @@
             }
         },
         "text":"(D) Burn the Edge to burn 3 blood from a vampire controlled by another Methuselah, or to burn 3 pool from your prey.",
-        "twd":10,
+        "twd":11,
         "type":"Action",
         "v5":false
     },
@@ -51158,7 +51158,7 @@
             }
         },
         "text":"[cel][pro] +1 stealth.\n[CEL][PRO] Only usable after resolution of a successful action. Unlock this vampire. A vampire can play only one Instantaneous Transformation at superior each turn.",
-        "twd":151,
+        "twd":152,
         "type":"Action Modifier",
         "v5":false
     },
@@ -51896,7 +51896,7 @@
             }
         },
         "text":"[pot][pre] Only usable during the polling step of a political action. This vampire gets +2 votes.\n[POT][PRE] Only usable during a bleed action. +2 bleed (limited).",
-        "twd":91,
+        "twd":92,
         "type":"Action Modifier",
         "v5":true
     },
@@ -52423,7 +52423,7 @@
             }
         },
         "text":"Unique.\nPut this card in play; it becomes a unique mortal ally with 1 life, 0 strength and 0 bleed. During your unlock phase, you can burn Jake to add up to 4 blood to a ready vampire with no blood.",
-        "twd":692,
+        "twd":694,
         "type":"Master",
         "v5":true
     },
@@ -52896,7 +52896,7 @@
             }
         },
         "text":"+1 stealth action. Requires a prince or justicar.\nPut this card in play. Each Methuselah controlling a non-Camarilla vampire burns 1 pool during their unlock phase. Methuselahs can burn a non-Camarilla vampire they control during their master phase to burn this card.",
-        "twd":105,
+        "twd":108,
         "type":"Action",
         "v5":true
     },
@@ -53466,7 +53466,7 @@
             }
         },
         "text":"Unique.\nPut this card in play. Banu Haqim get +1 stealth when bleeding. Minions can burn this card as a (D) action; Tremere get +1 stealth during that action.",
-        "twd":26,
+        "twd":27,
         "type":"Master",
         "v5":true
     },
@@ -53503,7 +53503,7 @@
             }
         },
         "text":"+1 stealth action. Unique. Not usable if any non-mandatory actions have been performed this turn.\nPut this card on this Banu Haqim and unlock them. This Banu Haqim gets +1 bleed. If your prey is ousted, you gain 4 additional pool. Burn this card during your unlock phase.",
-        "twd":57,
+        "twd":58,
         "type":"Action",
         "v5":true
     },
@@ -54147,7 +54147,7 @@
             }
         },
         "text":"[dem] (D) Bleed any Methuselah. Gain 1 pool if the bleed is successful (for 1 or more).\n[DEM] As above, with +1 bleed.",
-        "twd":183,
+        "twd":184,
         "type":"Action",
         "v5":false
     },
@@ -54257,7 +54257,7 @@
             }
         },
         "text":"Allocate 4 points among two or more Methuselahs. Successful referendum means each Methuselah burns 1 pool for each point allocated.",
-        "twd":877,
+        "twd":884,
         "type":"Political Action",
         "v5":true
     },
@@ -54451,7 +54451,7 @@
             }
         },
         "text":"[obf] or [pre] Strike: combat ends.\n[OBF] or [PRE] As above, and after combat ends, if the range is close, stun the opposing minion.",
-        "twd":5,
+        "twd":6,
         "type":"Combat",
         "v5":true
     },
@@ -54935,7 +54935,7 @@
             }
         },
         "text":"Unique location.\nYou can lock this card to give a Nosferatu you control +1 stealth.",
-        "twd":94,
+        "twd":96,
         "type":"Master",
         "v5":true
     },
@@ -56419,7 +56419,7 @@
             }
         },
         "text":"Requires an Anarch.\nPut this card on an Anarch. Allies cannot block this Anarch. Cards requiring Dominate [dom] or Presence [pre] cost other minions +1 blood while this Anarch is acting, attempting to block or in combat.",
-        "twd":32,
+        "twd":33,
         "type":"Master",
         "v5":true
     },
@@ -56502,7 +56502,7 @@
             }
         },
         "text":"Unique location. Hunting ground.\nDuring your unlock phase, a ready vampire you control can gain 1 blood. A vampire can gain blood from only one hunting ground each turn.",
-        "twd":108,
+        "twd":109,
         "type":"Master",
         "v5":true
     },
@@ -56575,7 +56575,7 @@
             }
         },
         "text":"Out-of-turn. Boon.\nGive pool to a Methuselah with no pool to keep them in the game, and put this card in play. During each of their unlock phases, you can steal 1 pool from that Methuselah. You gain any victory point gained by that Methuselah instead of them, until you are being ousted or until you have gained 1 victory point from this card. Burn this card after you have gained 1 victory point from this card.",
-        "twd":104,
+        "twd":106,
         "type":"Master",
         "v5":false
     },
@@ -56635,7 +56635,7 @@
             }
         },
         "text":"Trifle.\nAdd 1 blood to a ready vampire.",
-        "twd":194,
+        "twd":195,
         "type":"Master",
         "v5":true,
         "trifle":true
@@ -56957,7 +56957,7 @@
             }
         },
         "text":"Requires an Anarch.\n[cel] (D) Steal 1 pool from another Methuselah.\n[pot] (D) Enter combat with a minion.\n[pre] (D) Bleed with +1 bleed.",
-        "twd":57,
+        "twd":58,
         "type":"Action",
         "v5":true
     },
@@ -57045,7 +57045,7 @@
             }
         },
         "text":"Do not replace until your discard phase.\nBurn 7 cards from the top of your library to gain 3 pool.",
-        "twd":303,
+        "twd":304,
         "type":"Master",
         "v5":false
     },
@@ -57132,7 +57132,7 @@
             }
         },
         "text":"Location. While in play, this card does not count as equipment.\nThis vampire gets +1 bleed. They can burn this card before range is determined to end combat. A vampire can have only one Living Manse.",
-        "twd":70,
+        "twd":72,
         "type":"Equipment",
         "v5":true
     },
@@ -57652,7 +57652,7 @@
             }
         },
         "text":"[obf] +1 stealth. Lost in Crowds and cards named /Into Thin Air/ cannot both be played during the same action.\n[OBF] As above, but for +2 stealth.",
-        "twd":1084,
+        "twd":1096,
         "type":"Action Modifier",
         "v5":true
     },
@@ -58345,7 +58345,7 @@
             }
         },
         "text":"[aus][dem] (D) Bleed with +2 bleed.\n[AUS][DEM] (D) Put this card on a ready minion controlled by your prey. Not usable if a Madman's Quill is already on any minion controlled by your prey. Vampires with Dementation [dem] get +1 bleed against the attached minion's controller. Vampires can burn this card as an action that costs 2 blood.",
-        "twd":50,
+        "twd":51,
         "type":"Action",
         "v5":false
     },
@@ -58741,7 +58741,7 @@
             }
         },
         "text":"[pre] Strike: combat ends.\n[PRE] As above, and unlock this vampire before combat ends.",
-        "twd":836,
+        "twd":839,
         "type":"Combat",
         "v5":true
     },
@@ -59897,7 +59897,7 @@
             }
         },
         "text":"Only usable after a successful directed action.\n[obf] Put this card on the acting vampire. During an action directed at the same Methuselah (or same set of Methuselahs), this vampire may burn this card to get +1 stealth.\n[OBF] As above, but for +2 stealth.",
-        "twd":40,
+        "twd":41,
         "type":"Action Modifier",
         "v5":false
     },
@@ -60930,7 +60930,7 @@
             }
         },
         "text":"Choose another Methuselah. Successful referendum means this card is put in play. You get -1 hand size. The chosen Methuselah does not replace cards during any Methuselah's minion phase. Vampires can call a referendum to burn this card as a +1 stealth political action.",
-        "twd":39,
+        "twd":40,
         "type":"Political Action",
         "v5":true
     },
@@ -61346,7 +61346,7 @@
             }
         },
         "text":"Requires an Anarch. Only usable as the action is announced. More than one Discipline can be used to play this card.\n[dem] Choose a titled vampire or a younger vampire. The chosen vampire cannot block this action.\n[obf] +1 stealth, even if stealth is not yet needed.\n[pre] If this action is blocked, this Anarch can strike: combat ends during the first round of the resulting combat.",
-        "twd":71,
+        "twd":74,
         "type":"Action Modifier",
         "v5":false
     },
@@ -62137,7 +62137,7 @@
             }
         },
         "text":"Move any amount of blood from a vampire you control to your pool.",
-        "twd":460,
+        "twd":461,
         "type":"Master",
         "v5":true
     },
@@ -63352,7 +63352,7 @@
             }
         },
         "text":"Unique location.\n+1 hand size. Lock to give a vampire with capacity 8 or more +1 stealth.",
-        "twd":612,
+        "twd":615,
         "type":"Master",
         "v5":false
     },
@@ -63386,7 +63386,7 @@
             }
         },
         "text":"Requires an Anarch. Only usable during a bleed action.\n+X bleed (limited). X must be 1, 2 or 3.",
-        "twd":181,
+        "twd":183,
         "type":"Action Modifier",
         "v5":true
     },
@@ -63551,7 +63551,7 @@
             }
         },
         "text":"Archetype.\nPut this card on a ready vampire you control. Once each turn after a combat involving this vampire ends, this vampire can burn 1 blood to unlock if the opposing minion is not ready. A vampire can have only one archetype.",
-        "twd":72,
+        "twd":73,
         "type":"Master",
         "v5":true
     },
@@ -63579,7 +63579,7 @@
             }
         },
         "text":"[dom][pro] Only usable before range is determined. This vampire gets +1 strength this combat. A vampire can play only one Monstrous Form each round.\n[DOM][PRO] +1 stealth action. Put this card on this vampire. During combat, you can lock this card to give this vampire +1 strength this round, or 1 maneuver or press.",
-        "twd":4,
+        "twd":5,
         "type":"Action/Combat",
         "v5":true
     },
@@ -63998,7 +63998,7 @@
             }
         },
         "text":"Unique mortal with 1 life.\nThe employer gets +1 intercept.",
-        "twd":490,
+        "twd":492,
         "type":"Retainer",
         "v5":true
     },
@@ -64333,7 +64333,7 @@
             }
         },
         "text":"Animal with 1 life.\n[ani] Murder of Crows inflicts 1R damage on the opposing minion each round of combat during normal strike resolution.\n[ANI] As above, but Murder of Crows has 2 life.",
-        "twd":86,
+        "twd":87,
         "type":"Retainer",
         "v5":true
     },
@@ -64464,7 +64464,7 @@
             }
         },
         "text":"[dom] [ACTION MODIFIER] Only usable during a bleed action. +1 bleed (limited).\n[DOM] [REACTION] Only usable if a younger vampire is bleeding you, after blocks are declined. Lock this reacting vampire. Change the target of the bleed to another Methuselah other than the acting vampire's controller (that Methuselah can attempt to block).",
-        "twd":224,
+        "twd":227,
         "type":"Action Modifier/Reaction",
         "v5":false
     },
@@ -64613,7 +64613,7 @@
             }
         },
         "text":"[aus] +1 intercept.\n[AUS] Only usable if a minion controlled by your predator is bleeding you, after blocks are declined. Not usable if there are only two Methuselahs left. Lock this reacting vampire. Change the target of the bleed to your predator's predator (that Methuselah can attempt to block).",
-        "twd":759,
+        "twd":761,
         "type":"Reaction",
         "v5":true
     },
@@ -64685,7 +64685,7 @@
             }
         },
         "text":"Unique changeling with 1 life. 0 strength, 1 bleed.\nOnce each combat, Mylan can strike: dodge. He can unlock a ready non-Camarilla vampire with capacity 8 or more as a +1 stealth action. Mylan cannot block vampires.",
-        "twd":414,
+        "twd":415,
         "type":"Ally",
         "v5":false
     },
@@ -64854,7 +64854,7 @@
             }
         },
         "text":"Inconnu. Do not replace until your next unlock phase.\nMinion cards that change the target of a bleed action cost +1 blood or life.",
-        "twd":252,
+        "twd":255,
         "type":"Event",
         "v5":false
     },
@@ -65105,7 +65105,7 @@
             }
         },
         "text":"Choose one or more Methuselahs. Successful referendum means each chosen Methuselah burns 1 pool, plus 3 additional pool if they control a ready vampire with capacity 4 or less.",
-        "twd":192,
+        "twd":194,
         "type":"Political Action",
         "v5":true
     },
@@ -65678,7 +65678,7 @@
             }
         },
         "text":"Do not replace until after this action.\n(D) Take control of a location that is free or costs 1 blood or pool.",
-        "twd":4,
+        "twd":5,
         "type":"Action",
         "v5":false
     },
@@ -65806,7 +65806,7 @@
             }
         },
         "text":"[obf] (D) Bleed your predator or prey at +3 stealth. If more than 1 pool is bled with this action, ignore the excess.\n[OBF] (D) As above, but bleed at +6 stealth.",
-        "twd":29,
+        "twd":30,
         "type":"Action",
         "v5":false
     },
@@ -66259,7 +66259,7 @@
             }
         },
         "text":"[obf] Only usable at long range. Strike: combat ends.\n[OBF] Strike: combat ends.",
-        "twd":131,
+        "twd":136,
         "type":"Combat",
         "v5":true
     },
@@ -66920,7 +66920,7 @@
             }
         },
         "text":"Government.\nAny minion who successfully performs an equip action unlocks at the end of the turn.",
-        "twd":76,
+        "twd":78,
         "type":"Event",
         "v5":false
     },
@@ -67158,7 +67158,7 @@
             }
         },
         "text":"[dom][pro] [ACTION MODIFIER] +1 stealth. Allies get -1 intercept.\n[DOM][PRO] [COMBAT] Only usable before range is determined. This round, this vampire gets +1 strength and 1 optional maneuver, and can prevent 1 damage. A vampire can play only one Obedient Flesh each round.",
-        "twd":24,
+        "twd":26,
         "type":"Action Modifier/Combat",
         "v5":true
     },
@@ -67219,7 +67219,7 @@
             }
         },
         "text":"Discipline.\nPut this card on a vampire. This vampire gets +1 level of Obfuscate [obf] and +1 capacity. Cannot be put on a vampire with superior Obfuscate [OBF].",
-        "twd":174,
+        "twd":177,
         "type":"Master",
         "v5":true
     },
@@ -67814,7 +67814,7 @@
             }
         },
         "text":"Only usable by a locked minion. A minion can play only one On the Qui Vive between their unlock phases.\nThis minion wakes (they ignore the requirement to be unlocked for playing reaction cards and attempting to block until the end of the action). If this minion is an ally, they do not unlock as normal during their next unlock phase.",
-        "twd":2221,
+        "twd":2230,
         "type":"Reaction",
         "v5":true
     },
@@ -67899,7 +67899,7 @@
             }
         },
         "text":"Only usable during an action directed at you (or a card you control).\n[pro] +2 intercept.\n[PRO] Only usable by a locked vampire. This vampire unlocks and attempts to block. If they block, neither combatant can strike during the first round of the resulting combat.",
-        "twd":37,
+        "twd":39,
         "type":"Reaction",
         "v5":true
     },
@@ -68050,7 +68050,7 @@
             }
         },
         "text":"+1 stealth action. Requires a baron. Only one Open War can be played in a game.\nPut this card in play. Anarchs can enter combat with a minion as a (D) action. Anarchs can burn a location as a (D) action that costs 2 pool. Methuselahs can use a master phase action to move 1 counter from their pool to this card. If this card has 4 counters, burn it and gain 4 pool.",
-        "twd":44,
+        "twd":46,
         "type":"Action",
         "v5":true
     },
@@ -68166,7 +68166,7 @@
             }
         },
         "text":"Unique location.\nLock to give a Minister you control +1 stealth.",
-        "twd":155,
+        "twd":157,
         "type":"Master",
         "v5":true
     },
@@ -68342,7 +68342,7 @@
             }
         },
         "text":"Requires a baron. Usable by a locked baron.\nAn Anarch you control gets +1 intercept. Also usable to unlock a locked Anarch you control; that Anarch attempts to block with +1 intercept, even if intercept is not yet needed.",
-        "twd":308,
+        "twd":313,
         "type":"Reaction",
         "v5":true
     },
@@ -69029,7 +69029,7 @@
             }
         },
         "text":"A vampire can play only one Pack Alpha each round.\n[ani] Only usable before range is determined. Employ an animal retainer from your hand (requirements and cost apply as normal).\n[ANI] Burn an animal retainer employed by this vampire to put this card on this vampire. This minion gets +1 strength. A minion can have only one Pack Alpha.",
-        "twd":105,
+        "twd":106,
         "type":"Combat",
         "v5":true
     },
@@ -69149,7 +69149,7 @@
             }
         },
         "text":"This equipment card represents a location and does not count as equipment while in play. Unique.\nDuring your master phase, the vampire with this location gains 1 blood.",
-        "twd":177,
+        "twd":179,
         "type":"Equipment",
         "v5":false
     },
@@ -69390,7 +69390,7 @@
             }
         },
         "text":"Unique location. Hunting ground. Requires a ready vampire with a city title.\nDuring your unlock phase, a ready titled vampire you control can gain 2 blood. A vampire can gain blood from only one hunting ground each turn.",
-        "twd":313,
+        "twd":317,
         "type":"Master",
         "v5":true
     },
@@ -69560,7 +69560,7 @@
             }
         },
         "text":"Requires a prince or justicar.\nChoose a Methuselah who has more pool than you do and allocate 3 of their pool among 1 or more other Methuselahs (including you). Successful referendum means the pool is distributed as you chose.",
-        "twd":610,
+        "twd":614,
         "type":"Political Action",
         "v5":true
     },
@@ -69641,7 +69641,7 @@
             }
         },
         "text":"Unique location.\nDuring your master phase, you can lock this card to get +1 master phase action.",
-        "twd":744,
+        "twd":747,
         "type":"Master",
         "v5":false
     },
@@ -69691,7 +69691,7 @@
             }
         },
         "text":"Requires an Anarch.\n[obf] Reduce a bleed against you by 2.\n[pre] Only usable during the polling step of a political action. This vampire gets +2 votes.\n[pro] +1 intercept.",
-        "twd":78,
+        "twd":80,
         "type":"Reaction",
         "v5":true
     },
@@ -69738,7 +69738,7 @@
             }
         },
         "text":"[obl] Strike: combat ends.\n[OBL] Strike: combat ends. After combat ends, put this card on this vampire. This vampire can burn this card to get +1 stealth.",
-        "twd":40,
+        "twd":41,
         "type":"Combat",
         "v5":true
     },
@@ -70521,7 +70521,7 @@
             }
         },
         "text":"Requires a baron. Only usable if you control the Edge.\nChoose a titled non-Anarch vampire. Successful referendum means that you burn the edge to remove that vampire's title and burn 2 pool from his or her controller.",
-        "twd":18,
+        "twd":19,
         "type":"Political Action",
         "v5":false
     },
@@ -70859,7 +70859,7 @@
             }
         },
         "text":"Unique.\nPut this card on a ready minion. This minion cannot block. Other minions can burn this card as a (D) action.",
-        "twd":1900,
+        "twd":1907,
         "type":"Master",
         "v5":true
     },
@@ -71014,7 +71014,7 @@
             }
         },
         "text":"[pre] Only usable during the polling step of a political action. This vampire gets +3 votes.\n[PRE] Allies and younger vampires get -1 intercept.",
-        "twd":266,
+        "twd":268,
         "type":"Action Modifier",
         "v5":true
     },
@@ -71091,7 +71091,7 @@
             }
         },
         "text":"Archetype.\nPut this card on a vampire you control. Once each turn, this vampire can gain 1 blood after performing a successful action during which no reaction cards were played. A vampire can have only one archetype.",
-        "twd":591,
+        "twd":593,
         "type":"Master",
         "v5":true
     },
@@ -71671,7 +71671,7 @@
             }
         },
         "text":"(D) Enter combat with a vampire; at the end of that combat, if the opposing vampire is not ready, you can put this card on this acting vampire. This vampire gets +1 bleed. A vampire can have only one Pillars Fall.",
-        "twd":4,
+        "twd":5,
         "type":"Action",
         "v5":true
     },
@@ -71886,7 +71886,7 @@
             }
         },
         "text":"Requires an Anarch. More than one Discipline can be used to play this card. (D) Bleed.\n[obf] This is a +1 stealth action.\n[pre] The bleed is with +1 bleed.\n[pro] Put 1 corruption counter on a minion controlled by the target Methuselah if the bleed is successful (for 1 or more).",
-        "twd":67,
+        "twd":68,
         "type":"Action",
         "v5":true
     },
@@ -72481,7 +72481,7 @@
             }
         },
         "text":"Only one Political Stranglehold can be played or called in a game.\nSuccessful referendum means each Methuselah gains 3 pool for each vampire they control with capacity 8 or more.",
-        "twd":443,
+        "twd":446,
         "type":"Political Action",
         "v5":true
     },
@@ -73410,7 +73410,7 @@
             }
         },
         "text":"Unique location.\nDuring your discard phase, you can lock this location to get +1 discard phase action. If you use that discard phase action to discard a card requiring an Anarch or making a vampire Anarch, you can unlock a ready Anarch. Anarchs controlled by other Methuselahs can steal this location as a (D) action.",
-        "twd":153,
+        "twd":156,
         "type":"Master",
         "v5":true
     },
@@ -73561,7 +73561,7 @@
             }
         },
         "text":"Unique location.\nDuring your influence phase, you can add 1 blood to a vampire in your uncontrolled region. Vampires can steal this location as a (D) action.",
-        "twd":1100,
+        "twd":1106,
         "type":"Master",
         "v5":true
     },
@@ -73601,7 +73601,7 @@
             }
         },
         "text":"Unique location.\nDuring your master phase, you can lock this location to move 1 blood from a vampire with Oblivion [obl] you control to your pool or from your pool to a ready vampire with Oblivion [obl] you control. Independent vampires can burn this location as a (D) action that costs 1 blood.",
-        "twd":18,
+        "twd":19,
         "type":"Master",
         "v5":true
     },
@@ -73718,7 +73718,7 @@
             }
         },
         "text":"Master: unique location. Elysium.\nYou may lock any other unique location you control to end combat involving an acting vampire you control before range is chosen. Any vampire may steal this location for his or her controller as a (D) action.",
-        "twd":38,
+        "twd":41,
         "type":"Master",
         "v5":false
     },
@@ -75292,7 +75292,7 @@
             }
         },
         "text":"Master: Discipline.\nPut this card on a vampire. This vampire gains 1 level of Presence [pre]. Capacity increases by 1: the vampire is one generation older. Cannot be placed on a vampire with superior Presence [PRE].",
-        "twd":90,
+        "twd":91,
         "type":"Master",
         "v5":false
     },
@@ -75454,7 +75454,7 @@
             }
         },
         "text":"[cel] Strike: dodge.\n[CEL] Strike: this vampire burns 1 blood to end combat.",
-        "twd":28,
+        "twd":30,
         "type":"Combat",
         "v5":false
     },
@@ -75681,7 +75681,7 @@
             }
         },
         "text":"Unique contract. Trifle.\nChoose a ready Banu Haqim you control and put this card on a minion controlled by your prey. The chosen Banu Haqim can enter combat with the attached minion as a +1 stealth (D) action. If the attached minion is about to leave the ready region, you can burn this card to gain 3 pool.",
-        "twd":60,
+        "twd":61,
         "type":"Master",
         "v5":true,
         "trifle":true
@@ -75784,7 +75784,7 @@
             }
         },
         "text":"Requires an archbishop, priscus, cardinal or regent. Only usable during the polling step of a political action before votes and ballots are cast.\nNon-Sabbat vampires cannot cast votes or ballots during this referendum.",
-        "twd":42,
+        "twd":43,
         "type":"Action Modifier",
         "v5":true
     },
@@ -75812,7 +75812,7 @@
             }
         },
         "text":"Unique. Requires 2 or more ready vampires who follow the Path of Power and the Inner Voice.\nPut this card in play. After a referendum called by a vampire you control passes, you can lock this card to burn 1 pool from your prey.",
-        "twd":18,
+        "twd":19,
         "type":"Master",
         "v5":true
     },
@@ -76231,7 +76231,7 @@
             }
         },
         "text":"Requires a primogen. Only usable during a bleed action against you or during the polling step of a political action.\nReduce the bleed amount by 3 or this vampire gains +3 votes against the referendum.",
-        "twd":26,
+        "twd":29,
         "type":"Reaction",
         "v5":true
     },
@@ -76291,7 +76291,7 @@
             }
         },
         "text":"Put this card in play. If you would burn more than 2 pool to a bleed, you burn 2 pool instead. After a minion you control successfully bleeds, burn this card.",
-        "twd":102,
+        "twd":104,
         "type":"Master",
         "v5":true
     },
@@ -76346,7 +76346,7 @@
             }
         },
         "text":"Requires an Anarch.\n+1 intercept, with an additional +1 intercept if the acting minion is titled.",
-        "twd":130,
+        "twd":131,
         "type":"Reaction",
         "v5":true
     },
@@ -76900,7 +76900,7 @@
             }
         },
         "text":"+1 stealth hunt action.\nRemove an ally in any Methuselah's ash heap from the game to gain 3 blood or to gain 2 blood and unlock.",
-        "twd":13,
+        "twd":14,
         "type":"Action",
         "v5":true
     },
@@ -77341,7 +77341,7 @@
             }
         },
         "text":"[dom] (D) Bleed with +2 bleed.\n[DOM] (D) Put this card on a younger vampire and lock them; you still control this card. The attached vampire does not unlock as normal. During your next minion phase, burn this card to unlock the attached vampire and take control of them until the end of your turn.",
-        "twd":93,
+        "twd":94,
         "type":"Action",
         "v5":true
     },
@@ -77594,7 +77594,7 @@
             }
         },
         "text":"[cel] Maneuver.\n[CEL] Additional strike (limited).",
-        "twd":342,
+        "twd":346,
         "type":"Combat",
         "v5":true
     },
@@ -78050,7 +78050,7 @@
             }
         },
         "text":"A vampire can play only one Quickness each round.\n[cel] Additional strike (limited).\n[CEL] Additional strike that does not count against the limit.",
-        "twd":58,
+        "twd":61,
         "type":"Combat",
         "v5":true
     },
@@ -78256,7 +78256,7 @@
             }
         },
         "text":"Unique location.\nAs this location is played or its controller changes, its controller chooses a ready vampire they control. During this location's controller's unlock phase, the chosen vampire can gain 2 blood. Vampires controlled by another Methuselah can steal this location as a (D) action.",
-        "twd":742,
+        "twd":745,
         "type":"Master",
         "v5":true
     },
@@ -78405,7 +78405,7 @@
             }
         },
         "text":"Frenzy. Only usable before range is determined. A vampire can play only one Rage of Apedemak each combat.\n[ani] or [pot] This combat, you get +1 hand size and this vampire's hand strikes inflict +1 damage.\n[ANI] or [POT] As above, but this vampire's hand strikes inflict +2 damage.",
-        "twd":10,
+        "twd":11,
         "type":"Combat",
         "v5":true
     },
@@ -78623,7 +78623,7 @@
             }
         },
         "text":"[pro] [ACTION MODIFIER] +1 stealth.\n[PRO] [COMBAT] Strike: combat ends.",
-        "twd":156,
+        "twd":157,
         "type":"Action Modifier/Combat",
         "v5":true
     },
@@ -78777,7 +78777,7 @@
             }
         },
         "text":"Animal with 1 life.\n[ani] The employer gets +1 intercept.\n[ANI] As above, and while the employer is in combat, the opposing minion's controller gets -1 hand size.",
-        "twd":16,
+        "twd":17,
         "type":"Retainer",
         "v5":true
     },
@@ -79013,7 +79013,7 @@
             }
         },
         "text":"Animal with 1 life.\n[ani] The employer gets +1 intercept.\n[ANI] As above, but Raven Spy has 2 life.",
-        "twd":446,
+        "twd":448,
         "type":"Retainer",
         "v5":true
     },
@@ -79876,7 +79876,7 @@
             }
         },
         "text":"Requires an Independent or Anarch vampire with capacity 5 or more.\nAllocate 6 points among two or more other Methuselahs. Successful referendum means each Methuselah burns 1 pool for each point allocated.",
-        "twd":144,
+        "twd":145,
         "type":"Political Action",
         "v5":true
     },
@@ -80384,7 +80384,7 @@
             }
         },
         "text":"[dom] Only usable if a younger vampire is bleeding you, after blocks are declined. Lock this reacting vampire. Change the target of the bleed to another Methuselah other than the acting vampire's controller (that Methuselah can attempt to block).\n[DOM] As above, but the acting vampire can be the same age or older.",
-        "twd":318,
+        "twd":320,
         "type":"Reaction",
         "v5":true
     },
@@ -80823,7 +80823,7 @@
             }
         },
         "text":"A vampire can play only one Rego Motum each round.\n[tha] Prevent 2 damage from the opposing minion's strike.\n[THA] Prevent 4 damage from the opposing minion's strike.",
-        "twd":130,
+        "twd":131,
         "type":"Combat",
         "v5":true
     },
@@ -80958,7 +80958,7 @@
             }
         },
         "text":"Only one Reins of Power can be played or called in a game.\nSuccessful referendum means each Methuselah can choose a ready vampire they control. Each Methuselah gains 6 pool, then burns pool equal to the capacity of their predator's chosen vampire.",
-        "twd":463,
+        "twd":467,
         "type":"Political Action",
         "v5":true
     },
@@ -81166,7 +81166,7 @@
             }
         },
         "text":"[cel] or [for] +1 stealth.\n[CEL] or [FOR] Only usable if a minion attempts to block. That attempt fails and the blocking minion cannot attempt to block this action again.",
-        "twd":19,
+        "twd":21,
         "type":"Action Modifier",
         "v5":true
     },
@@ -81792,7 +81792,7 @@
             }
         },
         "text":"[cel] [COMBAT] Press, or maneuver with 1 optional press.\n[CEL] [ACTION MODIFIER] +1 stealth.",
-        "twd":199,
+        "twd":201,
         "type":"Action Modifier/Combat",
         "v5":true
     },
@@ -82479,7 +82479,7 @@
             }
         },
         "text":"Only usable during a bleed action.\n[pre][pro] +1 bleed (limited), or +1 stealth and +1 bleed (limited).\n[PRE][PRO] As above, and if the bleed is successful, this vampire can burn 2 of your corruption counters from a minion controlled by the target Methuselah to unlock.",
-        "twd":72,
+        "twd":74,
         "type":"Action Modifier",
         "v5":true
     },
@@ -82801,7 +82801,7 @@
             }
         },
         "text":"Requires a baron.\nChoose X ready unlocked Anarchs you control and allocate 2X points among one or more Methuselahs, locations, and equipment. Successful referendum means each chosen Anarch is locked, each Methuselah burns 1 pool for each point allocated, and each location or equipment allocated a point is burned.",
-        "twd":112,
+        "twd":115,
         "type":"Political Action",
         "v5":true
     },
@@ -82851,7 +82851,7 @@
             }
         },
         "text":"(D) Burn a location and burn 2 pool from its controller.",
-        "twd":123,
+        "twd":124,
         "type":"Action",
         "v5":true
     },
@@ -83853,7 +83853,7 @@
             }
         },
         "text":"[for] Prevent 1 damage.\n[FOR] Burn 1 blood to prevent all damage from the opposing minion's strikes this round.",
-        "twd":372,
+        "twd":373,
         "type":"Combat",
         "v5":true
     },
@@ -84232,7 +84232,7 @@
             }
         },
         "text":"[pot] Strike: hand strike at +2 damage.\n[POT] Strike: hand strike at +3 damage.",
-        "twd":47,
+        "twd":48,
         "type":"Combat",
         "v5":true
     },
@@ -84649,7 +84649,7 @@
             }
         },
         "text":"Choose one or more Methuselahs. If this referendum is successful, put this card into play. Each chosen Methuselah receives two master phase actions during his or her master phase (instead of one). Any vampire can call a referendum to burn this card as a +1 stealth political action.",
-        "twd":151,
+        "twd":153,
         "type":"Political Action",
         "v5":false
     },
@@ -84759,7 +84759,7 @@
             }
         },
         "text":"Unique mummy with 2 life. 2 strength, 1 bleed.\nDuring an action, Saatet-ta can lock to give a Minister you control +1 stealth, +1 intercept, or +1 bleed. If she is burned, shuffle her into her owner's library.",
-        "twd":57,
+        "twd":58,
         "type":"Ally",
         "v5":false
     },
@@ -85008,7 +85008,7 @@
             }
         },
         "text":"This equipment card represents a location and does not count as equipment while in play. Unique.\nAllies cannot block this vampire.",
-        "twd":12,
+        "twd":13,
         "type":"Equipment",
         "v5":false
     },
@@ -85586,7 +85586,7 @@
             }
         },
         "text":"Unique.\nThis vampire gets superior Necromancy [NEC]. This vampire can move a library card from your ash heap to your hand as an action that costs 1 blood (discard down afterward).",
-        "twd":124,
+        "twd":125,
         "type":"Equipment",
         "v5":false
     },
@@ -85700,7 +85700,7 @@
             }
         },
         "text":"Unique archetype. Title.\nPut this card on an Independent Salubri you control to represent a unique Independent title worth 2 votes. This Salubri can lock during any referendum to force a vampire to abstain. Once each turn, this Salubri can lock before range is determined to end a combat involving another minion you control. A vampire can have only one archetype.",
-        "twd":11,
+        "twd":12,
         "type":"Master",
         "v5":true
     },
@@ -86082,7 +86082,7 @@
             }
         },
         "text":"+1 stealth action. Unique.\nIf this Nosferatu's capacity is 6 or more, he or she unlocks. Put this card in play. Whenever a referendum succeeds, you may lock this card to look at any Methuselah's hand.",
-        "twd":19,
+        "twd":20,
         "type":"Action",
         "v5":false
     },
@@ -86480,7 +86480,7 @@
             }
         },
         "text":"[dom] (D) Bleed with +1 bleed.\n[DOM] +1 stealth action. Add 2 blood to a younger vampire in your uncontrolled region.",
-        "twd":178,
+        "twd":179,
         "type":"Action",
         "v5":true
     },
@@ -86792,7 +86792,7 @@
             }
         },
         "text":"[pro] Strike: hand strike, aggravated.\n[PRO] Strike: hand strike at +1 damage and put this card on the opposing minion. During their unlock phase, the attached minion burns 1 blood or life. Minions can burn this card as a +1 stealth action.",
-        "twd":13,
+        "twd":15,
         "type":"Combat",
         "v5":true
     },
@@ -87022,7 +87022,7 @@
             }
         },
         "text":"Requires a prince or justicar.\n[REACTION] +2 intercept.\n[REACTION] Only usable by a locked prince or justicar. This vampire burns 1 blood to unlock and attempt to block with +2 intercept, even if intercept is not yet needed.",
-        "twd":585,
+        "twd":587,
         "type":"Reaction",
         "v5":true
     },
@@ -87301,7 +87301,7 @@
             }
         },
         "text":"Unique location. Haven.\nPut this card on a minion you control. This minion cannot be the target of other Methuselahs' actions. Master cards targeting this minion cost 1 additional pool. Burn this card after this minion goes to torpor. A minion can have only one haven.",
-        "twd":614,
+        "twd":616,
         "type":"Master",
         "v5":true
     },
@@ -88762,7 +88762,7 @@
             }
         },
         "text":"[obl] +1 stealth.\n[OBL] Only usable after resolution of a successful directed action. Put this card on this vampire. During an action directed at the same Methuselah or same set of Methuselahs, this vampire can burn this card to get +1 stealth.",
-        "twd":52,
+        "twd":53,
         "type":"Action Modifier",
         "v5":true
     },
@@ -88817,7 +88817,7 @@
             }
         },
         "text":"[obl] +1 stealth.\n[OBL] Only usable after resolution of a successful action. Put this card on this vampire. Minions without Auspex [aus] cannot perform actions directed at this vampire. During your unlock phase, burn this card.",
-        "twd":50,
+        "twd":51,
         "type":"Action Modifier",
         "v5":true
     },
@@ -89083,7 +89083,7 @@
             }
         },
         "text":"[pro] Put this card on the acting vampire. The vampire with this card gets an optional maneuver each combat. A vampire may have only one Shadow of the Beast.\n[PRO] As above, and this vampire gets an optional press each combat.",
-        "twd":35,
+        "twd":36,
         "type":"Action",
         "v5":false
     },
@@ -89201,7 +89201,7 @@
             }
         },
         "text":"[obt] +1 stealth.\n[OBT] +2 stealth.",
-        "twd":214,
+        "twd":215,
         "type":"Action Modifier",
         "v5":false
     },
@@ -89260,7 +89260,7 @@
             }
         },
         "text":"A vampire can play only one Shadow Sentinel between their unlock phases.\n[obl] Only usable by a locked vampire. This vampire wakes.\n[OBL] Usable by a locked vampire. Choose a locked wraith or zombie ally you control. The chosen ally wakes.",
-        "twd":51,
+        "twd":52,
         "type":"Reaction",
         "v5":true
     },
@@ -90394,7 +90394,7 @@
             }
         },
         "text":"Unique.\nMove the top 2 cards of your library to this equipment, face down and out of play (you can look at the cards at any time). While this Ravnos is ready, if you would draw a card from your library, you can draw one of these cards instead. During your unlock phase, you can move the top card of your library to this equipment.",
-        "twd":55,
+        "twd":56,
         "type":"Equipment",
         "v5":true
     },
@@ -90596,7 +90596,7 @@
             }
         },
         "text":"[pot][pre] (D) Bleed with +1 bleed. If this action is blocked, before range is determined during the first round of the resulting combat, this vampire can gain +1 strength that combat.\n[POT][PRE] As above, but at +2 bleed and this vampire can gain +2 strength.",
-        "twd":14,
+        "twd":15,
         "type":"Action",
         "v5":true
     },
@@ -90685,7 +90685,7 @@
             }
         },
         "text":"[dom][obt] +1 stealth.\n[DOM][OBT] As above, and this vampire can strike: combat ends during the first round of the resulting combat if they are blocked.",
-        "twd":172,
+        "twd":173,
         "type":"Action Modifier",
         "v5":false
     },
@@ -90728,7 +90728,7 @@
             }
         },
         "text":"[obl] (D) Bleed with +1 bleed. If the bleed is successful (for 1 or more), the target Methuselah discards 2 cards of their choice.\n[OBL] (D) Remove 7 cards in your prey's ash heap from the game to burn 3 of their pool.",
-        "twd":42,
+        "twd":43,
         "type":"Action",
         "v5":true
     },
@@ -90768,7 +90768,7 @@
             }
         },
         "text":"[obt] +1 stealth, not usable during a bleed action.\n[OBT] +1 stealth.",
-        "twd":143,
+        "twd":144,
         "type":"Action Modifier",
         "v5":false
     },
@@ -90846,7 +90846,7 @@
             }
         },
         "text":"+1 stealth action.\nX is the number of Sibyl's Tongues in your ash heap. Choose a card by name. Search your library for a copy of the chosen card, reveal it and move it to your hand (shuffle and discard down afterward).",
-        "twd":29,
+        "twd":30,
         "type":"Action",
         "v5":false
     },
@@ -90892,7 +90892,7 @@
             }
         },
         "text":"[cel] Strike: dodge.\n[CEL] Additional strike (limited).",
-        "twd":128,
+        "twd":130,
         "type":"Combat",
         "v5":true
     },
@@ -90949,7 +90949,7 @@
             }
         },
         "text":"[cel] Strike: dodge.\n[CEL] Prevent 1 damage. A vampire can play only one Sideslip at superior each round.",
-        "twd":179,
+        "twd":181,
         "type":"Combat",
         "v5":false
     },
@@ -91034,7 +91034,7 @@
             }
         },
         "text":"Unique.\nVampires with capacity 8 or more cannot attempt to block the bearer.",
-        "twd":92,
+        "twd":93,
         "type":"Equipment",
         "v5":false
     },
@@ -92268,7 +92268,7 @@
             }
         },
         "text":"Unique location. Hunting ground.\nDuring your unlock phase, a ready vampire you control can gain 1 blood. A vampire can gain blood from only one hunting ground each turn.",
-        "twd":51,
+        "twd":52,
         "type":"Master",
         "v5":true
     },
@@ -92415,7 +92415,7 @@
             }
         },
         "text":"Unique.\nPut this card in play. During your unlock phase, move 1 counter from your pool to this card. During each other Methuselah's unlock phase, for each counter on this card, that Methuselah burns 1 pool or burns 1 blood from a vampire they control. Vampires can burn this card as a (D) action.",
-        "twd":557,
+        "twd":559,
         "type":"Master",
         "v5":true
     },
@@ -92656,7 +92656,7 @@
             }
         },
         "text":"Weapon: gun.\nStrike: 2R damage, only usable at long range. If the bearer blocks, they can, before range is determined, set the range for the first round of the resulting combat to long, and their initial strike that round must be with this weapon.",
-        "twd":324,
+        "twd":325,
         "type":"Equipment",
         "v5":true
     },
@@ -93055,7 +93055,7 @@
             }
         },
         "text":"[ani] Strike: 2 damage.\n[ANI] Strike: 2 aggravated damage.",
-        "twd":11,
+        "twd":12,
         "type":"Combat",
         "v5":false
     },
@@ -93649,7 +93649,7 @@
             }
         },
         "text":"[pot] or [tha] Strike: hand strike at +2 damage.\n[POT] or [THA] As above, and damage from this strike cannot be prevented by cards requiring Fortitude [for].",
-        "twd":6,
+        "twd":7,
         "type":"Combat",
         "v5":true
     },
@@ -94053,7 +94053,7 @@
             }
         },
         "text":"Wraith with 1 life. 1 strength, 1 bleed.\n[obl] This ally can perform actions the turn it is recruited. Unlock this vampire if this is their first successful recruit ally action this turn. This ally can play non-action cards requiring basic Oblivion [obl] as a vampire. During your unlock phase, burn this ally.\n[OBL] As above, but during your unlock phase, you can burn 1 pool instead of burning this ally.",
-        "twd":37,
+        "twd":38,
         "type":"Ally",
         "v5":true
     },
@@ -94757,7 +94757,7 @@
             }
         },
         "text":"Vehicle.\nThis minion gets +1 intercept. A minion can have only one vehicle.",
-        "twd":213,
+        "twd":214,
         "type":"Equipment",
         "v5":true
     },
@@ -94849,7 +94849,7 @@
             }
         },
         "text":"[obf] +1 stealth.\n[OBF] Only usable if a bleed would be successful. Instead, the bleed burns no pool, is unsuccessful, and this card is put on this vampire. The next time this vampire is about to successfully bleed the same Methuselah, burn this card and this vampire gets +2 bleed.",
-        "twd":580,
+        "twd":586,
         "type":"Action Modifier",
         "v5":true
     },
@@ -95180,7 +95180,7 @@
             }
         },
         "text":"+1 stealth action. Requires a ready anarch. Unique.\nPut this card in play. During your master phase, you may move 1 blood from a ready anarch you control to another ready anarch. When a blocking anarch has just completed combat with an acting minion, you may lock this card and a ready unlocked anarch you control other than the blocking anarch. That anarch enters combat with the acting minion. The acting minion cannot use any strikes in the first round of that combat.",
-        "twd":16,
+        "twd":17,
         "type":"Action",
         "v5":false
     },
@@ -95562,7 +95562,7 @@
             }
         },
         "text":"Vehicle.\nThis Anarch gets +1 bleed. Allies and younger vampires get -1 intercept against this Anarch. Vampires can burn this card as a (D) action that costs 1 pool; if that action is successful, this Anarch is locked and does not unlock as normal during their next unlock phase. A minion can have only one vehicle.",
-        "twd":14,
+        "twd":15,
         "type":"Equipment",
         "v5":true
     },
@@ -96327,7 +96327,7 @@
             }
         },
         "text":"Only usable at long range.\n[pot] Strike: 3R damage, and prevent 1 damage from the opposing minion's strike during this strike resolution. If the opposing minion has Celerity [cel], he or she can burn 1 blood to prevent all damage from this strike.\n[POT] As above, but for 4R damage and prevent 2 damage from the opposing minion's strike.",
-        "twd":28,
+        "twd":29,
         "type":"Combat",
         "v5":false
     },
@@ -96431,7 +96431,7 @@
             }
         },
         "text":"Only usable if a minion attempts to block.\n[obl] The blocking minion gets -1 intercept.\n[OBL] Burn 1 blood to have that attempt fail; the blocking minion cannot attempt to block this action again.",
-        "twd":57,
+        "twd":58,
         "type":"Action Modifier",
         "v5":true
     },
@@ -96867,7 +96867,7 @@
             }
         },
         "text":"Out-of-turn.\nCancel a master card as it is played by another Methuselah, and its cost is not paid.",
-        "twd":735,
+        "twd":737,
         "type":"Master",
         "v5":true
     },
@@ -97751,7 +97751,7 @@
             }
         },
         "text":"[obf] [ACTION MODIFIER] +1 stealth.\n[OBF] [COMBAT] Maneuver.",
-        "twd":882,
+        "twd":892,
         "type":"Action Modifier/Combat",
         "v5":true
     },
@@ -97893,7 +97893,7 @@
             }
         },
         "text":"[cel] or [obf] Strike: dodge.\n[CEL] or [OBF] +1 stealth.",
-        "twd":5,
+        "twd":6,
         "type":"Action Modifier/Combat",
         "v5":true
     },
@@ -99509,7 +99509,7 @@
             }
         },
         "text":"Aim. Only usable as this minion chooses a strike. A minion can play only one aim each strike.\nIf any damage from this strike is successfully inflicted on the opposing minion, they take +2 damage from this strike, and they cannot press this round. They can discard two combat cards to cancel this card as it is played.",
-        "twd":418,
+        "twd":419,
         "type":"Combat",
         "v5":true
     },
@@ -99709,7 +99709,7 @@
             }
         },
         "text":"Only usable at the end of a round of combat. Not usable by a vampire being burned or going to torpor. A vampire can play only one Taste of Vitae each round.\nThis vampire gains blood equal to the amount of blood lost by the opposing vampire to damage this round.",
-        "twd":900,
+        "twd":903,
         "type":"Combat",
         "v5":true
     },
@@ -99985,7 +99985,7 @@
             }
         },
         "text":"[aus] +1 intercept.\n[AUS] Only usable if a minion is bleeding you, after blocks are declined. Lock this reacting vampire. Change the target of the bleed to another Methuselah other than the acting minion's controller (that Methuselah can attempt to block).",
-        "twd":1339,
+        "twd":1344,
         "type":"Reaction",
         "v5":true
     },
@@ -100129,7 +100129,7 @@
             }
         },
         "text":"Only usable during the polling step of a political action.\n[aus] Cancel the referendum. If you played a political action card to call this referendum, return it to its owner's hand (discard down afterward).\n[AUS] Force a vampire to abstain (this can cancel their votes and ballots).",
-        "twd":61,
+        "twd":62,
         "type":"Action Modifier",
         "v5":true
     },
@@ -100457,7 +100457,7 @@
             }
         },
         "text":"[obt] +1 stealth.\n[OBT] As above, and minions without Obtenebration [obt] must burn 1 blood to attempt to block (allies cannot burn blood).",
-        "twd":85,
+        "twd":86,
         "type":"Action Modifier",
         "v5":false
     },
@@ -100524,7 +100524,7 @@
             }
         },
         "text":"Unique.\nPut this card in play. After a ready minion is burned or sent to torpor, their controller burns 1 pool. Methuselahs can use a master phase action and discard two master cards to burn this card.",
-        "twd":244,
+        "twd":245,
         "type":"Master",
         "v5":true
     },
@@ -101205,7 +101205,7 @@
             }
         },
         "text":"+1 stealth action.\nAdd 2 blood to a Gangrel in your uncontrolled region.",
-        "twd":156,
+        "twd":159,
         "type":"Action",
         "v5":true
     },
@@ -101527,7 +101527,7 @@
             }
         },
         "text":"Only usable during a bleed action.\n[dom] +1 bleed (limited).\n[DOM] +2 bleed (limited).",
-        "twd":121,
+        "twd":122,
         "type":"Action Modifier",
         "v5":true
     },
@@ -101795,7 +101795,7 @@
             }
         },
         "text":"[ani] (D) Steal 1 blood or life from a minion controlled by your prey.\n[ANI] As above, and put this card on this vampire. This vampire gets +1 bleed against your prey. Minions can burn this card as a (D) action. A vampire can have only one Tier of Souls.",
-        "twd":58,
+        "twd":59,
         "type":"Action",
         "v5":true
     },
@@ -101902,7 +101902,7 @@
             }
         },
         "text":"Master: unique location.\nWhen this card is played or the controller of this card changes, the controller chooses a vampire in his or her uncontrolled region. For each blood counter you transfer to the chosen vampire during your influence phase, move one counter from the blood bank to the Tomb. At the end of your influence phase, if the total number of counters on the chosen vampire and on the Tomb equals or exceeds that vampire's capacity, you may move the vampire to the ready region. Burn this card (and the counters on it) when this vampire leaves the uncontrolled region.",
-        "twd":19,
+        "twd":20,
         "type":"Master",
         "v5":false
     },
@@ -102248,7 +102248,7 @@
             }
         },
         "text":"Only usable before range is determined.\n[pot] This vampire gets a strength of 2 this combat.\n[POT] This vampire gets a strength of 3 this combat.",
-        "twd":230,
+        "twd":231,
         "type":"Combat",
         "v5":true
     },
@@ -102355,7 +102355,7 @@
             }
         },
         "text":"[cel] Additional strike (limited).\n[CEL] Strike: combat ends. If this vampire was blocked while performing an action, the action continues as if unblocked.",
-        "twd":23,
+        "twd":25,
         "type":"Combat",
         "v5":false
     },
@@ -103890,7 +103890,7 @@
             }
         },
         "text":"Only usable during a bleed action.\n[nec] Remove thirteen cards in the target Methuselah's ash heap from the game to get +1 bleed (limited).\n[aus][nec] As [nec] above, but remove only seven cards.\n[AUS][NEC] As [aus][nec] above, but for +2 bleed (limited).",
-        "twd":72,
+        "twd":73,
         "type":"Action Modifier",
         "v5":false
     },
@@ -104444,7 +104444,7 @@
             }
         },
         "text":"[obf][pre] Only usable during a bleed action. +1 bleed (limited).\n[OBF][PRE] Only usable if a minion attempts to block. That attempt fails and the blocking minion cannot attempt to block this action again. The blocking minion's controller can burn 1 pool to cancel this card as it is played.",
-        "twd":69,
+        "twd":70,
         "type":"Action Modifier",
         "v5":true
     },
@@ -105710,7 +105710,7 @@
             }
         },
         "text":"Animal with 1 life. 0 strength, 0 bleed.\n[ani] This ally can burn 1 life to give a minion you control 1 press. During an action directed at you (or a card you control), you can burn this ally if it is not blocking to unlock a ready minion you control.\n[ANI] As above, but this ally has 2 life and 1 strength.",
-        "twd":45,
+        "twd":46,
         "type":"Ally",
         "v5":true
     },
@@ -105985,7 +105985,7 @@
             }
         },
         "text":"[for] Prevent 1 damage.\n[FOR] Maneuver, and this vampire can prevent 1 damage later this round.",
-        "twd":141,
+        "twd":142,
         "type":"Combat",
         "v5":false
     },
@@ -106102,7 +106102,7 @@
             }
         },
         "text":"Add 3 blood to a titled Sabbat vampire in your uncontrolled region.",
-        "twd":23,
+        "twd":25,
         "type":"Master",
         "v5":true
     },
@@ -106453,7 +106453,7 @@
             }
         },
         "text":"Gehenna. Do not replace until your next discard phase.\nAllies get +1 intercept against vampires.",
-        "twd":583,
+        "twd":585,
         "type":"Event",
         "v5":false
     },
@@ -106656,7 +106656,7 @@
             }
         },
         "text":"[pot] or [pre] Minions must burn 1 blood or life to attempt to block this action.\n[POT] or [PRE] As above, and minions get -1 intercept.",
-        "twd":23,
+        "twd":25,
         "type":"Action Modifier",
         "v5":true
     },
@@ -107385,7 +107385,7 @@
             }
         },
         "text":"Only usable by a ready unlocked vampire other than the acting minion. Only one Veil the Legions can be played each action.\n[obf] The acting minion gets +1 stealth.\n[OBF] As above, and this vampire can burn X blood to give the next X actions minions you control perform this turn +1 stealth. Only one Veil the Legions can be played at superior each turn.",
-        "twd":309,
+        "twd":313,
         "type":"Action Modifier",
         "v5":true
     },
@@ -107944,7 +107944,7 @@
             }
         },
         "text":"Unique location.\nYou can lock this card during the polling step of any referendum to get +3 votes.",
-        "twd":172,
+        "twd":173,
         "type":"Master",
         "v5":true
     },
@@ -108134,7 +108134,7 @@
             }
         },
         "text":"Trifle.\nPut this card on a vampire and you can burn a card named /Blood Doll/ (if any). During their unlock phase, this vampire's controller can move 1 blood from this vampire to their pool or from their pool to this vampire.",
-        "twd":1440,
+        "twd":1443,
         "type":"Master",
         "v5":true,
         "trifle":true
@@ -108228,7 +108228,7 @@
             }
         },
         "text":"Unique.\nChoose Animalism [ani], Obfuscate [obf] or Presence [pre]. This Ravnos gets +1 strength and +1 level of the chosen Discipline. This equipment cannot be moved or stolen. If this equipment is burned, send this vampire to torpor.",
-        "twd":0,
+        "twd":1,
         "type":"Equipment",
         "v5":true
     },
@@ -108504,7 +108504,7 @@
             }
         },
         "text":"Trifle.\nPut this card on a vampire you control who has any amount of blood and move 2 to 5 blood from that vampire to your pool. Cards named /Minion Tap/ cost you +1 pool to play. Villein costs +1 pool to play on this vampire.",
-        "twd":1789,
+        "twd":1811,
         "type":"Master",
         "v5":true,
         "trifle":true
@@ -108684,7 +108684,7 @@
             }
         },
         "text":"[pre] Allies cannot block this action.\n[PRE] Only usable during a bleed action. As above, with +2 bleed (limited).",
-        "twd":44,
+        "twd":45,
         "type":"Action Modifier",
         "v5":true
     },
@@ -108728,7 +108728,7 @@
             }
         },
         "text":"[obf][pre] Reduce a bleed against you by 3.\n[OBF][PRE] Lock this vampire to reduce a bleed against you to 0. (The acting minion can still increase the bleed amount.)",
-        "twd":59,
+        "twd":60,
         "type":"Reaction",
         "v5":true
     },
@@ -109130,7 +109130,7 @@
             }
         },
         "text":"Only usable after resolution of a political action whose referendum passed.\n[pre] This vampire gains 1 blood for each vote by which the referendum passed.\n[PRE] As above, but move up to 2 of those blood to your pool instead of this vampire.",
-        "twd":577,
+        "twd":580,
         "type":"Action Modifier",
         "v5":true
     },
@@ -109800,7 +109800,7 @@
             }
         },
         "text":"Flip a coin. If it is heads, this action is unblockable. If it is tails, this vampire takes 1 unpreventable environmental damage.",
-        "twd":7,
+        "twd":8,
         "type":"Action Modifier",
         "v5":false
     },
@@ -109891,7 +109891,7 @@
             }
         },
         "text":"Only usable before range is determined.\n[pro] or [tha] Put this card on this vampire. This vampire can burn this card to prevent 2 non-aggravated damage in combat. A vampire can have only one Wall of Filth.\n[PRO] or [THA] As above, but to prevent 2 damage in combat.",
-        "twd":6,
+        "twd":7,
         "type":"Combat",
         "v5":true
     },
@@ -110093,7 +110093,7 @@
             }
         },
         "text":"Unique. Requires a titled Sabbat vampire.\nSuccessful referendum means this card is put in play. During your prey's unlock phase, they burn 1 pool. After your prey is ousted, burn this card and gain 3 additional pool. Vampires can call a referendum to burn this card as a +1 stealth political action that costs 1 pool.",
-        "twd":16,
+        "twd":17,
         "type":"Political Action",
         "v5":true
     },
@@ -110346,7 +110346,7 @@
             }
         },
         "text":"Unique location.\nYou can lock this card as a Nosferatu announces an undirected action; after action resolution, if that action was successful, unlock the acting Nosferatu. You can burn this card (even if it is locked) to move a Nosferatu in torpor to the ready region.",
-        "twd":64,
+        "twd":67,
         "type":"Master",
         "v5":true
     },
@@ -110391,7 +110391,7 @@
             }
         },
         "text":"Unique location. Hunting ground.\nDuring your unlock phase, a ready vampire you control can gain 1 blood. A vampire can gain blood from only one hunting ground each turn.",
-        "twd":67,
+        "twd":68,
         "type":"Master",
         "v5":true
     },
@@ -110499,7 +110499,7 @@
             }
         },
         "text":"Out-of-turn. Trifle. Do not replace until your unlock phase.\nCancel a master card played by your predator or prey as it is played, and its cost is not paid. That Methuselah gets +1 master phase action immediately, or at the start of their next master phase if the canceled card is an out-of-turn master.",
-        "twd":608,
+        "twd":610,
         "type":"Master",
         "v5":false,
         "trifle":true
@@ -111063,7 +111063,7 @@
             }
         },
         "text":"Only usable before range is determined during the first round. A vampire can play only one Weather Control each combat.\n[tha] Both combatants and each retainer on them take 1 unpreventable environmental damage before range is determined each round this combat.\n[THA] As above, but the amount of damage inflicted is increased by 1 in each subsequent round.",
-        "twd":22,
+        "twd":23,
         "type":"Combat",
         "v5":true
     },
@@ -111104,7 +111104,7 @@
             }
         },
         "text":"+1 stealth action.\nPut this card in play in your uncontrolled region with 3 training counters. During your unlock phase, burn 1 training counter from this card. You can burn training counters from no more than two Web of Knives Recruit cards each unlock phase. After the last training counter is burned, move this card to your ready region; it becomes a 3-capacity (non-unique) Independent Banu Haqim with Celerity [cel], Obfuscate [obf], Potence [pot], Quietus [qui] and 3 blood who is Blood cursed.",
-        "twd":31,
+        "twd":32,
         "type":"Action",
         "v5":false
     },
@@ -111189,7 +111189,7 @@
             }
         },
         "text":"Only one Week of Nightmares can be played in a game.\nPut this card in play with 10 nightmare counters. Ravnos get +1 bleed and +1 strength and do not hunt as normal. Any Ravnos can steal 1 blood from another Ravnos as a +1 stealth hunt action. During each Methuselah's unlock phase, that Methuselah can move 1 nightmare counter from this card to a Ravnos. If this card has no counters, each Ravnos burns 1 blood for each nightmare counter on them or is burned, then burn this card and the nightmare counters.",
-        "twd":105,
+        "twd":106,
         "type":"Master",
         "v5":true
     },
@@ -111351,7 +111351,7 @@
             }
         },
         "text":"Only usable before range is determined during the first round.\nPut this card with 5 counters on it on this minion; it becomes a melee weapon equipment that can strike: strength+1 damage. For each damage inflicted by this strike (even if prevented), burn 1 counter from this card. Burn this card if it has no counters. A minion can have only one Weighted Walking Stick.",
-        "twd":220,
+        "twd":222,
         "type":"Combat",
         "v5":true
     },
@@ -111587,7 +111587,7 @@
             }
         },
         "text":"[obl] +1 stealth.\n[OBL] As above, and minions without Oblivion [obl] must burn 1 blood to attempt to block (allies cannot burn blood).",
-        "twd":58,
+        "twd":59,
         "type":"Action Modifier",
         "v5":true
     },
@@ -111891,7 +111891,7 @@
             }
         },
         "text":"Trifle.\nPut this card in play. You can use 1 transfer to draw 1 card from your crypt and then remove a crypt card in your uncontrolled region from the game. You can use 4 transfers to burn this card and gain 2 pool.",
-        "twd":1084,
+        "twd":1092,
         "type":"Master",
         "v5":true,
         "trifle":true
@@ -113071,7 +113071,7 @@
             }
         },
         "text":"While in play, this equipment card represents a location and does not count as equipment. Haven. Unique.\nLock as an action directed at this Lasombra is announced to have that action fail. Lock to give this Lasombra +1 stealth. A vampire can have only one haven.",
-        "twd":43,
+        "twd":44,
         "type":"Equipment",
         "v5":false
     },
@@ -113266,7 +113266,7 @@
             }
         },
         "text":"Add 4 blood to a vampire in your uncontrolled region with capacity 8 or more.",
-        "twd":427,
+        "twd":430,
         "type":"Master",
         "v5":true
     },

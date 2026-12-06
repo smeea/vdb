@@ -76,7 +76,7 @@
         },
         "text":"Sabbat cardinal: Aaradhya can unlock after performing a successful political action (even if the referendum failed). +1 bleed.",
         "title":"cardinal",
-        "twd":19,
+        "twd":21,
         "v5":true
     },
     "200002":{
@@ -489,7 +489,7 @@
         },
         "text":"Camarilla: Abraham can play cards requiring a Tremere as if he were a Tremere. While he is ready, you get +1 hand size.",
         "title":"",
-        "twd":26,
+        "twd":27,
         "v5":true
     },
     "200009":{
@@ -777,7 +777,7 @@
         },
         "text":"Camarilla: Adisa can enter combat with an ally or younger vampire as a (D) action. If she successfully hunts, she does not unlock as normal during her next unlock phase.",
         "title":"",
-        "twd":15,
+        "twd":17,
         "v5":true
     },
     "200014":{
@@ -914,7 +914,7 @@
         },
         "text":"Anarch Baron of Manaus: Adrino gets 1 press (mandatory) each combat, only usable to continue combat.",
         "title":"baron",
-        "twd":92,
+        "twd":96,
         "v5":true
     },
     "201735":{
@@ -1707,7 +1707,7 @@
         },
         "text":"Sabbat.",
         "title":"",
-        "twd":13,
+        "twd":14,
         "v5":true
     },
     "200032":{
@@ -2306,7 +2306,7 @@
         },
         "text":"Independent.",
         "title":"",
-        "twd":35,
+        "twd":36,
         "v5":true
     },
     "200045":{
@@ -2551,7 +2551,7 @@
         },
         "text":"Camarilla Prince of Birmingham: Vampires must burn 1 blood to cast votes and ballots against referendums called by Alexander.",
         "title":"prince",
-        "twd":30,
+        "twd":32,
         "v5":true
     },
     "200049":{
@@ -2787,7 +2787,7 @@
         },
         "text":"Sabbat bishop: Strike cards cost opposing younger vampires +1 blood.",
         "title":"bishop",
-        "twd":3,
+        "twd":4,
         "v5":true
     },
     "200053":{
@@ -2861,7 +2861,7 @@
         },
         "text":"Camarilla Prince of Nairobi.",
         "title":"prince",
-        "twd":18,
+        "twd":19,
         "v5":true
     },
     "200054":{
@@ -2987,7 +2987,7 @@
         },
         "text":"Anarch Baron of Mannheim: Once each turn, Aline can burn 1 blood to unlock after another Anarch you control performs a successful action.",
         "title":"baron",
-        "twd":62,
+        "twd":63,
         "v5":true
     },
     "200055":{
@@ -3205,7 +3205,7 @@
         },
         "text":"Camarilla Nosferatu Justicar: Alonso inflicts 1 unpreventable damage on each anarch controlled by the target of the bleed after bleeding successfully. +1 bleed.",
         "title":"justicar",
-        "twd":34,
+        "twd":35,
         "v5":false
     },
     "200061":{
@@ -3307,7 +3307,7 @@
         },
         "text":"Anarch.",
         "title":"",
-        "twd":32,
+        "twd":33,
         "v5":true
     },
     "200063":{
@@ -4000,7 +4000,7 @@
         },
         "text":"Anarch: As the convert enters play, you can remove him from the game to make a non-titled vampire you control Anarch and either gain 1 pool or draw 1 card from your crypt.",
         "title":"",
-        "twd":475,
+        "twd":477,
         "v5":false
     },
     "200077":{
@@ -4154,7 +4154,7 @@
         },
         "text":"Camarilla Prince of Taipei.",
         "title":"prince",
-        "twd":42,
+        "twd":44,
         "v5":true
     },
     "200080":{
@@ -4256,7 +4256,7 @@
         },
         "text":"Camarilla: While Andr\u00e9 is ready, you get +2 hand size.",
         "title":"",
-        "twd":100,
+        "twd":101,
         "v5":true
     },
     "200082":{
@@ -4417,7 +4417,7 @@
         },
         "text":"Sabbat bishop.",
         "title":"bishop",
-        "twd":45,
+        "twd":46,
         "v5":false
     },
     "200086":{
@@ -4649,7 +4649,7 @@
         },
         "text":"Anarch Baron of Ciudad Ju\u00e1rez.",
         "title":"baron",
-        "twd":110,
+        "twd":114,
         "v5":true
     },
     "200090":{
@@ -6245,7 +6245,7 @@
         },
         "text":"Sabbat: Black Hand. Seraph. +1 stealth.",
         "title":"",
-        "twd":7,
+        "twd":8,
         "v5":false
     },
     "200125":{
@@ -6922,7 +6922,7 @@
         },
         "text":"Camarilla.",
         "title":"",
-        "twd":4,
+        "twd":5,
         "v5":true
     },
     "200138":{
@@ -7146,7 +7146,7 @@
         },
         "text":"Sabbat.",
         "title":"",
-        "twd":41,
+        "twd":42,
         "v5":false
     },
     "200144":{
@@ -7355,7 +7355,7 @@
         },
         "text":"Camarilla.",
         "title":"",
-        "twd":25,
+        "twd":26,
         "v5":true
     },
     "201741":{
@@ -7554,7 +7554,7 @@
         },
         "text":"Anarch Baron of Mombasa.",
         "title":"baron",
-        "twd":77,
+        "twd":78,
         "v5":true
     },
     "200149":{
@@ -8091,7 +8091,7 @@
         },
         "text":"Laibon: During your unlock phase, if Alafin is ready, you may discard two cards (draw afterward). If the two cards are the same, each other Methuselah's hand size is one card smaller until his or her next unlock phase.",
         "title":"",
-        "twd":52,
+        "twd":53,
         "v5":false
     },
     "200159":{
@@ -8171,7 +8171,7 @@
         },
         "text":"Independent: Cards requiring Obtenebration [obt] cost Badr 1 fewer blood.",
         "title":"",
-        "twd":19,
+        "twd":20,
         "v5":false
     },
     "200161":{
@@ -8238,7 +8238,7 @@
         },
         "text":"Camarilla.",
         "title":"",
-        "twd":6,
+        "twd":7,
         "v5":true
     },
     "200162":{
@@ -9343,7 +9343,7 @@
         },
         "text":"Camarilla Prince of Copenhagen.",
         "title":"prince",
-        "twd":18,
+        "twd":23,
         "v5":true
     },
     "200188":{
@@ -9486,7 +9486,7 @@
         },
         "text":"Camarilla Prince of Washington, D.C.: Benjamin can call a referendum to give you +1 hand size until the end of the game as a +1 stealth political action.",
         "title":"prince",
-        "twd":18,
+        "twd":19,
         "v5":false
     },
     "201742":{
@@ -10244,7 +10244,7 @@
         },
         "text":"Sabbat.",
         "title":"",
-        "twd":17,
+        "twd":18,
         "v5":false
     },
     "200208":{
@@ -10278,7 +10278,7 @@
         },
         "text":"Sabbat.",
         "title":"",
-        "twd":30,
+        "twd":31,
         "v5":false
     },
     "200209":{
@@ -10710,7 +10710,7 @@
         },
         "text":"Anarch Baron of Sofia: While you have 9 or fewer pool, Branimira gets +1 intercept.",
         "title":"baron",
-        "twd":99,
+        "twd":104,
         "v5":true
     },
     "200217":{
@@ -11021,7 +11021,7 @@
         },
         "text":"Independent: Brunhilde gets +1 bleed when bleeding a Methuselah who controls a ready Ventrue. +1 strength.",
         "title":"",
-        "twd":6,
+        "twd":7,
         "v5":false
     },
     "200224":{
@@ -12244,7 +12244,7 @@
         },
         "text":"Sabbat Archbishop of Montreal: Carolina is immune to damage from allies and retainers.",
         "title":"archbishop",
-        "twd":16,
+        "twd":17,
         "v5":false
     },
     "200250":{
@@ -12386,7 +12386,7 @@
         },
         "text":"Anarch Baron of Columbus.",
         "title":"baron",
-        "twd":193,
+        "twd":196,
         "v5":true
     },
     "200252":{
@@ -12768,7 +12768,7 @@
         },
         "text":"Camarilla: If the referendum of a political action called by Cedrick is canceled or fails, he goes to torpor after resolution.",
         "title":"",
-        "twd":4,
+        "twd":5,
         "v5":true
     },
     "200258":{
@@ -12901,7 +12901,7 @@
         },
         "text":"Camarilla: At the end of your minion phase, if there are any Gehenna events in play and C\u00e9sar did not hunt, he burns 1 blood.",
         "title":"",
-        "twd":9,
+        "twd":10,
         "v5":false
     },
     "200262":{
@@ -13515,7 +13515,7 @@
         },
         "text":"Camarilla: Once each combat, Chun Hei can burn 1 blood to get 1 additional strike that does not count against the limit. +1 strength.",
         "title":"",
-        "twd":4,
+        "twd":5,
         "v5":true
     },
     "200275":{
@@ -13587,7 +13587,7 @@
         },
         "text":"Anarch.",
         "title":"",
-        "twd":57,
+        "twd":59,
         "v5":true
     },
     "200276":{
@@ -13914,7 +13914,7 @@
         },
         "text":"Anarch.",
         "title":"",
-        "twd":17,
+        "twd":18,
         "v5":true
     },
     "200284":{
@@ -14055,7 +14055,7 @@
         },
         "text":"Camarilla.",
         "title":"",
-        "twd":26,
+        "twd":27,
         "v5":true
     },
     "200286":{
@@ -14839,7 +14839,7 @@
         },
         "text":"Anarch.",
         "title":"",
-        "twd":39,
+        "twd":40,
         "v5":true
     },
     "200304":{
@@ -14917,7 +14917,7 @@
         },
         "text":"Anarch.",
         "title":"",
-        "twd":62,
+        "twd":63,
         "v5":true
     },
     "201746":{
@@ -15234,7 +15234,7 @@
         },
         "text":"Sabbat.",
         "title":"",
-        "twd":86,
+        "twd":87,
         "v5":false
     },
     "201747":{
@@ -15800,7 +15800,7 @@
         },
         "text":"Sabbat cardinal: Selina gets +1 stealth during political actions.",
         "title":"cardinal",
-        "twd":25,
+        "twd":27,
         "v5":false
     },
     "200322":{
@@ -16028,7 +16028,7 @@
         },
         "text":"Sabbat Archbishop of Paris: Vampires must burn 1 blood to cast votes and ballots against referendums called by De Sade.",
         "title":"archbishop",
-        "twd":7,
+        "twd":8,
         "v5":false
     },
     "200328":{
@@ -16368,7 +16368,7 @@
         },
         "text":"Sabbat.",
         "title":"",
-        "twd":32,
+        "twd":33,
         "v5":false
     },
     "200337":{
@@ -17095,7 +17095,7 @@
         },
         "text":"Anarch: Rescuing a vampire from torpor costs Doc Martina -1 blood.",
         "title":"",
-        "twd":48,
+        "twd":49,
         "v5":true
     },
     "201584":{
@@ -17128,7 +17128,7 @@
         },
         "text":"Anarch.",
         "title":"",
-        "twd":46,
+        "twd":47,
         "v5":true
     },
     "200351":{
@@ -17310,7 +17310,7 @@
         },
         "text":"Sabbat.",
         "title":"",
-        "twd":68,
+        "twd":69,
         "v5":false
     },
     "200356":{
@@ -17381,7 +17381,7 @@
         },
         "text":"Independent: Dominica can search your library for a master archetype card, reveal it and move it to your hand as a +1 stealth action.",
         "title":"",
-        "twd":11,
+        "twd":12,
         "v5":true
     },
     "200357":{
@@ -17921,7 +17921,7 @@
         },
         "text":"Camarilla Prince of Pittsburgh.",
         "title":"prince",
-        "twd":25,
+        "twd":26,
         "v5":true
     },
     "200368":{
@@ -18134,7 +18134,7 @@
         },
         "text":"Camarilla primogen: The Dowager gets +1 intercept during directed actions.",
         "title":"primogen",
-        "twd":11,
+        "twd":12,
         "v5":true
     },
     "200372":{
@@ -19742,7 +19742,7 @@
         },
         "text":"Anarch: If you control a locked minion, Elen must bleed with +1 bleed as a (D) action unless she must hunt.",
         "title":"",
-        "twd":49,
+        "twd":50,
         "v5":true
     },
     "200407":{
@@ -20052,7 +20052,7 @@
         },
         "text":"Anarch Baron of Pittsburgh.",
         "title":"baron",
-        "twd":96,
+        "twd":98,
         "v5":true
     },
     "200413":{
@@ -20721,7 +20721,7 @@
         },
         "text":"Independent: Wraiths (allies and retainers) cost Erebus 1 fewer blood or pool.",
         "title":"",
-        "twd":44,
+        "twd":45,
         "v5":false
     },
     "200429":{
@@ -20930,7 +20930,7 @@
         },
         "text":"Sabbat: As Erlik enters play, you can distribute up to 5 blood from him to any of your uncontrolled Harbingers of Skulls. +1 bleed. +1 hand size.",
         "title":"",
-        "twd":39,
+        "twd":40,
         "v5":false
     },
     "200435":{
@@ -20976,7 +20976,7 @@
         },
         "text":"Sabbat: Black Hand.",
         "title":"",
-        "twd":89,
+        "twd":90,
         "v5":false
     },
     "200436":{
@@ -21410,7 +21410,7 @@
         },
         "text":"Camarilla: As a minion announces an action directed at Evan, flip a coin; if it is tails, the action fails.",
         "title":"",
-        "twd":14,
+        "twd":15,
         "v5":true
     },
     "200445":{
@@ -22725,7 +22725,7 @@
         },
         "text":"Sabbat: After Fotini successfully bleeds (for 1 or more), you get +1 hand size until your next discard phase.",
         "title":"",
-        "twd":3,
+        "twd":4,
         "v5":true
     },
     "200473":{
@@ -23048,7 +23048,7 @@
         },
         "text":"Sabbat.",
         "title":"",
-        "twd":9,
+        "twd":10,
         "v5":false
     },
     "200481":{
@@ -23729,7 +23729,7 @@
         },
         "text":"Anarch: During an action Gathii performs, you can reveal the top card of your library. If it is a master card, he burns 1 blood; otherwise, he gets +1 stealth.",
         "title":"",
-        "twd":51,
+        "twd":52,
         "v5":true
     },
     "200496":{
@@ -23847,7 +23847,7 @@
         },
         "text":"Independent.",
         "title":"",
-        "twd":28,
+        "twd":29,
         "v5":true
     },
     "201548":{
@@ -24766,7 +24766,7 @@
         },
         "text":"Anarch Baron of Miami: During your influence phase, Gilbert can burn 1 blood to reveal and remove the top card of your crypt from the game. If it is a Malkavian, a non-titled vampire you control becomes Anarch.",
         "title":"baron",
-        "twd":27,
+        "twd":28,
         "v5":true
     },
     "200518":{
@@ -25539,7 +25539,7 @@
         },
         "text":"Camarilla Prince of Miami.",
         "title":"prince",
-        "twd":84,
+        "twd":85,
         "v5":false
     },
     "200534":{
@@ -25788,7 +25788,7 @@
         },
         "text":"Camarilla.",
         "title":"",
-        "twd":19,
+        "twd":20,
         "v5":true
     },
     "200538":{
@@ -27007,7 +27007,7 @@
         },
         "text":"Anarch.",
         "title":"",
-        "twd":102,
+        "twd":104,
         "v5":true
     },
     "200564":{
@@ -27463,7 +27463,7 @@
         },
         "text":"Sabbat Archbishop of Berlin: Any vampire casting votes or ballots against a referendum called by Hartmut burns 1 blood once results are tallied. You can burn the Edge during your discard phase to gain 1 pool.",
         "title":"archbishop",
-        "twd":56,
+        "twd":57,
         "v5":false
     },
     "200576":{
@@ -27802,7 +27802,7 @@
         },
         "text":"Sabbat.",
         "title":"",
-        "twd":2,
+        "twd":3,
         "v5":true
     },
     "200584":{
@@ -28670,7 +28670,7 @@
         },
         "text":"Independent.",
         "title":"",
-        "twd":13,
+        "twd":14,
         "v5":true
     },
     "200600":{
@@ -30186,7 +30186,7 @@
         },
         "text":"Anarch.",
         "title":"",
-        "twd":150,
+        "twd":153,
         "v5":true
     },
     "201551":{
@@ -30347,7 +30347,7 @@
         },
         "text":"Camarilla Prince of Geneva: If Ingrid is ready at the start of your influence phase, you get +2 transfers.",
         "title":"prince",
-        "twd":98,
+        "twd":99,
         "v5":false
     },
     "200635":{
@@ -31467,7 +31467,7 @@
         },
         "text":"Anarch Baron of Versailles.",
         "title":"baron",
-        "twd":32,
+        "twd":34,
         "v5":false
     },
     "200665":{
@@ -32191,7 +32191,7 @@
         },
         "text":"Camarilla primogen: Jason gets +2 votes when casting votes against blood hunt referendums. +1 bleed.",
         "title":"primogen",
-        "twd":23,
+        "twd":24,
         "v5":true
     },
     "200680":{
@@ -32458,7 +32458,7 @@
         },
         "text":"Anarch.",
         "title":"",
-        "twd":45,
+        "twd":46,
         "v5":true
     },
     "200686":{
@@ -32666,7 +32666,7 @@
         },
         "text":"Anarch.",
         "title":"",
-        "twd":59,
+        "twd":60,
         "v5":true
     },
     "200691":{
@@ -33357,7 +33357,7 @@
         },
         "text":"Anarch.",
         "title":"",
-        "twd":92,
+        "twd":94,
         "v5":true
     },
     "200708":{
@@ -33947,7 +33947,7 @@
         },
         "text":"Anarch.",
         "title":"",
-        "twd":25,
+        "twd":26,
         "v5":false
     },
     "200724":{
@@ -34462,7 +34462,7 @@
         },
         "text":"Camarilla Malkavian Justicar: After a referendum called by Juliet passes, you get +2 hand size until your next unlock phase. Juliet gets 1 optional maneuver each combat.",
         "title":"justicar",
-        "twd":15,
+        "twd":17,
         "v5":true
     },
     "200736":{
@@ -34992,7 +34992,7 @@
         },
         "text":"Camarilla primogen: During your turn, you can burn the Edge to unlock Kalinda.",
         "title":"primogen",
-        "twd":35,
+        "twd":38,
         "v5":true
     },
     "200746":{
@@ -35065,7 +35065,7 @@
         },
         "text":"Sabbat bishop: Kalyani gets -1 stealth when hunting. +1 strength.",
         "title":"bishop",
-        "twd":3,
+        "twd":4,
         "v5":true
     },
     "201713":{
@@ -35199,7 +35199,7 @@
         },
         "text":"Anarch: +1 bleed.",
         "title":"",
-        "twd":164,
+        "twd":166,
         "v5":true
     },
     "200749":{
@@ -35409,7 +35409,7 @@
         },
         "text":"Camarilla Prince of Houston: While Karen is a prince, Gehenna events do not affect her. She gets +1 stealth on undirected actions.",
         "title":"prince",
-        "twd":43,
+        "twd":44,
         "v5":false
     },
     "200754":{
@@ -35810,7 +35810,7 @@
         },
         "text":"Camarilla Banu Haqim Justicar: Once each combat, Kasim can discard a political action card [POLITICAL ACTION] before range is determined to get +2 strength that combat. +1 bleed.",
         "title":"justicar",
-        "twd":36,
+        "twd":37,
         "v5":true
     },
     "201604":{
@@ -35846,7 +35846,7 @@
         },
         "text":"Camarilla Prince of Thessaloniki.",
         "title":"prince",
-        "twd":57,
+        "twd":59,
         "v5":true
     },
     "200760":{
@@ -36761,7 +36761,7 @@
         },
         "text":"Camarilla primogen.",
         "title":"primogen",
-        "twd":56,
+        "twd":58,
         "v5":true
     },
     "200776":{
@@ -37030,7 +37030,7 @@
         },
         "text":"Sabbat priscus: While your predator controls more ready minions than you, you get +1 hand size.",
         "title":"priscus",
-        "twd":18,
+        "twd":19,
         "v5":true
     },
     "200781":{
@@ -37426,7 +37426,7 @@
         },
         "text":"Sabbat priscus.",
         "title":"priscus",
-        "twd":76,
+        "twd":77,
         "v5":false
     },
     "200792":{
@@ -37690,7 +37690,7 @@
         },
         "text":"Anarch Baron of Santiago: Animals (allies and retainers) cost Kuy\u00e9n -1 blood or pool.",
         "title":"baron",
-        "twd":200,
+        "twd":203,
         "v5":true
     },
     "200797":{
@@ -38516,7 +38516,7 @@
         },
         "text":"Camarilla primogen: During a bleed action, Larissa can discard a card requiring Animalism [ani] to get +1 bleed.",
         "title":"primogen",
-        "twd":11,
+        "twd":12,
         "v5":true
     },
     "200814":{
@@ -39298,7 +39298,7 @@
         },
         "text":"Independent: Lenelle can exchange a card from your hand for a library card in your ash heap as a +1 stealth action that costs 1 blood.",
         "title":"",
-        "twd":21,
+        "twd":22,
         "v5":true
     },
     "201555":{
@@ -39334,7 +39334,7 @@
         },
         "text":"Camarilla primogen: +1 bleed.",
         "title":"primogen",
-        "twd":11,
+        "twd":12,
         "v5":true
     },
     "200831":{
@@ -39475,7 +39475,7 @@
         },
         "text":"Anarch Baron of Canberra.",
         "title":"baron",
-        "twd":68,
+        "twd":69,
         "v5":true
     },
     "200834":{
@@ -40907,7 +40907,7 @@
         },
         "text":"Camarilla Prince of Bras\u00edlia: +1 hand size.",
         "title":"prince",
-        "twd":0,
+        "twd":3,
         "v5":true
     },
     "200864":{
@@ -40985,7 +40985,7 @@
         },
         "text":"Sabbat. Black Hand: If Lubomira successfully bleeds a Methuselah who controls a ready titled vampire, she does not unlock as normal during her next unlock phase.",
         "title":"",
-        "twd":24,
+        "twd":25,
         "v5":false
     },
     "200866":{
@@ -41322,7 +41322,7 @@
         },
         "text":"Anarch: During your discard phase, you can move an animal retainer from a vampire you control to another vampire you control.",
         "title":"",
-        "twd":35,
+        "twd":36,
         "v5":true
     },
     "200872":{
@@ -41765,7 +41765,7 @@
         },
         "text":"Independent.",
         "title":"",
-        "twd":0,
+        "twd":1,
         "v5":true
     },
     "200880":{
@@ -42500,7 +42500,7 @@
         },
         "text":"Anarch: Allies and retainers requiring a Tzimisce cost M\u00e1ddji -1 blood or pool.",
         "title":"",
-        "twd":16,
+        "twd":17,
         "v5":true
     },
     "200897":{
@@ -43092,7 +43092,7 @@
         },
         "text":"Anarch.",
         "title":"",
-        "twd":57,
+        "twd":58,
         "v5":true
     },
     "200909":{
@@ -43935,7 +43935,7 @@
         },
         "text":"Anarch: If Marialena is blocked, she burns 1 blood before block resolution.",
         "title":"",
-        "twd":61,
+        "twd":62,
         "v5":true
     },
     "200924":{
@@ -44519,7 +44519,7 @@
         },
         "text":"Camarilla Prince of Milwaukee: Mark gets an additional +1 strength in combat with a werewolf. +1 strength.",
         "title":"prince",
-        "twd":35,
+        "twd":36,
         "v5":false
     },
     "200938":{
@@ -45286,7 +45286,7 @@
         },
         "text":"Anarch Baron of Belo Horizonte: +1 strength.",
         "title":"baron",
-        "twd":180,
+        "twd":183,
         "v5":true
     },
     "201558":{
@@ -46318,7 +46318,7 @@
         },
         "text":"Sabbat Archbishop of London: During an action she performs, M\u00e9lusine can burn 1 blood to give a younger blocking vampire -2 intercept.",
         "title":"archbishop",
-        "twd":3,
+        "twd":4,
         "v5":false
     },
     "200975":{
@@ -46847,7 +46847,7 @@
         },
         "text":"Sabbat: While Midget is acting or is in combat, animal retainers lose their abilities. Infernal.",
         "title":"",
-        "twd":64,
+        "twd":65,
         "v5":false
     },
     "200986":{
@@ -47219,7 +47219,7 @@
         },
         "text":"Laibon: Whenever a vampire controlled by your predator or prey is burned, Mina gains 3 blood. Once each action, she can burn 1 blood to get +1 bleed.",
         "title":"",
-        "twd":34,
+        "twd":35,
         "v5":false
     },
     "200993":{
@@ -47763,7 +47763,7 @@
         },
         "text":"Camarilla Prince of Gary: During the polling step of any referendum, Modius can discard a master card to get +1 vote.",
         "title":"prince",
-        "twd":20,
+        "twd":21,
         "v5":true
     },
     "201704":{
@@ -47800,7 +47800,7 @@
         },
         "text":"Camarilla Nosferatu Justicar: Molly gets +1 vote and +1 bleed if your prey controls a non-Camarilla vampire. +1 strength.",
         "title":"justicar",
-        "twd":3,
+        "twd":5,
         "v5":true
     },
     "201003":{
@@ -47879,7 +47879,7 @@
         },
         "text":"Independent.",
         "title":"",
-        "twd":24,
+        "twd":25,
         "v5":true
     },
     "201004":{
@@ -48118,7 +48118,7 @@
         },
         "text":"Independent: If Mora is ready during your discard phase, you can move a library card from your ash heap to the bottom of your library. +1 bleed.",
         "title":"",
-        "twd":20,
+        "twd":21,
         "v5":true
     },
     "201009":{
@@ -48946,7 +48946,7 @@
         },
         "text":"Sabbat.",
         "title":"",
-        "twd":15,
+        "twd":16,
         "v5":true
     },
     "201029":{
@@ -49437,7 +49437,7 @@
         },
         "text":"Anarch.",
         "title":"",
-        "twd":137,
+        "twd":139,
         "v5":true
     },
     "201632":{
@@ -49479,7 +49479,7 @@
         },
         "text":"Camarilla: Nathaniel can enter combat with a locked vampire as a (D) action.",
         "title":"",
-        "twd":13,
+        "twd":14,
         "v5":true
     },
     "201039":{
@@ -50098,7 +50098,7 @@
         },
         "text":"Anarch: While you control no locations, Neserian gets -1 bleed. While you control 1 or more locations, Neserian gets +1 vote.",
         "title":"",
-        "twd":39,
+        "twd":40,
         "v5":true
     },
     "201050":{
@@ -50410,7 +50410,7 @@
         },
         "text":"Sabbat: During your turn, Nicomedes can burn 1 blood to shuffle your hand into your library (draw up afterward). Black Hand.",
         "title":"",
-        "twd":55,
+        "twd":56,
         "v5":false
     },
     "201058":{
@@ -50607,7 +50607,7 @@
         },
         "text":"Camarilla Prince of Brussels: During your influence phase, you can burn the Edge to add 1 blood to a Nosferatu in your uncontrolled region.",
         "title":"prince",
-        "twd":7,
+        "twd":9,
         "v5":true
     },
     "201061":{
@@ -50843,7 +50843,7 @@
         },
         "text":"Anarch: If Nonu Dis is ready during your master phase, you can add 1 blood to a ready Minister you control after playing a master card. +1 bleed.",
         "title":"",
-        "twd":42,
+        "twd":43,
         "v5":true
     },
     "201065":{
@@ -51094,7 +51094,7 @@
         },
         "text":"Camarilla primogen: O Encourado can prevent 1 aggravated damage each round.",
         "title":"primogen",
-        "twd":0,
+        "twd":1,
         "v5":true
     },
     "201811":{
@@ -51241,7 +51241,7 @@
         },
         "text":"Anarch.",
         "title":"",
-        "twd":15,
+        "twd":16,
         "v5":true
     },
     "201072":{
@@ -51379,7 +51379,7 @@
         },
         "text":"Sabbat.",
         "title":"",
-        "twd":28,
+        "twd":29,
         "v5":false
     },
     "201679":{
@@ -51410,7 +51410,7 @@
         },
         "text":"Anarch.",
         "title":"",
-        "twd":45,
+        "twd":46,
         "v5":true
     },
     "201075":{
@@ -51605,7 +51605,7 @@
         },
         "text":"Camarilla Prince of Lagos: Oluwafunmilayo gets +1 intercept during political actions.",
         "title":"prince",
-        "twd":26,
+        "twd":27,
         "v5":true
     },
     "201079":{
@@ -51751,7 +51751,7 @@
         },
         "text":"Laibon: While /Otieno/ is ready, Onaedo gets +1 stealth during diablerie actions.",
         "title":"",
-        "twd":62,
+        "twd":63,
         "v5":false
     },
     "201083":{
@@ -53247,7 +53247,7 @@
         },
         "text":"Camarilla: Once each action, Persia can burn 1 blood to get +1 intercept.",
         "title":"",
-        "twd":76,
+        "twd":77,
         "v5":false
     },
     "201112":{
@@ -53472,7 +53472,7 @@
         },
         "text":"Independent.",
         "title":"",
-        "twd":24,
+        "twd":25,
         "v5":true
     },
     "201116":{
@@ -53653,7 +53653,7 @@
         },
         "text":"Anarch: Once each combat, Phaibun can discard a card at random to strike: dodge.",
         "title":"",
-        "twd":48,
+        "twd":49,
         "v5":true
     },
     "201120":{
@@ -55208,7 +55208,7 @@
         },
         "text":"Anarch: Cards requiring Protean [pro] cost Ragnar -1 blood. Ragnar gets +1 strength in combat with an ally or younger vampire.",
         "title":"",
-        "twd":9,
+        "twd":10,
         "v5":true
     },
     "201154":{
@@ -55621,7 +55621,7 @@
         },
         "text":"Sabbat: If Raphael's blood total is odd, he does not unlock as normal. You may use a master phase action to add a blood to him from your pool or to burn a blood from him. +1 bleed.",
         "title":"",
-        "twd":11,
+        "twd":12,
         "v5":false
     },
     "201165":{
@@ -56529,7 +56529,7 @@
         },
         "text":"Sabbat Archbishop of Geneva: Allies and vampires with capacity 3 or less cannot block Rexton.",
         "title":"archbishop",
-        "twd":15,
+        "twd":17,
         "v5":true
     },
     "201814":{
@@ -56977,7 +56977,7 @@
         },
         "text":"Anarch.",
         "title":"",
-        "twd":48,
+        "twd":49,
         "v5":true
     },
     "201193":{
@@ -57880,7 +57880,7 @@
         },
         "text":"Anarch.",
         "title":"",
-        "twd":106,
+        "twd":108,
         "v5":true
     },
     "201211":{
@@ -58180,7 +58180,7 @@
         },
         "text":"Anarch: Saankal\u00e1xt can steal an equipment as a (D) action that costs 1 blood.",
         "title":"",
-        "twd":14,
+        "twd":16,
         "v5":true
     },
     "201217":{
@@ -58509,7 +58509,7 @@
         },
         "text":"Anarch Baron of Helsinki: Saku gets 1 optional maneuver each combat.",
         "title":"baron",
-        "twd":49,
+        "twd":50,
         "v5":true
     },
     "201771":{
@@ -58819,7 +58819,7 @@
         },
         "text":"Camarilla primogen: Samira cannot cast votes or ballots against referendums called by a prince.",
         "title":"primogen",
-        "twd":0,
+        "twd":2,
         "v5":true
     },
     "201230":{
@@ -59589,7 +59589,7 @@
         },
         "text":"Sabbat: During your discard phase, Saul can burn 1 blood to unlock another ready Black Hand vampire. Black Hand.",
         "title":"",
-        "twd":7,
+        "twd":8,
         "v5":false
     },
     "201248":{
@@ -60514,7 +60514,7 @@
         },
         "text":"Anarch Baron of Santo Domingo: Minions with 1 or more of your corruption counters must burn 1 blood or life to attempt to block Sergio.",
         "title":"baron",
-        "twd":59,
+        "twd":61,
         "v5":true
     },
     "201772":{
@@ -61697,7 +61697,7 @@
         },
         "text":"Sabbat: When Skidmark is acting, you do not replace any cards you play until the end of the action.",
         "title":"",
-        "twd":6,
+        "twd":7,
         "v5":false
     },
     "201296":{
@@ -61781,7 +61781,7 @@
         },
         "text":"Sabbat.",
         "title":"",
-        "twd":12,
+        "twd":13,
         "v5":false
     },
     "201298":{
@@ -62076,7 +62076,7 @@
         },
         "text":"Laibon: If Solomon is ready, you may spend transfers to move blood from your prey's uncontrolled vampires to your prey's pool at a cost of two transfers for each blood moved.",
         "title":"",
-        "twd":59,
+        "twd":60,
         "v5":false
     },
     "201306":{
@@ -62353,7 +62353,7 @@
         },
         "text":"Anarch: If Sreelekha is ready at the start of your discard phase, you get +1 discard phase action. +1 bleed.",
         "title":"",
-        "twd":38,
+        "twd":39,
         "v5":true
     },
     "201652":{
@@ -62432,7 +62432,7 @@
         },
         "text":"Camarilla Gangrel Inner Circle: Retainers employed by minions opposing Stanislava in combat lose their abilities. Allies cannot block her. +2 bleed.",
         "title":"inner circle",
-        "twd":89,
+        "twd":90,
         "v5":false
     },
     "201313":{
@@ -62876,7 +62876,7 @@
         },
         "text":"Camarilla.",
         "title":"",
-        "twd":19,
+        "twd":20,
         "v5":true
     },
     "201324":{
@@ -63064,7 +63064,7 @@
         },
         "text":"Sabbat.",
         "title":"",
-        "twd":1,
+        "twd":2,
         "v5":true
     },
     "201688":{
@@ -64925,7 +64925,7 @@
         },
         "text":"Anarch: Theo can enter combat with a minion as a (D) action. +1 strength.",
         "title":"",
-        "twd":23,
+        "twd":24,
         "v5":true
     },
     "201364":{
@@ -64962,7 +64962,7 @@
         },
         "text":"Sabbat: Theron can put 1 derangement counter on a vampire as a (D) action. If the number of derangement counters equals or exceeds the vampire's capacity, that vampire is considered to be Malkavian antitribu.",
         "title":"",
-        "twd":6,
+        "twd":7,
         "v5":false
     },
     "201365":{
@@ -65675,7 +65675,7 @@
         },
         "text":"Camarilla.",
         "title":"",
-        "twd":50,
+        "twd":51,
         "v5":false
     },
     "201382":{
@@ -66096,7 +66096,7 @@
         },
         "text":"Anarch.",
         "title":"",
-        "twd":18,
+        "twd":19,
         "v5":true
     },
     "201390":{
@@ -66838,7 +66838,7 @@
         },
         "text":"Sabbat.",
         "title":"",
-        "twd":79,
+        "twd":80,
         "v5":false
     },
     "201409":{
@@ -67114,7 +67114,7 @@
         },
         "text":"Sabbat Archbishop of Budapest: While your prey has 10 or fewer pool, \u00dcress\u00e9g gets +1 vote and +1 bleed.",
         "title":"archbishop",
-        "twd":18,
+        "twd":19,
         "v5":true
     },
     "201415":{
@@ -67570,7 +67570,7 @@
         },
         "text":"Anarch Baron of Moscow: +1 strength.",
         "title":"baron",
-        "twd":78,
+        "twd":79,
         "v5":true
     },
     "201423":{
@@ -67612,7 +67612,7 @@
         },
         "text":"Independent: Valkyrie cannot perform directed actions unless /Brunhilde/ is ready. Non-unique. +1 strength.",
         "title":"",
-        "twd":7,
+        "twd":8,
         "v5":false
     },
     "201424":{
@@ -68075,7 +68075,7 @@
         },
         "text":"Sabbat Archbishop of Ostrava: Once each turn, after resolution of an action performed by V\u011bnceslava during which your prey burned 1 or more pool, you can gain 1 pool.",
         "title":"archbishop",
-        "twd":17,
+        "twd":19,
         "v5":true
     },
     "201435":{
@@ -68218,7 +68218,7 @@
         },
         "text":"Sabbat priscus: Vestgeir can play a political action card from another Methuselah's ash heap as if it were in your hand; when that card would be burned, instead remove it from the game. +1 bleed.",
         "title":"priscus",
-        "twd":0,
+        "twd":1,
         "v5":false
     },
     "201438":{
@@ -68547,7 +68547,7 @@
         },
         "text":"Camarilla: While Victoria is ready, you can discard 1 card during a bleed action to give an acting Banu Haqim +1 bleed. +1 bleed.",
         "title":"",
-        "twd":7,
+        "twd":8,
         "v5":true
     },
     "201445":{
@@ -69114,7 +69114,7 @@
         },
         "text":"Anarch Baron of Johannesburg.",
         "title":"baron",
-        "twd":104,
+        "twd":106,
         "v5":true
     },
     "201456":{
@@ -69592,7 +69592,7 @@
         },
         "text":"Camarilla Prince of Algiers.",
         "title":"prince",
-        "twd":61,
+        "twd":67,
         "v5":true
     },
     "201464":{
@@ -69830,7 +69830,7 @@
         },
         "text":"Anarch.",
         "title":"",
-        "twd":60,
+        "twd":61,
         "v5":true
     },
     "201467":{
@@ -70141,7 +70141,7 @@
         },
         "text":"Camarilla: Wise Frog strikes with first strike in combat with a younger vampire. Blood cursed.",
         "title":"",
-        "twd":11,
+        "twd":13,
         "v5":false
     },
     "201473":{
@@ -70383,7 +70383,7 @@
         },
         "text":"Camarilla Gangrel Justicar: You can unlock Xaviar after a referendum called by him passes.",
         "title":"justicar",
-        "twd":36,
+        "twd":37,
         "v5":false
     },
     "201479":{
@@ -71407,7 +71407,7 @@
         },
         "text":"Anarch.",
         "title":"",
-        "twd":46,
+        "twd":47,
         "v5":true
     },
     "201500":{
@@ -71926,7 +71926,7 @@
         },
         "text":"Sabbat: When Zygodat successfully bleeds a Methuselah, she may burn the top two cards of that Methuselah's library.",
         "title":"",
-        "twd":29,
+        "twd":30,
         "v5":false
     }
 }
