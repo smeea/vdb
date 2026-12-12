@@ -14,4 +14,4 @@
 
 # TECH IMPROVEMENTS
 - Refactor with useEffectEvent https://react.dev/learn/separating-events-from-effects#extracting-non-reactive-logic-out-of-effects
-- Migrate from xlsx to read-excel-file + write-excel-file
+- Migrate from xlsx to read-excel-file

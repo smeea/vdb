@@ -337,78 +337,85 @@ export const exportDecks = async (decks, exportFormat) => {
 };
 
 export const exportXlsx = async (deck) => {
-  const xlsx = await import("xlsx");
-  const crypt = Object.values(deck[CRYPT]).map((card) => {
-    const c = card.c;
-    let name = c[NAME];
-    if (c[ADV]?.[0]) name += " (ADV)";
-    if (c[NEW]) name += ` (G${c[GROUP]})`;
+  const { default: writeExcelFile } = await import("write-excel-file/browser");
 
-    const value = {
-      Quantity: card.q,
-      Card: name,
-      Disciplines: getTextDisciplines(c[DISCIPLINES]),
-      Capacity: c[CAPACITY],
-      Group: c[GROUP],
-      Clan: c[CLAN],
-      Sect: c[SECT],
-      Text: c[TEXT].replace(/ ?\[\w+\]/g, ""),
-    };
+  const crypt = [
+    [  "Quantity",   "Card",   "Disciplines",   "Capacity",   "Group",   "Clan", "Sect", "Text", "Surplus Logic", "Surplus Target", "Surplus"],
+    ...Object.values(deck[CRYPT]).map((card) => {
+      const c = card.c;
+      let name = c[NAME];
+      if (c[ADV]?.[0]) name += " (ADV)";
+      if (c[NEW]) name += ` (G${c[GROUP]})`;
 
-    if (card[WISHLIST]) {
-      value.Target = card[WISHLIST].q || "";
-      switch (card[WISHLIST][LOGIC]) {
-        case SURPLUS_USED:
-          value.Logic = "Surplus over used";
-          break;
-        case SURPLUS_FIXED:
-          value.Logic = "Surplus over used";
-          break;
-      }
-      value.Surplus = card[WISHLIST][SURPLUS] || "";
-    }
+      const target = card?.[WISHLIST]?.q || ""
+      const surplus = card?.[WISHLIST]?.[SURPLUS] || ""
+      const logic = card?.[WISHLIST]?.[LOGIC] === SURPLUS_USED
+            ? "Surplus over used"
+            : card?.[WISHLIST]?.[LOGIC] === SURPLUS_FIXED
+            ? "Fixed surplus"
+            : ""
 
-    return value;
-  });
+      return [
+        card.q,
+        name,
+        getTextDisciplines(c[DISCIPLINES]),
+        c[CAPACITY],
+        c[GROUP],
+        c[CLAN],
+        c[SECT],
+        c[TEXT].replace(/ ?\[\w+\]/g, ""),
+        logic,
+        target,
+        surplus
+      ]
+    })
+  ]
 
-  const library = Object.values(deck[LIBRARY]).map((card) => {
-    const c = card.c;
+  const library = [
+    [
+      "Quantity",
+      "Disciplines",
+      "Card",
+      "Type",
+      "Clan",
+      "Sect",
+      "Blood Cost",
+      "Pool Cost",
+      "Text",
+      "Surplus Logic",
+      "Surplus Target",
+      "Surplus",
+    ],
+    ...Object.values(deck[LIBRARY]).map((card) => {
+      const c = card.c;
+      const target = card?.[WISHLIST]?.q || "";
+      const surplus = card?.[WISHLIST]?.[SURPLUS] || "";
+      const logic =
+        card?.[WISHLIST]?.[LOGIC] === SURPLUS_USED
+          ? "Surplus over used"
+          : card?.[WISHLIST]?.[LOGIC] === SURPLUS_FIXED
+            ? "Fixed surplus"
+            : "";
 
-    const value = {
-      Quantity: card.q,
-      Discipline: c[DISCIPLINE],
-      Card: c[NAME],
-      Type: c[TYPE],
-      Clan: c[CLAN],
-      Sect: c[SECT],
-      "Blood Cost": c[BLOOD],
-      "Pool Cost": c[POOL],
-      Text: c[TEXT].replace(/ ?\[\w+\]/g, ""),
-    };
+      return [
+        card.q,
+        c[DISCIPLINE],
+        c[NAME],
+        c[TYPE],
+        c[CLAN],
+        c[SECT],
+        c[BLOOD],
+        c[POOL],
+        c[TEXT].replace(/ ?\[\w+\]/g, ""),
+        logic,
+        target,
+        surplus,
+      ];
+    }),
+  ];
 
-    if (card[WISHLIST]) {
-      value.Target = card[WISHLIST].q || "";
-      switch (card[WISHLIST][LOGIC]) {
-        case SURPLUS_USED:
-          value.Logic = "Surplus over used";
-          break;
-        case SURPLUS_FIXED:
-          value.Logic = "Surplus over used";
-          break;
-      }
-      value.Surplus = card[WISHLIST][SURPLUS] || "";
-    }
-
-    return value;
-  });
-
-  const cryptSheet = xlsx.utils.json_to_sheet(crypt);
-  const librarySheet = xlsx.utils.json_to_sheet(library);
-
-  const workbook = xlsx.utils.book_new();
-  xlsx.utils.book_append_sheet(workbook, cryptSheet, "Crypt");
-  xlsx.utils.book_append_sheet(workbook, librarySheet, "Library");
-  return xlsx.write(workbook, { type: "array", bookType: XLSX });
+  const sheetData = [{ sheet: 'Crypt', data: crypt}, { sheet: "Library", data: library}];
+  return await writeExcelFile(sheetData).toBlob()
 };
 
 export const deckLoader = ({ params }) => {
