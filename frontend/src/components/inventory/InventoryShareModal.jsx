@@ -139,7 +139,6 @@ const InventoryShareModal = ({ setShow }) => {
                 , or when you click UPDATE button.
               </p>
               <p>Update button will update shared surplus to current state without changing URL.</p>
-              <p>Will not follow changes in your inventory.</p>
             </div>
             <div className="flex gap-2 max-sm:flex-col">
               <ButtonIconed
@@ -167,7 +166,7 @@ const InventoryShareModal = ({ setShow }) => {
           <div>People with URL can only view (not edit!) your inventory.</div>
           <div>Old URLs stop to work after creating new ones.</div>
         </div>
-        <div className="flex justify-end gap-2 max-sm:flex-col">
+        <div className="flex justify-end gap-2 max-sm:hidden">
           <Button onClick={handleClose}>Close</Button>
         </div>
       </FlexGapped>
