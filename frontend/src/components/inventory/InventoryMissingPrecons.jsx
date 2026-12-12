@@ -155,7 +155,7 @@ const InventoryMissingPrecons = ({ crypt, library, setShow }) => {
                       </div>
                     </DisclosureButton>
                     <DisclosurePanel>
-                      <FlexGapped className="bg-bgPrimary dark:bg-bgPrimaryDark">
+                      <FlexGapped className="bg-bgPrimary dark:bg-bgPrimaryDark max-sm:flex-col">
                         <div className="sm:basis-5/9">
                           <DeckCrypt inMissing deck={addedDeck} />
                         </div>
@@ -189,11 +189,13 @@ const InventoryMissingPrecons = ({ crypt, library, setShow }) => {
                 <Disclosure>
                   <div className="border-borderPrimary bg-bgThird dark:border-borderPrimaryDark dark:bg-bgThirdDark w-full rounded-sm border">
                     <DisclosureButton className="flex w-full cursor-pointer justify-between p-3">
-                      <div className="text-fgName dark:text-fgNameDark flex gap-1">
-                        {setsAndPrecons[set][PRECONS][i][NAME]}
-                        <div className="text-fgPrimary dark:text-fgPrimaryDark flex">
+                      <div className="text-left">
+                        <div className="inline text-fgName dark:text-fgNameDark">
+                          {setsAndPrecons[set][PRECONS][i][NAME]}{" "}
+                        </div>
+                        <div className="inline-flex text-fgPrimary dark:text-fgPrimaryDark items-top">
                           ({set}
-                          <div className="text-fgFourth dark:text-fgFourthDark text-sm">
+                          <div className="text-fgFourth dark:text-fgFourthDark text-sm inline">
                             '{setsAndPrecons[set][DATE].slice(2, 4)}
                           </div>
                           )
@@ -208,7 +210,7 @@ const InventoryMissingPrecons = ({ crypt, library, setShow }) => {
                       </div>
                     </DisclosureButton>
                     <DisclosurePanel>
-                      <FlexGapped className="bg-bgPrimary dark:bg-bgPrimaryDark">
+                      <FlexGapped className="bg-bgPrimary dark:bg-bgPrimaryDark max-sm:flex-col">
                         <div className="sm:basis-5/9">
                           <DeckCrypt inMissing deck={deck} />
                         </div>

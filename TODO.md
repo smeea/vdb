@@ -1,5 +1,4 @@
 # FIX
-- Buylist for misaing two lines alignment on mobile
 - French images
 
 # FIX ON HOLD
