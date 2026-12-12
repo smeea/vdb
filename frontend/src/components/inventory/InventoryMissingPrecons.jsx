@@ -80,7 +80,7 @@ const InventoryMissingPrecons = ({ crypt, library, setShow }) => {
       title="Precons with Missing cards"
       noPadding={isMobile}
     >
-      <FlexGapped className="flex-col">
+      <div className="flex flex-col gap-2 sm:gap-3">
         {Object.values(addedPrecons).filter((i) => i > 0).length > 0 && (
           <div className="border-borderPrimary dark:border-borderPrimaryDark rounded-md border">
             <Header>
@@ -188,27 +188,36 @@ const InventoryMissingPrecons = ({ crypt, library, setShow }) => {
               <div key={k} className="flex w-full gap-3">
                 <Disclosure>
                   <div className="border-borderPrimary bg-bgThird dark:border-borderPrimaryDark dark:bg-bgThirdDark w-full rounded-sm border">
-                    <DisclosureButton className="flex w-full cursor-pointer justify-between p-3">
-                      <div className="text-left">
-                        <div className="inline text-fgName dark:text-fgNameDark">
-                          {setsAndPrecons[set][PRECONS][i][NAME]}{" "}
-                        </div>
-                        <div className="inline-flex text-fgPrimary dark:text-fgPrimaryDark items-top">
-                          ({set}
-                          <div className="text-fgFourth dark:text-fgFourthDark text-sm inline">
-                            '{setsAndPrecons[set][DATE].slice(2, 4)}
+                    <div className="flex justify-between items-center">
+                      <DisclosureButton className="flex w-full px-2 cursor-pointer items-center justify-between sm:p-3">
+                        <div className="text-left">
+                          <div className="inline text-fgName dark:text-fgNameDark">
+                            {setsAndPrecons[set][PRECONS][i][NAME]}{" "}
                           </div>
-                          )
+                          <div className="inline-flex text-fgPrimary dark:text-fgPrimaryDark items-top">
+                            ({set}
+                            <div className="text-fgFourth dark:text-fgFourthDark text-sm inline">
+                              '{setsAndPrecons[set][DATE].slice(2, 4)}
+                            </div>
+                            )
+                          </div>
                         </div>
-                      </div>
 
-                      <div className="justify-width flex gap-2">
-                        <div>C:</div>
-                        <div>{v.cryptTotal}</div>
-                        <div>L:</div>
-                        <div>{v.libraryTotal}</div>
+                        <div className="justify-width flex gap-2">
+                          <div>C:</div>
+                          <div>{v.cryptTotal}</div>
+                          <div>L:</div>
+                          <div>{v.libraryTotal}</div>
+                        </div>
+                      </DisclosureButton>
+                      <div className="sm:hidden">
+                        <ButtonIconed
+                          className="min-h-[50px]"
+                          icon={<PlusLg width="13" height="13" viewBox="0 0 16 16" />}
+                          onClick={() => handleAdd(deck[DECKID])}
+                        />
                       </div>
-                    </DisclosureButton>
+                    </div>
                     <DisclosurePanel>
                       <FlexGapped className="bg-bgPrimary dark:bg-bgPrimaryDark max-sm:flex-col">
                         <div className="sm:basis-5/9">
@@ -221,7 +230,7 @@ const InventoryMissingPrecons = ({ crypt, library, setShow }) => {
                     </DisclosurePanel>
                   </div>
                 </Disclosure>
-                <div>
+                <div className="max-sm:hidden">
                   <ButtonIconed
                     className="min-h-[50px]"
                     icon={<PlusLg width="13" height="13" viewBox="0 0 16 16" />}
@@ -231,7 +240,7 @@ const InventoryMissingPrecons = ({ crypt, library, setShow }) => {
               </div>
             );
           })}
-      </FlexGapped>
+      </div>
     </Modal>
   );
 };
