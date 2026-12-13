@@ -1,5 +1,4 @@
 # FIX
-- French images
 
 # FIX ON HOLD
 
