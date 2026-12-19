@@ -2,23 +2,17 @@ import { DATE, DQ, EVENT, GW, LOCATION, NAME, PLAYERS, RANK, ROUNDS, SCORE, VP }
 import { sanitizeScoreSheet } from "@/utils";
 
 const parseArchon = async (file, decks) => {
-  const xlsx = await import("xlsx");
-  const wb = xlsx.read(file);
+  const { default: readExcelFile } = await import("read-excel-file/browser");
+
+  const excelFile = await readExcelFile(file);
+  const book = Object.fromEntries(excelFile.map(({ sheet, data }) => [sheet, data]));
+
 
   const getFinalPlace = (playerNumber) => {
-    const wsFinalTable = wb.Sheets["Final Round"];
-    const dataFinalTable = xlsx.utils.sheet_to_csv(wsFinalTable).split("\n");
-    const finalPlace = dataFinalTable
-      .filter((i) => {
-        const array = i.split(",");
-        return Number.parseInt(array[0]) === playerNumber && array[21];
-      })[0]
-      .split(",")[21];
-    return Number.parseInt(finalPlace);
+    return Number.parseInt(book["Final Round"]
+                           .filter((i) => Number.parseInt(i[0]) === playerNumber && i[21])[0][21])
   };
 
-  const wsInfo = wb.Sheets["Tournament Info"];
-  const dataInfo = xlsx.utils.sheet_to_csv(wsInfo).split("\n");
   let totalPlayers = 0;
   let totalRounds = 0;
   let totalMatches = 0;
@@ -31,46 +25,41 @@ const parseArchon = async (file, decks) => {
   let date;
   let location;
 
-  dataInfo.forEach((n) => {
-    const array = n.split(",");
-    if (array[0] === "Number of Players:") totalPlayers = Number.parseInt(array[1]);
-    if (array[0] === "Number of Rounds (including final):") totalRounds = array[1];
-    if (array[0] === "Number of Event Matches:") totalMatches = array[1];
-    if (array[0] === "Event Name:") event = array[1];
-    if (array[0] === "Event Date (DD-MON-YY):") date = array[1];
-    if (array[0] === "City:") location = array[1];
+  book["Tournament Info"].forEach((i) => {
+    if (i[0] === "Number of Players:") totalPlayers = Number.parseInt(i[1]);
+    if (i[0] === "Number of Rounds (including final):") totalRounds = i[1];
+    if (i[0] === "Number of Event Matches:") totalMatches = i[1];
+    if (i[0] === "Event Name:") event = i[1];
+    if (i[0] === "Event Date (DD-MON-YY):") date = i[1];
+    if (i[0] === "City:") location = i[1];
   });
-
-  const wsScores = sanitizeScoreSheet(wb.Sheets.Methuselahs);
-  const dataScores = xlsx.utils.sheet_to_csv(wsScores).split("\n");
 
   const archonIds = [];
   const tdaDecks = {};
 
-  dataScores.forEach((n, idx) => {
+  sanitizeScoreSheet(book["Methuselahs"]).forEach((i, idx) => {
     if (idx < 6) return;
-    const array = n.split(",");
-    const playerId = array[4];
-    const playerNumber = Number.parseInt(array[0]);
+    const playerId = i[4];
+    const playerNumber = Number.parseInt(i[0]);
     if (!playerId) return;
     archonIds.push(playerId);
 
     const rank =
-      array[20] === DQ
+      i[20] === DQ
         ? DQ
-        : Number.parseInt(array[20]) > 5
-          ? Number.parseInt(array[20])
-          : wb.Sheets["Final Round"]
+        : Number.parseInt(i[20]) > 5
+          ? Number.parseInt(i[20])
+          : book["Final Round"]
             ? getFinalPlace(playerNumber)
-            : Number.parseInt(array[17]);
+            : Number.parseInt(i[17]);
 
-    const name = `${array[1]} ${array[2]}`;
+    const name = `${i[1]} ${i[2]}`;
 
     const score = {
       [NAME]: name,
       [RANK]: rank,
-      [GW]: Number(array[7]),
-      [VP]: Number(array[8]),
+      [GW]: Number(i[7]),
+      [VP]: Number(i[8]),
       [PLAYERS]: totalPlayers,
     };
 

@@ -1,7 +1,10 @@
 import { Title, TwdResultDescriptionTextTr } from "@/components";
+import { format } from "date-fns";
 import { DATE, EVENT, LOCATION, PLAYERS, ROUNDS } from "@/constants";
 
 const TdaInfo = ({ info, decks }) => {
+  const date = format(info[DATE], "yyyy-MM-dd");
+
   return (
     <div className="flex flex-col gap-1">
       <Title className="max-sm:hidden">General Info</Title>
@@ -9,7 +12,9 @@ const TdaInfo = ({ info, decks }) => {
         <tbody>
           <TwdResultDescriptionTextTr title="Event:">{info[EVENT]}</TwdResultDescriptionTextTr>
           <TwdResultDescriptionTextTr title="Place:">{info[LOCATION]}</TwdResultDescriptionTextTr>
-          <TwdResultDescriptionTextTr title="Date:">{info[DATE]}</TwdResultDescriptionTextTr>
+          <TwdResultDescriptionTextTr title="Date:">
+            {date}
+          </TwdResultDescriptionTextTr>
           <TwdResultDescriptionTextTr title="Format:">
             {info[ROUNDS] - 1} Rounds + Final
           </TwdResultDescriptionTextTr>

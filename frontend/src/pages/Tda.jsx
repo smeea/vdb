@@ -54,13 +54,6 @@ const MATCHES = "matches";
 const unzipAsync = (u8) =>
   new Promise((res, rej) => unzip(u8, (err, files) => (err ? rej(err) : res(files))));
 
-const u8ToB64 = (u8, chunk = 0x8000) => {
-  let s = "";
-  for (let i = 0; i < u8.length; i += chunk) {
-    s += String.fromCharCode.apply(null, u8.subarray(i, i + chunk));
-  }
-  return btoa(s);
-};
 
 const Tda = () => {
   const { cryptCardBase, libraryCardBase, isMobile } = useApp();
@@ -146,7 +139,7 @@ const Tda = () => {
         if (!entries.length) throw new Error("empty archive");
 
         const archon = entries.find(([name]) => name.toLowerCase().endsWith(".xlsx"));
-        if (archon) setTempArchon(u8ToB64(archon[1]));
+        if (archon) setTempArchon(archon[1]);
 
         const decks = {};
         for (const [name, u8] of entries) {
