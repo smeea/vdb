@@ -32,23 +32,23 @@
     "react": "^19.3.1",
     "react-dom": "^19.3.1",
     "react-qr-code": "^2.2.0",
-    "react-router": "^8.5.4",
+    "react-router": "^8.5.5",
     "react-select": "^5.10.2",
     "react-string-replace": "^2.0.1",
     "react-swipeable": "^7.0.2",
     "react-window": "^2.5.6",
-    "read-excel-file": "^9.3.29",
+    "read-excel-file": "^9.3.30",
     "recharts": "^3.11.3",
     "tailwind-merge": "^3.7.3",
     "tailwindcss": "^4.3.5",
     "transliteration": "^2.7.0",
     "valtio": "^2.3.2",
     "valtio-persist": "^2.2.5",
-    "vite": "^8.4.2",
+    "vite": "^8.4.4",
     "vite-plugin-compression2": "^2.5.4",
     "vite-plugin-pwa": "^2.0.0",
     "vite-plugin-svgr": "^5.2.0",
-    "write-excel-file": "^4.1.13"
+    "write-excel-file": "^4.1.21"
   },
   "allowScripts": {
     "core-js": false

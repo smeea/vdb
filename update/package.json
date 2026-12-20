@@ -1,7 +1,6 @@
 {
   "type": "module",
   "dependencies": {
-    "@biomejs/biome": "^2.6.9",
-    "pickleparser": "^0.2.1"
+    "@biomejs/biome": "^2.6.11"
   }
 }
