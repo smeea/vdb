@@ -338,7 +338,8 @@
     all clot counters are burned. [PIB 20150122]
   - The controller of a vampire with a clot counter in torpor chooses whether they stay there or burn. Allies cannot go to
     torpor, so they must burn. [LSJ 20080612-3]
-  - '"Inflicts" means "successfully inflicts": damage prevented or done to a minion who is immune (eg. {102053|Tye Cooper}) does not place a clot counter. [LSJ 20080820]'
+  - '"Inflicts" means "successfully inflicts": damage prevented or done to a minion who is immune (eg. {102053|Tye Cooper})
+    does not place a clot counter. [LSJ 20080820]'
 100176|Blade of Enoch:
   - Can be equipped by a vampire with capacity less than 6, although he cannot use it to strike and does not gain immunity
     to frenzy cards. [LSJ 20030607]
@@ -565,8 +566,8 @@
   - '[PRE] Damage is done by the vampire (not environmental). [RTR 19970630] [LSJ 19990723]'
   - '[PRE] If the strike is dodged, no damage is done. [LSJ 19980526] [RTR 20041202] [LSJ 20070124]'
 100308|Cats' Guidance:
-  - '[ani] Is played after all combats are handled (including queued combats, eg. {102328|Hedonism} or {101507|Psyche!}).
-    [RTR 19980623] [LSJ 20040219] [ANK 20221130] [ANK 20250613] [ANK 20250716]'
+  - "[ani] Is played after all queued combats (eg. {102328|Hedonism} or {101507|Psyche!}) and pending combats (e.g. {101786|Siren's\
+    \ Lure}) [RTR 19980623] [LSJ 20040219] [ANK 20221130] [ANK 20250613] [ANK 20250716]"
   - '[ani] Cannot be played if the vampire is in torpor, for example if he went into torpor during the combat resulting from
     the block. [RBK reaction-cards]'
 100309|Cauldron of Blood:
@@ -715,7 +716,8 @@
 100405|Confusion:
   - '[DEM] Can only be used during a bleed action. [ANK 20171023] [RTR 19941109]'
 100408|Conquer the Beast:
-  - The press is provided by the combatant, so an effect preventing the minion from pressing (eg. inferior {101960|Terror Frenzy}) prevents using it. [LSJ 19981130] [LSJ 20040618]
+  - The press is provided by the combatant, so an effect preventing the minion from pressing (eg. inferior {101960|Terror
+    Frenzy}) prevents using it. [LSJ 19981130] [LSJ 20040618]
 100412|Conscripted Statue:
   - '[vis] Damage is environmental. [RTR 19970630]'
   - '[vis] Damage is inflicted even against a dodge. A "strike: combat ends" ends combat before damage is applied, as will
@@ -2687,7 +2689,8 @@
   - If it is not equipped but merely put into play (eg. {100038|Alastor}), it does not get 2 cards. It does is if it is equipped
     (eg. {101143|Magic of the Smith}). [LSJ 20090506]
 101771|Shoulder Drop:
-  - Is played and inflicts damage after both strikes have been resolved and inflicted damage, before any additional strike or press. [ANK 20171225] [ANK 20171226]
+  - Is played and inflicts damage after both strikes have been resolved and inflicted damage, before any additional strike
+    or press. [ANK 20171225] [ANK 20171226]
 101773|Shroud Mastery:
   - '[NEC] Cards and effects that are played "as the action is announced" must be played before playing "regular" action modifier
     or reaction cards. [ANK 20190425]'
@@ -4745,7 +4748,8 @@ G00145|Continue combat:
     the end of it. [ANK 20191219]
   - Must be played after presses, can be played if the round ends prematurely. [RTR 20030519]
 G00146|Vote reduction:
-  - A vampire can have net negative votes, but net negative votes do not subtract from the total when votes are tallied. [ANK 20251125] [ANK 20251220] [LSJ 20050221-2]
+  - A vampire can have net negative votes, but net negative votes do not subtract from the total when votes are tallied. [ANK
+    20251125] [ANK 20251220] [LSJ 20050221-2]
 G00147|Fail an action as announced:
   - The ability to fail an action must be used before action modifiers or reactions that are not explicitly played "as the
     action is announced". [ANK 20190425]

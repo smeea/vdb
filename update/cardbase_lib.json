@@ -15812,7 +15812,7 @@
         "requirement":"",
         "rulings":[
             {
-                "text":"[ani] Is played after all combats are handled (including queued combats, eg. {102328|Hedonism} or {101507|Psyche!}).",
+                "text":"[ani] Is played after all queued combats (eg. {102328|Hedonism} or {101507|Psyche!}) and pending combats (e.g. {101786|Siren's Lure})",
                 "refs":{
                     "RTR 19980623":"https://usenet.krcg.org/t/tSpd9dtTElc/#m0",
                     "LSJ 20040219":"https://usenet.krcg.org/t/zFmoLa6tzWA/#m2",
@@ -64050,7 +64050,7 @@
         "banned":"",
         "blood":0,
         "burn":"",
-        "clan":"Hecata",
+        "clan":"Hecata ",
         "conviction":0,
         "discipline":"",
         "id":102386,
@@ -72673,6 +72673,9 @@
         "requirement":"",
         "rulings":[],
         "set":{
+            "P":{
+                "R":true
+            },
             "V5SN":{
                 "NBr":"1"
             }
