@@ -7,10 +7,10 @@ const parseArchon = async (file, decks) => {
   const excelFile = await readExcelFile(file);
   const book = Object.fromEntries(excelFile.map(({ sheet, data }) => [sheet, data]));
 
-
   const getFinalPlace = (playerNumber) => {
-    return Number.parseInt(book["Final Round"]
-                           .filter((i) => Number.parseInt(i[0]) === playerNumber && i[21])[0][21])
+    return Number.parseInt(
+      book["Final Round"].filter((i) => Number.parseInt(i[0]) === playerNumber && i[21])[0][21],
+    );
   };
 
   let totalPlayers = 0;
@@ -37,7 +37,7 @@ const parseArchon = async (file, decks) => {
   const archonIds = [];
   const tdaDecks = {};
 
-  sanitizeScoreSheet(book["Methuselahs"]).forEach((i, idx) => {
+  sanitizeScoreSheet(book.Methuselahs).forEach((i, idx) => {
     if (idx < 6) return;
     const playerId = i[4];
     const playerNumber = Number.parseInt(i[0]);

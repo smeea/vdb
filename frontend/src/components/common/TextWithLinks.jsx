@@ -1,4 +1,4 @@
-import {Fragment} from "react";
+import { Fragment } from "react";
 import { Link } from "react-router";
 import reactStringReplace from "react-string-replace";
 

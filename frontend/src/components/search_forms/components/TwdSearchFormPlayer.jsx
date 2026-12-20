@@ -15,7 +15,9 @@ const TwdSearchFormPlayer = ({ inPda, value, form }) => {
       const { transliterate } = await import("transliteration/latin");
 
       return players
-        .filter((v) => transliterate(v).toLowerCase().includes(transliterate(inputValue).toLowerCase()))
+        .filter((v) =>
+          transliterate(v).toLowerCase().includes(transliterate(inputValue).toLowerCase()),
+        )
         .map((v) => {
           return {
             label: v,

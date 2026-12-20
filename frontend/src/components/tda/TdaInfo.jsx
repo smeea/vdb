@@ -1,5 +1,5 @@
-import { Title, TwdResultDescriptionTextTr } from "@/components";
 import { format } from "date-fns";
+import { Title, TwdResultDescriptionTextTr } from "@/components";
 import { DATE, EVENT, LOCATION, PLAYERS, ROUNDS } from "@/constants";
 
 const TdaInfo = ({ info, decks }) => {
@@ -12,9 +12,7 @@ const TdaInfo = ({ info, decks }) => {
         <tbody>
           <TwdResultDescriptionTextTr title="Event:">{info[EVENT]}</TwdResultDescriptionTextTr>
           <TwdResultDescriptionTextTr title="Place:">{info[LOCATION]}</TwdResultDescriptionTextTr>
-          <TwdResultDescriptionTextTr title="Date:">
-            {date}
-          </TwdResultDescriptionTextTr>
+          <TwdResultDescriptionTextTr title="Date:">{date}</TwdResultDescriptionTextTr>
           <TwdResultDescriptionTextTr title="Format:">
             {info[ROUNDS] - 1} Rounds + Final
           </TwdResultDescriptionTextTr>

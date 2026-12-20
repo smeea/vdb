@@ -10,9 +10,9 @@ const PlaytestManagePlayer = ({ value }) => {
 
   const toggleOnOff = () => {
     playtestServices.changePlaytester(username, ENABLED, !state[ENABLED]);
-    setState(prevState => ({
+    setState((prevState) => ({
       ...prevState,
-      [ENABLED]: !prevState[ENABLED]
+      [ENABLED]: !prevState[ENABLED],
     }));
   };
 

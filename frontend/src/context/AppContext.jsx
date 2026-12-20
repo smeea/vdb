@@ -62,11 +62,11 @@ import {
   RECENT_DECKS,
   SETS,
   SHARED_KEY,
+  SHOW_EMPTY_REPORTS,
   SHOW_IMAGE,
   SHOW_LEGACY_IMAGE,
   SHOW_PLAYTEST_IMAGES,
   SHOW_PLAYTEST_NAMES,
-  SHOW_EMPTY_REPORTS,
   SRC,
   SURPLUS_KEY,
   TDA_SEARCH_SORT,
@@ -416,7 +416,7 @@ export const AppProvider = ({ children }) => {
 
   const changeBaseTextToLocalizedText = (setCardBase, localizedInfo, nativeInfo) => {
     setCardBase((prevState) => {
-      const newState = {}
+      const newState = {};
 
       Object.keys(prevState).forEach((k) => {
         const newInfo = localizedInfo[k] ?? nativeInfo[k];
@@ -425,10 +425,10 @@ export const AppProvider = ({ children }) => {
           ...prevState[k],
           [NAME]: newInfo[NAME],
           [TEXT]: newInfo[TEXT],
-        }
+        };
       });
 
-      return newState
+      return newState;
     });
   };
 

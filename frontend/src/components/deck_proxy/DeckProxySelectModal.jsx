@@ -58,7 +58,7 @@ const DeckProxySelectModal = ({ deck, setShow }) => {
         };
       });
 
-      return newState
+      return newState;
     });
 
     setToggleState(!toggleState);
@@ -140,7 +140,6 @@ const DeckProxySelectModal = ({ deck, setShow }) => {
 
   const handleProxyCounter = (_, card, q) => {
     if (q >= 0) {
-
       setProxySelected((prevState) => ({
         ...prevState,
         [card[ID]]: {

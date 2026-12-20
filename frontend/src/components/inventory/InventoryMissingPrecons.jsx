@@ -188,15 +188,15 @@ const InventoryMissingPrecons = ({ crypt, library, setShow }) => {
               <div key={k} className="flex w-full gap-3">
                 <Disclosure>
                   <div className="border-borderPrimary bg-bgThird dark:border-borderPrimaryDark dark:bg-bgThirdDark w-full rounded-sm border">
-                    <div className="flex justify-between items-center">
-                      <DisclosureButton className="flex w-full px-2 cursor-pointer items-center justify-between sm:p-3">
+                    <div className="flex items-center justify-between">
+                      <DisclosureButton className="flex w-full cursor-pointer items-center justify-between px-2 sm:p-3">
                         <div className="text-left">
-                          <div className="inline text-fgName dark:text-fgNameDark">
+                          <div className="text-fgName dark:text-fgNameDark inline">
                             {setsAndPrecons[set][PRECONS][i][NAME]}{" "}
                           </div>
-                          <div className="inline-flex text-fgPrimary dark:text-fgPrimaryDark items-top">
+                          <div className="text-fgPrimary dark:text-fgPrimaryDark items-top inline-flex">
                             ({set}
-                            <div className="text-fgFourth dark:text-fgFourthDark text-sm inline">
+                            <div className="text-fgFourth dark:text-fgFourthDark inline text-sm">
                               '{setsAndPrecons[set][DATE].slice(2, 4)}
                             </div>
                             )

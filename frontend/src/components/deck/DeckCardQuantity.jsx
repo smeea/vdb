@@ -36,9 +36,12 @@ const DeckCardQuantity = ({
   const inInventory =
     (card?.[ID] > 200000 ? inventoryCrypt[card?.[ID]]?.q : inventoryLibrary[card?.[ID]]?.q) ?? 0;
   const softUsedMax =
-    getSoftMax(card?.[ID] > 200000 ? usedCrypt[SOFT][card?.[ID]] : usedLibrary[SOFT][card?.[ID]]) ?? 0;
+    getSoftMax(card?.[ID] > 200000 ? usedCrypt[SOFT][card?.[ID]] : usedLibrary[SOFT][card?.[ID]]) ??
+    0;
   const hardUsedTotal =
-    getHardTotal(card?.[ID] > 200000 ? usedCrypt[HARD][card?.[ID]] : usedLibrary[HARD][card?.[ID]]) ?? 0;
+    getHardTotal(
+      card?.[ID] > 200000 ? usedCrypt[HARD][card?.[ID]] : usedLibrary[HARD][card?.[ID]],
+    ) ?? 0;
 
   const wishlistLogic = wishlist?.[card?.[ID]]?.[LOGIC];
   const surplus =

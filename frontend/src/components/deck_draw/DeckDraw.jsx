@@ -9,7 +9,7 @@ const REST = "rest";
 const DRAWED = "drawed";
 const BURNED = "burned";
 
-const DEFAULT_CRYPT_HAND = 4
+const DEFAULT_CRYPT_HAND = 4;
 const DEFAULT_LIBRARY_HAND = 7;
 
 const getRandomInt = (max) => {
@@ -117,9 +117,8 @@ const DeckDraw = ({ deck, setShow }) => {
         prevState[REST].length > 0 || prevState[HAND] === 0 ? prevState[HAND] : prevState[HAND] - 1,
       [DRAWED]: [...prevState[DRAWED].filter((_i, idx) => idx !== index), ...newDrawedCards],
       [BURNED]: [prevState[DRAWED][index], ...prevState[BURNED]],
-      [REST]: newRestCards
-      })
-    );
+      [REST]: newRestCards,
+    }));
   };
 
   useEffect(() => {
@@ -141,7 +140,7 @@ const DeckDraw = ({ deck, setShow }) => {
         return {
           ...prevState,
           [REST]: [...prevState[REST], ...prevState[DRAWED].slice(-diff)],
-          [DRAWED]: prevState[DRAWED].slice(0, prevState[HAND])
+          [DRAWED]: prevState[DRAWED].slice(0, prevState[HAND]),
         };
       });
     }
@@ -162,15 +161,15 @@ const DeckDraw = ({ deck, setShow }) => {
         });
       }
     } else if (libraryDraw[DRAWED].length > libraryDraw[HAND]) {
-        setLibraryDraw((prevState) => {
-          const diff = prevState[DRAWED].length - prevState[HAND];
+      setLibraryDraw((prevState) => {
+        const diff = prevState[DRAWED].length - prevState[HAND];
 
-          return {
-            ...prevState,
-            [REST]: [...prevState[REST], ...prevState[DRAWED].slice(-diff)],
-            [DRAWED]: prevState[DRAWED].slice(0, prevState[HAND]),
-          }
-        });
+        return {
+          ...prevState,
+          [REST]: [...prevState[REST], ...prevState[DRAWED].slice(-diff)],
+          [DRAWED]: prevState[DRAWED].slice(0, prevState[HAND]),
+        };
+      });
     }
   }, [libraryDraw[DRAWED], libraryDraw[HAND]]);
 

@@ -59,7 +59,7 @@ export const exportXlsx = async (reports, users, cryptCardBase, libraryCardBase,
 
   const getSheet = (data) => {
     return [
-      [  "User",   "Is Played",   "Score",   "Report",   "Games",   "Liaison"],
+      ["User", "Is Played", "Score", "Report", "Games", "Liaison"],
       ...Object.entries(data).map((value) => {
         const [username, report] = value;
         const user = users[username];
@@ -72,10 +72,9 @@ export const exportXlsx = async (reports, users, cryptCardBase, libraryCardBase,
           user.games,
           user.liaison,
         ];
-      })
+      }),
     ];
   };
-
 
   const sheetData = [];
 
@@ -84,14 +83,9 @@ export const exportXlsx = async (reports, users, cryptCardBase, libraryCardBase,
     data: [
       ["User", "Report", "Games", "Liaison"],
       ...Object.keys(generalData).map((username) => {
-        return [
-          username,
-          generalData[username],
-          users[username].games,
-          users[username].liaison,
-        ]
-      })
-    ]
+        return [username, generalData[username], users[username].games, users[username].liaison];
+      }),
+    ],
   });
 
   Object.entries(preconsData).forEach((i) => {
@@ -104,7 +98,6 @@ export const exportXlsx = async (reports, users, cryptCardBase, libraryCardBase,
     });
   });
 
-
   Object.entries(cardsData).forEach((i) => {
     const [cardid, reportsData] = i;
     const cardBase = cardid > 200000 ? cryptCardBase : libraryCardBase;
@@ -116,5 +109,5 @@ export const exportXlsx = async (reports, users, cryptCardBase, libraryCardBase,
     });
   });
 
-  return await writeExcelFile(sheetData).toBlob()
+  return await writeExcelFile(sheetData).toBlob();
 };

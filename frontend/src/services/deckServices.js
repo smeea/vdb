@@ -340,20 +340,33 @@ export const exportXlsx = async (deck) => {
   const { default: writeExcelFile } = await import("write-excel-file/browser");
 
   const crypt = [
-    [  "Quantity",   "Card",   "Disciplines",   "Capacity",   "Group",   "Clan", "Sect", "Text", "Surplus Logic", "Surplus Target", "Surplus"],
+    [
+      "Quantity",
+      "Card",
+      "Disciplines",
+      "Capacity",
+      "Group",
+      "Clan",
+      "Sect",
+      "Text",
+      "Surplus Logic",
+      "Surplus Target",
+      "Surplus",
+    ],
     ...Object.values(deck[CRYPT]).map((card) => {
       const c = card.c;
       let name = c[NAME];
       if (c[ADV]?.[0]) name += " (ADV)";
       if (c[NEW]) name += ` (G${c[GROUP]})`;
 
-      const target = card?.[WISHLIST]?.q || ""
-      const surplus = card?.[WISHLIST]?.[SURPLUS] || ""
-      const logic = card?.[WISHLIST]?.[LOGIC] === SURPLUS_USED
-            ? "Surplus over used"
-            : card?.[WISHLIST]?.[LOGIC] === SURPLUS_FIXED
+      const target = card?.[WISHLIST]?.q || "";
+      const surplus = card?.[WISHLIST]?.[SURPLUS] || "";
+      const logic =
+        card?.[WISHLIST]?.[LOGIC] === SURPLUS_USED
+          ? "Surplus over used"
+          : card?.[WISHLIST]?.[LOGIC] === SURPLUS_FIXED
             ? "Fixed surplus"
-            : ""
+            : "";
 
       return [
         card.q,
@@ -366,10 +379,10 @@ export const exportXlsx = async (deck) => {
         c[TEXT].replace(/ ?\[\w+\]/g, ""),
         logic,
         target,
-        surplus
-      ]
-    })
-  ]
+        surplus,
+      ];
+    }),
+  ];
 
   const library = [
     [
@@ -414,8 +427,11 @@ export const exportXlsx = async (deck) => {
     }),
   ];
 
-  const sheetData = [{ sheet: 'Crypt', data: crypt}, { sheet: "Library", data: library}];
-  return await writeExcelFile(sheetData).toBlob()
+  const sheetData = [
+    { sheet: "Crypt", data: crypt },
+    { sheet: "Library", data: library },
+  ];
+  return await writeExcelFile(sheetData).toBlob();
 };
 
 export const deckLoader = ({ params }) => {

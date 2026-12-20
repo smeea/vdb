@@ -54,7 +54,6 @@ const MATCHES = "matches";
 const unzipAsync = (u8) =>
   new Promise((res, rej) => unzip(u8, (err, files) => (err ? rej(err) : res(files))));
 
-
 const Tda = () => {
   const { cryptCardBase, libraryCardBase, isMobile } = useApp();
   const { [DECKS]: decks, [RESULTS]: results, [INFO]: info } = useSnapshot(tdaStore);
@@ -103,7 +102,9 @@ const Tda = () => {
     return {
       date: value[INFO][DATE],
       event: value[INFO][NAME],
-      location: value[INFO][COUNTRY] ? `${value[INFO][CITY]}, ${getCountryName(value[INFO][COUNTRY])}`: "Online",
+      location: value[INFO][COUNTRY]
+        ? `${value[INFO][CITY]}, ${getCountryName(value[INFO][COUNTRY])}`
+        : "Online",
       matches: matches,
       avgMatchGw: matches ? Math.round((value[INFO][TOTAL_GW] / matches) * 10) / 10 : null,
       avgMatchVp: matches ? Math.round((value[INFO][TOTAL_VP] / matches) * 10) / 10 : null,

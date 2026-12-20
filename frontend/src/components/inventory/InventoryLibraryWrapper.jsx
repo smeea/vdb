@@ -1,7 +1,7 @@
 import { useRef, useState } from "react";
 import { useSnapshot } from "valtio";
 import { Input, InventoryLibrary, NewCardSelect } from "@/components";
-import { ID, NAME, LIBRARY, OK } from "@/constants";
+import { ID, LIBRARY, NAME, OK } from "@/constants";
 import { inventoryStore, sharedStore, useApp } from "@/context";
 import { filterLibrary } from "@/utils";
 
@@ -26,24 +26,23 @@ const InventoryLibraryWrapper = ({
 
   const [text, setText] = useState("");
   const handleChange = (e) => setText(e.target.value);
-  const sharedFiltered = sharedLibrary ? Object.fromEntries(
-    filterLibrary(
-      { [NAME]: text },
-      Object.fromEntries(Object.keys(sharedLibrary).map((k) => [k, sharedLibrary[k].c])),
-    ).map((k) => [k[ID], { c: k, q: sharedLibrary[k[ID]].q }])
-  ) : {};
+  const sharedFiltered = sharedLibrary
+    ? Object.fromEntries(
+        filterLibrary(
+          { [NAME]: text },
+          Object.fromEntries(Object.keys(sharedLibrary).map((k) => [k, sharedLibrary[k].c])),
+        ).map((k) => [k[ID], { c: k, q: sharedLibrary[k[ID]].q }]),
+      )
+    : {};
 
   return (
     <>
       {inShared ? (
         <div>
-          <Input
-            placeholder="Card Name"
-            value={text}
-            onChange={handleChange}
-          />
+          <Input placeholder="Card Name" value={text} onChange={handleChange} />
         </div>
-      ) : (<>
+      ) : (
+        <>
           <div className="max-sm:p-2">
             <NewCardSelect onChange={handleClick} ref={newCardRef} target={LIBRARY} inInventory />
           </div>

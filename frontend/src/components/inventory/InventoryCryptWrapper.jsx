@@ -1,7 +1,7 @@
 import { useRef, useState } from "react";
 import { useSnapshot } from "valtio";
 import { Input, InventoryCrypt, NewCardSelect } from "@/components";
-import { ID, NAME, CRYPT, OK } from "@/constants";
+import { CRYPT, ID, NAME, OK } from "@/constants";
 import { inventoryStore, sharedStore, useApp } from "@/context";
 import { filterCrypt } from "@/utils";
 
@@ -16,22 +16,20 @@ const InventoryCryptWrapper = ({ inShared, category, onlyNotes, clan, setClan })
 
   const [text, setText] = useState("");
   const handleChange = (e) => setText(e.target.value);
-  const sharedFiltered = sharedCrypt ? Object.fromEntries(
-    filterCrypt(
-      { [NAME]: text },
-      Object.fromEntries(Object.keys(sharedCrypt).map((k) => [k, sharedCrypt[k].c])),
-    ).map((k) => [k[ID], { c: k, q: sharedCrypt[k[ID]].q }])
-  ) : {};
+  const sharedFiltered = sharedCrypt
+    ? Object.fromEntries(
+        filterCrypt(
+          { [NAME]: text },
+          Object.fromEntries(Object.keys(sharedCrypt).map((k) => [k, sharedCrypt[k].c])),
+        ).map((k) => [k[ID], { c: k, q: sharedCrypt[k[ID]].q }]),
+      )
+    : {};
 
   return (
     <>
       {inShared ? (
         <div>
-          <Input
-            placeholder="Card Name"
-            value={text}
-            onChange={handleChange}
-          />
+          <Input placeholder="Card Name" value={text} onChange={handleChange} />
         </div>
       ) : (
         <>
