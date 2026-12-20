@@ -6,7 +6,6 @@
 # FEATURES
 - Inventory target documentation
 - Missing to show cards for decks in cart
-- Vtesdecks import
 - Search deck/missing in shared inventory
 
 # FEATURES ON HOLD

@@ -302,6 +302,13 @@ export const getDeckFromAmaranth = async (deckUrl) => {
   return deck.result;
 };
 
+export const getDeckFromVtesdecks = async (deckUrl) => {
+  const id = deckUrl.replace(/.*\/deck\//i, "");
+  const url = `${import.meta.env.VITE_VTESDECKS_API_URL}/decks/${id}`;
+
+  return await ky.get(url).json();
+};
+
 export const exportDecks = async (decks, exportFormat) => {
   const date = format(new Date(), "yyyy-MM-dd");
   const folder = `Decks ${date} [${exportFormat}]`;

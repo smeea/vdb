@@ -7,7 +7,7 @@ const DeckImportButton = ({
   handleCreate,
   handleFileInputClick,
   handleOpenTextModal,
-  handleOpenAmaranthModal,
+  handleOpenUrlModal,
   variant,
 }) => {
   const { username, isDesktop } = useApp();
@@ -27,7 +27,7 @@ const DeckImportButton = ({
             <MenuItemDivider />
             <MenuItem onClick={() => handleFileInputClick(false)}>Import from File</MenuItem>
             <MenuItem onClick={() => handleOpenTextModal(false)}>Import from Text</MenuItem>
-            <MenuItem onClick={handleOpenAmaranthModal}>Import from Amaranth</MenuItem>
+            <MenuItem onClick={handleOpenUrlModal}>Import from Amaranth or Vtesdecks</MenuItem>
             <MenuItemDivider />
           </>
         )}

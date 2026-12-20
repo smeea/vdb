@@ -33,7 +33,7 @@ const DeckButtons = ({
   setShowMissing,
   setShowRecommendation,
   setShowProxySelect,
-  setShowImportAmaranth,
+  setShowImportUrl,
   setShowImportText,
   setBadImportCards,
 }) => {
@@ -52,7 +52,7 @@ const DeckButtons = ({
       <div className="flex flex-col gap-1">
         <DeckImport
           setShowInfo={setShowInfo}
-          setShowImportAmaranth={setShowImportAmaranth}
+          setShowImportUrl={setShowImportUrl}
           setShowImportText={setShowImportText}
           setBadImportCards={setBadImportCards}
         />

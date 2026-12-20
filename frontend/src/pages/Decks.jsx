@@ -9,7 +9,7 @@ import {
   DeckDetails,
   DeckDraw,
   DeckImport,
-  DeckImportAmaranth,
+  DeckImportUrl,
   DeckImportBadCardsModal,
   DeckImportText,
   DeckLibrary,
@@ -83,7 +83,7 @@ const Decks = () => {
   const [showInfo, setShowInfo] = useState(false);
   const [showRecommendation, setShowRecommendation] = useState(false);
   const [showProxySelect, setShowProxySelect] = useState(false);
-  const [showImportAmaranth, setShowImportAmaranth] = useState(false);
+  const [showImportUrl, setShowImportUrl] = useState(false);
   const [showImportText, setShowImportText] = useState(false);
   const [badImportCards, setBadImportCards] = useState([]);
   const isEditable = getIsEditable(deck);
@@ -236,7 +236,7 @@ const Decks = () => {
               setShowRecommendation={setShowRecommendation}
               setShowSeating={setShowSeating}
               setShowProxySelect={setShowProxySelect}
-              setShowImportAmaranth={setShowImportAmaranth}
+              setShowImportUrl={setShowImportUrl}
               setShowImportText={setShowImportText}
               setBadImportCards={setBadImportCards}
             />
@@ -253,10 +253,10 @@ const Decks = () => {
           <div className="flex flex-col items-center justify-center gap-6 sm:basis-1/2">
             <div className="flex flex-col gap-4 text-center text-lg text-balance">
               You do not have any decks in your collection yet Start by creating new one, import
-              from Lackey / Amaranth / Text or browse official preconstructed decks
+              from Lackey / Amaranth / Vtesdecks / Text or browse official preconstructed decks
             </div>
             <DeckImport
-              setShowImportAmaranth={setShowImportAmaranth}
+              setShowImportUrl={setShowImportUrl}
               setShowImportText={setShowImportText}
               setBadImportCards={setBadImportCards}
               isOnlyNew
@@ -285,7 +285,7 @@ const Decks = () => {
             setShowRecommendation={setShowRecommendation}
             setShowSeating={setShowSeating}
             setShowProxySelect={setShowProxySelect}
-            setShowImportAmaranth={setShowImportAmaranth}
+            setShowImportUrl={setShowImportUrl}
             setShowImportText={setShowImportText}
             setBadImportCards={setBadImportCards}
           />
@@ -301,7 +301,7 @@ const Decks = () => {
       {qrUrl && <DeckQrModal qrUrl={qrUrl} setQrUrl={setQrUrl} deck={deck} />}
       {showMissing && <DeckMissingModalWrapper deck={deck} setShow={setShowMissing} />}
       {showProxySelect && <DeckProxySelectModal setShow={setShowProxySelect} deck={deck} />}
-      {showImportAmaranth && <DeckImportAmaranth setShow={setShowImportAmaranth} />}
+      {showImportUrl && <DeckImportUrl setShow={setShowImportUrl} />}
       {showImportText[SHOW] && (
         <DeckImportText
           isAnonymous={showImportText[IS_ANONYMOUS]}

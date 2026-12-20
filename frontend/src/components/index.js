@@ -104,7 +104,7 @@ export { default as DeckDrawModal } from "./deck_draw/DeckDrawModal.jsx";
 export { default as DeckDrawProbability } from "./deck_draw/DeckDrawProbability.jsx";
 export { default as DeckDrawProbabilityText } from "./deck_draw/DeckDrawProbabilityText.jsx";
 export { default as DeckImport } from "./deck_import/DeckImport.jsx";
-export { default as DeckImportAmaranth } from "./deck_import/DeckImportAmaranth.jsx";
+export { default as DeckImportUrl } from "./deck_import/DeckImportUrl.jsx";
 export { default as DeckImportBadCardsModal } from "./deck_import/DeckImportBadCardsModal.jsx";
 export { default as DeckImportText } from "./deck_import/DeckImportText.jsx";
 export { default as DeckProxyButton } from "./deck_proxy/DeckProxyButton.jsx";

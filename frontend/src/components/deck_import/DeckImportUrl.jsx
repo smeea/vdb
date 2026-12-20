@@ -20,7 +20,7 @@ import { deckAdd, useApp } from "@/context";
 import { useFetch } from "@/hooks";
 import { deckServices } from "@/services";
 
-const DeckImportAmaranth = ({ setShow }) => {
+const DeckImportUrl = ({ setShow }) => {
   const { setShowFloatingButtons, cryptCardBase, libraryCardBase, isMobile } = useApp();
   const navigate = useNavigate();
   const [deckUrl, setDeckUrl] = useState("");
@@ -28,7 +28,7 @@ const DeckImportAmaranth = ({ setShow }) => {
   const [isLoading, setIsLoading] = useState(false);
   const ref = useRef();
 
-  const VERSION = "2024-11-07";
+  const VERSION = "2026-12-06";
   const url = `${import.meta.env.VITE_BASE_URL}/data/amaranth_ids.json?v=${VERSION}`;
   const { value: idReference } = useFetch(url, {});
 
@@ -44,7 +44,7 @@ const DeckImportAmaranth = ({ setShow }) => {
       return;
     }
 
-    if (/.*#deck\//.test(deckUrl)) {
+    if (/amaranth.vtes.co.nz\/#deck\//.test(deckUrl)) {
       setIsLoading(true);
 
       if (idReference) {
@@ -58,12 +58,58 @@ const DeckImportAmaranth = ({ setShow }) => {
           .catch(() => setError("ERROR DURING IMPORT"))
           .finally(() => setIsLoading(false));
       }
+    } else if (/vtesdecks.com\/deck\//.test(deckUrl)) {
+      setIsLoading(true);
+
+      deckServices
+        .getDeckFromVtesdecks(deckUrl)
+        .then((deck) => importDeckFromVtesdecks(deck))
+        .then(() => {
+          setDeckUrl("");
+          handleClose();
+        })
+        .catch(() => setError("ERROR DURING IMPORT"))
+        .finally(() => setIsLoading(false));
     } else {
       setError("ERROR IN URL");
     }
   };
 
-  const branchesImport = async (master, revisions) => {
+  const importDeckFromVtesdecks = async (vtesdecks_deck) => {
+    const crypt = {};
+    const library = {};
+
+    [...vtesdecks_deck[CRYPT], ...vtesdecks_deck[LIBRARY]].forEach((card) => {
+      const target = card.id > 200000 ? crypt : library;
+      const cardBase = card.id > 200000 ? cryptCardBase : libraryCardBase;
+      target[card.id] = {
+        c: cardBase[card.id],
+        q: card.number,
+      };
+    });
+
+    const deck = {
+      [BRANCH_NAME]: "#0",
+      [NAME]: vtesdecks_deck[NAME],
+      [AUTHOR]: vtesdecks_deck[AUTHOR] || "",
+      [DESCRIPTION]: vtesdecks_deck[DESCRIPTION] || "",
+      [CRYPT]: crypt,
+      [LIBRARY]: library,
+      [IS_AUTHOR]: true,
+      [TIMESTAMP]: new Date().toISOString(),
+    };
+
+    deckServices
+      .deckImport(deck)
+      .then((data) => {
+        deck[DECKID] = data[DECKID];
+        deckAdd(deck);
+        navigate(`/decks/${deck[DECKID]}`);
+      })
+      .catch(() => setError("ERROR DURING IMPORT"));
+  };
+
+  const importBranchesFromAmaranth = async (master, revisions) => {
     const branches = [];
 
     revisions.forEach((revision) => {
@@ -126,7 +172,7 @@ const DeckImportAmaranth = ({ setShow }) => {
         if (amaranth_deck.versions) {
           const branches = {};
 
-          branchesImport(deck, amaranth_deck.versions).then((brs) => {
+          importBranchesFromAmaranth(deck, amaranth_deck.versions).then((brs) => {
             brs.forEach((b) => {
               const bCrypt = {};
               const bLibrary = {};
@@ -185,14 +231,14 @@ const DeckImportAmaranth = ({ setShow }) => {
       handleClose={handleClose}
       initialFocus={ref}
       centered={isMobile}
-      title="Import from Amaranth"
+      title="Import from Amaranth or Vtesdecks"
       size="sm"
       withMobileMargin
     >
       <div className="flex">
         <div className="relative flex w-full">
           <Input
-            placeholder="e.g. https://amaranth.co.nz/deck#my-best-deck-id"
+            placeholder="https://..."
             className="text-xl"
             roundedStyle="rounded-sm rounded-r-none"
             type="url"
@@ -210,4 +256,4 @@ const DeckImportAmaranth = ({ setShow }) => {
   );
 };
 
-export default DeckImportAmaranth;
+export default DeckImportUrl;

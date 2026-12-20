@@ -9,7 +9,7 @@ import { importDeck } from "@/utils";
 const DeckImport = ({
   isOnlyNew,
   setBadImportCards,
-  setShowImportAmaranth,
+  setShowImportUrl,
   setShowImportText,
   setShowInfo = () => {},
 }) => {
@@ -37,8 +37,8 @@ const DeckImport = ({
     setShowFloatingButtons(false);
   };
 
-  const handleOpenAmaranthModal = () => {
-    setShowImportAmaranth(true);
+  const handleOpenUrlModal = () => {
+    setShowImportUrl(true);
     setShowMenuButtons(false);
     setShowFloatingButtons(false);
   };
@@ -108,7 +108,7 @@ const DeckImport = ({
         handleCreate={createNewDeck}
         handleFileInputClick={handleFileInputClick}
         handleOpenTextModal={handleOpenTextModal}
-        handleOpenAmaranthModal={handleOpenAmaranthModal}
+        handleOpenUrlModal={handleOpenUrlModal}
         variant={isOnlyNew ? "primary" : null}
       />
       {!isOnlyNew && (
