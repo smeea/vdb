@@ -1,9 +1,8 @@
 # FIX
 - Author in TWDA
-- Estel name
-- Bad url
+- Change Estel name
+- Bad url error
 - Remove check_twd_report code
-- Invenroret button in TWD/PDA/CRYPT/LIBRARY
 
 # FIX ON HOLD
 
