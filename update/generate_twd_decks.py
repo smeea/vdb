@@ -18,7 +18,7 @@ def generate_twd(i):
         "deckid": i["id"],
         "description": i["comment"] if i["comment"] else "Unknown",
         "event": i["event"]["name"],
-        "link": i["event"]["url"] if i["event"]["url"] else "",
+        "url": i["event"]["url"] if i["event"]["url"] else "",
         "location": i["event"]["place"] if i["event"]["place"] else "Unknown",
         "name": i["name"] if i["name"] else "Unknown",
         "players": i["event"]["players_count"] if i["event"]["players_count"] else "Unknown",

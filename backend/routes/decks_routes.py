@@ -46,8 +46,13 @@ def get_precon_deck(deckid):
 
 
 def get_twd_deck(deckid):
-    with open("twd_decks.json", "r") as twd_decks_file:
+    with (
+        open("twd_decks.json", "r") as twd_decks_file,
+        open("twd_finalist_decks.json", "r") as twd_finalist_decks_file,
+    ):
         twd_decks = json.load(twd_decks_file)
+        twd_finalist_decks = json.load(twd_finalist_decks_file)
+        twd_decks |= twd_finalist_decks
 
         if deckid in twd_decks:
             deck = twd_decks[deckid]
@@ -56,13 +61,13 @@ def get_twd_deck(deckid):
             deck["description"] += "Players: " + str(deck["players"]) + "\n"
             deck["description"] += "Event: " + deck["event"] + "\n"
             deck["description"] += "Location: " + deck["location"] + "\n"
-            deck["description"] += "Link: " + deck["link"] + "\n"
+            deck["description"] += "Link: " + deck["url"] + "\n"
             if comments:
                 deck["description"] += "\n" + comments
 
             del deck["disciplines"]
             del deck["event"]
-            del deck["link"]
+            del deck["url"]
             del deck["location"]
             del deck["players"]
             del deck["traits"]

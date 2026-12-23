@@ -22,7 +22,6 @@ const Review = lazy(() => import("./pages/Review.jsx"));
 const Tda = lazy(() => import("./pages/Tda.jsx"));
 const Twd = lazy(() => import("./pages/Twd.jsx"));
 const TwdCardsHistory = lazy(() => import("./pages/TwdCardsHistory.jsx"));
-const TwdCheck = lazy(() => import("./pages/TwdCheck.jsx"));
 const TwdHallOfFameCards = lazy(() => import("./pages/TwdHallOfFameCards.jsx"));
 const TwdHallOfFameTournaments = lazy(() => import("./pages/TwdHallOfFameTournaments.jsx"));
 
@@ -150,14 +149,6 @@ const router = createBrowserRouter(
         element={
           <Suspense fallback={<div />}>
             <Twd />
-          </Suspense>
-        }
-      />
-      <Route
-        path="twd/check"
-        element={
-          <Suspense fallback={<div />}>
-            <TwdCheck />
           </Suspense>
         }
       />

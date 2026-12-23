@@ -5,7 +5,7 @@ import TagFill from "@icons/tag-fill.svg?react";
 import TrophyFill from "@icons/trophy-fill.svg?react";
 import { Link, useNavigate } from "react-router";
 import { TwdResultDescriptionTextTr, TwdResultTags } from "@/components";
-import { LINK, AUTHOR, CREATION_DATE, DECKID, EVENT, LOCATION, NAME, TAGS, TWD } from "@/constants";
+import { URL, AUTHOR, CREATION_DATE, DECKID, EVENT, LOCATION, NAME, TAGS, TWD } from "@/constants";
 import { clearSearchForm, searchTwdForm, useApp } from "@/context";
 
 const TwdResultDescriptionText = ({ deck }) => {
@@ -37,7 +37,7 @@ const TwdResultDescriptionText = ({ deck }) => {
             <Link
               target="_blank"
               rel="noreferrer"
-              to={deck[LINK]}
+              to={deck[URL]}
             >
               {deck[EVENT]}
             </Link>

@@ -402,8 +402,6 @@ export { default as TwdCardsHistoryCrypt } from "./twd_cards_history/TwdCardsHis
 export { default as TwdCardsHistoryCryptRow } from "./twd_cards_history/TwdCardsHistoryCryptRow.jsx";
 export { default as TwdCardsHistoryLibrary } from "./twd_cards_history/TwdCardsHistoryLibrary.jsx";
 export { default as TwdCardsHistoryLibraryRow } from "./twd_cards_history/TwdCardsHistoryLibraryRow.jsx";
-export { default as TwdCheckEvent } from "./twd_check/TwdCheckEvent.jsx";
-export { default as TwdCheckInput } from "./twd_check/TwdCheckInput.jsx";
 export { default as TwdHallFameCardsCard } from "./twd_hof_cards/TwdHallFameCardsCard.jsx";
 export { default as TwdHallFameCardsPlayer } from "./twd_hof_cards/TwdHallFameCardsPlayer.jsx";
 export { default as TwdHallFameDeckBody } from "./twd_hof_tournaments/TwdHallFameDeckBody.jsx";

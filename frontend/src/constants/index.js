@@ -296,7 +296,6 @@ export const XLSX = "xlsx";
 export const YES = "YES";
 export const INVENTORY_KEY = "inventory_key";
 export const SURPLUS_KEY = "surplus_key";
-
 export const CRYPT_SEARCH_SORT = "cryptSearchSort";
 export const CRYPT_DECK_SORT = "cryptDeckSort";
 export const CRYPT_INVENTORY_SORT = "cryptInventorySort";
@@ -338,4 +337,3 @@ export const SHOW_PLAYTEST_IMAGES = "showPlaytestImages";
 export const SHOW_EMPTY_REPORTS = "showEmptyReports";
 export const OLD_EVENT = "oldEvent";
 export const FINALIST = "finalist";
-export const LINK = "link";

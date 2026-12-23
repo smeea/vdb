@@ -46,7 +46,7 @@ def sanitize_twd(d):
         "location": d["location"],
         "creation_date": d["creation_date"],
         "cards": d["cards"],
-        "link": d["link"],
+        "url": d["url"],
         "tags": d["tags"],
         "finalist": d["finalist"],
     }
@@ -62,30 +62,6 @@ def minify_twd(d):
     }
 
     return deck
-
-
-@app.route("/api/twd/event/<string:event_id>", methods=["GET"])
-def get_event(event_id):
-    base_url = "https://www.vekn.net/api/vekn"
-    token_valid = None
-    if "vekn_timestamp" in session and "vekn_token" in session:
-        token_age = datetime.now().timestamp() - session["vekn_timestamp"].timestamp() - 18000
-        if token_age > (60 * 4):
-            token_valid = True
-
-    if not token_valid:
-        login_url = f"{base_url}/login"
-        credentials = {"username": "vdb.vtes", "password": "Vdbpassword123"}
-        r = requests.post(login_url, data=credentials)
-        token = r.json()["data"]["auth"]
-        session["vekn_token"] = token
-        session["vekn_timestamp"] = datetime.now()
-
-    event_url = f"{base_url}/event/{event_id}"
-    r = requests.get(event_url, headers={"Authorization": f"Bearer {session['vekn_token']}"})
-    data = r.json()["data"]["events"][0]
-
-    return data
 
 
 @app.route("/api/twd/cities", methods=["GET"])
