@@ -1,10 +1,11 @@
 import json
 from datetime import datetime
 
-with open("twd_decks.json", "r") as twda_input, open(
-    "cardbase_crypt.json", "r"
-) as crypt_file, open("cardbase_lib.json", "r") as library_file:
-
+with (
+    open("twd_decks.json", "r") as twda_input,
+    open("cardbase_crypt.json", "r") as crypt_file,
+    open("cardbase_lib.json", "r") as library_file,
+):
     twda = json.load(twda_input).values()
     cardbase_crypt = json.load(crypt_file).values()
     cardbase_library = json.load(library_file).values()

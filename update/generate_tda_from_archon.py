@@ -85,6 +85,7 @@ with (
             t["external_ids"].get("twda_entry")
             or t["external_ids"].get("twda")
             or t["external_ids"].get("vekn")
+            or t["event_code"]
         )
 
         e["info"] = {

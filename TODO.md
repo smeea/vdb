@@ -1,5 +1,7 @@
 # FIX
 - Author in TWDA
+- Estel name
+- Bad url
 
 # FIX ON HOLD
 

@@ -19,6 +19,9 @@ with (
     total = len(twda)
 
     for i in twda:
+        if i.get("finalist"):
+            continue
+
         deckid = i["id"]
         player = i["player"]
         date = i["event"]["date"]

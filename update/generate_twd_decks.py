@@ -129,7 +129,8 @@ def generate_twd(i):
 
 
 with (
-    open("twda.json", "r") as twd_input,
+    open("twda.json", "r") as twda_input,
+    open("twda_archon.json", "r") as twda_archon_input,
     open("twd_decks.json", "w") as twd_decks_file,
     open("twd_locations.json", "w") as twd_locations_file,
     open("twd_players.json", "w") as twd_players_file,
@@ -137,7 +138,11 @@ with (
     decks = []
     decks_by_id = {}
 
-    twda = json.load(twd_input).values()
+    twda_krcg = json.load(twda_input)
+    twda_archon = json.load(twda_archon_input)
+
+    twda = (twda_archon | twda_krcg).values()
+
     total = len(twda)
 
     pool = multiprocessing.Pool(processes=4)
