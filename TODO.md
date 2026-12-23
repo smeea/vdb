@@ -9,7 +9,6 @@
 - Search deck/missing in shared inventory
 - Twd to include finalists decks
 - Use twd from archon?
-- Inventory mode key floating
 
 # FEATURES ON HOLD
 - Draft Cube support -> when draft cube info is available

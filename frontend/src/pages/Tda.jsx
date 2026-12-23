@@ -6,6 +6,7 @@ import { useSnapshot } from "valtio";
 import {
   ButtonClose,
   ButtonFloatClose,
+  ButtonFloatInventory,
   ErrorMessage,
   FlexGapped,
   Header,
@@ -211,8 +212,8 @@ const Tda = () => {
       {error && <ErrorMessage>NO DATA AVAILABLE FOR EVENT #{error}</ErrorMessage>}
       <FlexGapped className="flex-col">
         {!(info && decks) && (
-          <div className="flex min-h-[70vh] flex-col place-items-center justify-center max-sm:px-2">
-            <div className="flex flex-col gap-4">
+          <div className="flex min-h-[70vh] flex-col place-items-center justify-center">
+            <div className="flex flex-col max-sm:w-full max-sm:p-2 gap-4">
               <TdaList setError={setError} />
               <Hr />
               <Header className="justify-center p-2">
@@ -223,9 +224,9 @@ const Tda = () => {
                 setTempArchon={setTempArchon}
                 setError={setError}
               />
-            </div>{" "}
+            </div>
             {decks && info && (
-              <FlexGapped className="basis-3/12 flex-col max-sm:p-2">
+              <FlexGapped className="basis-3/12 flex-col max-sm:w-full max-sm:p-2">
                 <ButtonClose handleClick={handleCloseEvent} text="Close Event" />
                 <TdaInfo info={info} decks={decks} />
               </FlexGapped>
@@ -263,6 +264,9 @@ const Tda = () => {
           </FlexGapped>
         </Activity>
       </FlexGapped>
+      {!showForm && decks && info && (
+        <ButtonFloatInventory className="sm:hidden" position="middle" />
+      )}
       {!showForm && decks && info && (
         <ButtonFloatClose className="sm:hidden" handleClose={handleClear} />
       )}

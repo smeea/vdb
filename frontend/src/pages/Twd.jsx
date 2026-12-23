@@ -1,7 +1,7 @@
 import { Activity, useEffect, useState } from "react";
 import { useSearchParams } from "react-router";
 import { useSnapshot } from "valtio";
-import { ButtonFloatClose, ErrorMessage, FlexGapped, TwdResult, TwdSearchForm } from "@/components";
+import { ButtonFloatInventory, ButtonFloatClose, ErrorMessage, FlexGapped, TwdResult, TwdSearchForm } from "@/components";
 import { TWD } from "@/constants";
 import { searchResults, setTwdResults, useApp } from "@/context";
 
@@ -34,6 +34,9 @@ const Twd = () => {
           </div>
         </Activity>
       </FlexGapped>
+      {twdResults && (
+        <ButtonFloatInventory className="sm:hidden" position="middle" />
+      )}
       {showFloatingButtons && twdResults && (
         <ButtonFloatClose className="sm:hidden" handleClose={handleClear} />
       )}

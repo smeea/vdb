@@ -4,6 +4,7 @@ import { useSnapshot } from "valtio";
 import {
   ButtonFloatClose,
   ButtonFloatMenu,
+  ButtonFloatInventory,
   DeckButtons,
   DeckCrypt,
   DeckDetails,
@@ -271,6 +272,9 @@ const Decks = () => {
           cards={Object.values({ ...deck[CRYPT], ...deck[LIBRARY] })}
         />
       )}
+      <div className="sm:hidden">
+        <ButtonFloatInventory position={isEditable ? "top" : "middle"}/>
+      </div>
       <div className="lg:hidden">
         <ButtonFloatMenu />
       </div>

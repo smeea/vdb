@@ -5,6 +5,7 @@ import { useSnapshot } from "valtio";
 import {
   ButtonFloatAdd,
   ButtonFloatClose,
+  ButtonFloatInventory,
   ButtonFloatDeckOrSearch,
   CryptSearchForm,
   DeckSelectorAndDisplay,
@@ -91,6 +92,7 @@ const Crypt = () => {
       <Activity mode={showFloatingButtons && showResultCol ? "visible" : "hidden"}>
         <ButtonFloatClose className="sm:hidden" handleClose={handleClear} />
         <ButtonFloatAdd className="sm:hidden" />
+        <ButtonFloatInventory className="sm:hidden" position="top" />
       </Activity>
     </div>
   );
