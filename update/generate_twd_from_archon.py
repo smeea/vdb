@@ -35,7 +35,6 @@ with (
                 "cards": d["cards"],
                 "tuid": d["tournament_uid"],
                 "winner": d["winner"],
-                "finalist": d["finalist"],
             }
 
         if obj["type"] == "tournament":
@@ -93,8 +92,8 @@ with (
                 "date": t["start"].split("T")[0],
                 "place": f"{city}, {country}" if country and city else country,
             },
-            "finalist": not d["winner"],  # NEW
-            "isNC": t["rank"] in ["National Championship", "Continental Championship"],  # NEW
+            "finalist": not d["winner"],
+            "isNC": t["rank"] in ["National Championship", "Continental Championship"],  # UNUSED
         }
 
     json.dump(

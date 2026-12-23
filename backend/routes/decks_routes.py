@@ -56,6 +56,7 @@ def get_twd_deck(deckid):
             deck["description"] += "Players: " + str(deck["players"]) + "\n"
             deck["description"] += "Event: " + deck["event"] + "\n"
             deck["description"] += "Location: " + deck["location"] + "\n"
+            deck["description"] += "Link: " + deck["link"] + "\n"
             if comments:
                 deck["description"] += "\n" + comments
 

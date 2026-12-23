@@ -14,6 +14,7 @@ import {
   PDA,
   TEXT,
   TWD,
+  FINALIST,
   VOTES,
 } from "@/constants";
 
@@ -86,6 +87,8 @@ export const clearSearchForm = (target) => {
       });
       break;
     case TWD:
+      searchCryptForm[FINALIST] = false;
+
       Object.keys(defaultsTwdForm).forEach((k) => {
         searchTwdForm[k] = structuredClone(defaultsTwdForm[k]);
       });

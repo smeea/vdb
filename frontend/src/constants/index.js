@@ -337,3 +337,5 @@ export const SHOW_PLAYTEST_NAMES = "showPlaytestNames";
 export const SHOW_PLAYTEST_IMAGES = "showPlaytestImages";
 export const SHOW_EMPTY_REPORTS = "showEmptyReports";
 export const OLD_EVENT = "oldEvent";
+export const FINALIST = "finalist";
+export const LINK = "link";

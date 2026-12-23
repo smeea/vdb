@@ -37,6 +37,7 @@ import {
   MATCH_INVENTORY,
   MATCH_V5,
   MONOCLAN,
+  FINALIST,
   NAME,
   NEW,
   PLAYERS,
@@ -113,6 +114,11 @@ const TwdSearchForm = ({ error, setError }) => {
     const i = id[NAME];
     const { name, value } = event;
     searchTwdForm[i][name] = value;
+  };
+
+  const handleCheckboxChange = (event) => {
+    const { name } = event.currentTarget;
+    searchTwdForm[name] = !searchTwdForm[name];
   };
 
   const handleDisciplinesChange = (name) => {
@@ -254,6 +260,15 @@ const TwdSearchForm = ({ error, setError }) => {
       )}
       <TwdSearchFormDate value={twdFormState[DATE]} onChange={handleChangeWithOpt} />
       <TwdSearchFormPlayers value={twdFormState[PLAYERS]} onChange={handleChangeWithOpt} />
+      <div className="flex justify-end">
+        <Checkbox
+          name={FINALIST}
+          value={FINALIST}
+          label="Include Finalists"
+          checked={twdFormState[FINALIST]}
+          onChange={handleCheckboxChange}
+        />
+      </div>
       {cryptCardBase && (
         <TwdSearchFormCrypt value={twdFormState[CRYPT]} form={searchTwdForm[CRYPT]} />
       )}

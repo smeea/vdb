@@ -40,10 +40,11 @@ uv run generate_amaranth_id.py
 mv amaranth_ids.min.json ../frontend/public/data/amaranth_ids.json
 
 # Update TWD and Card recommendations
+uv run generate_twd_from_archon.py
 uv run generate_twd_decks.py
 node generate_twd_decks_tags.js
 uv run generate_twd_cards_compatibility.py
 uv run generate_twd_cards_history.py
 uv run generate_tda_from_archon.py
-cp twd_decks.json twd_locations.json twd_players.json cards_compatibility.json tda.json ../backend/
+cp twd_decks.json twd_finalist_decks.json twd_locations.json twd_players.json cards_compatibility.json tda.json ../backend/
 mv twd_cards_history.min.json ../frontend/public/data/twd_cards_history.json

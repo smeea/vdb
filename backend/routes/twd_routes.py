@@ -17,9 +17,15 @@ with open("twd_locations.json", "r") as twd_locations_file:
 with open("twd_players.json", "r") as twd_players_file:
     twd_players = json.load(twd_players_file)
 
-with open("twd_decks.json", "r") as twd_decks_file:
+with (
+    open("twd_decks.json", "r") as twd_decks_file,
+    open("twd_finalist_decks.json", "r") as twd_finalist_decks_file,
+):
     twd_decks = json.load(twd_decks_file)
-    for deck in twd_decks.values():
+    twd_finalist_decks = json.load(twd_finalist_decks_file)
+    twd_decks_with_finalist = twd_finalist_decks | twd_decks
+
+    for deck in twd_decks_with_finalist.values():
         deck["crypt"] = {}
         deck["library"] = {}
         for id, q in deck["cards"].items():
@@ -40,7 +46,9 @@ def sanitize_twd(d):
         "location": d["location"],
         "creation_date": d["creation_date"],
         "cards": d["cards"],
+        "link": d["link"],
         "tags": d["tags"],
+        "finalist": d["finalist"],
     }
 
     return deck
@@ -103,7 +111,7 @@ def get_twd_hof_players():
 @app.route("/api/twd/new/<int:quantity>", methods=["GET"])
 def get_new_twd_route(quantity):
     decks = []
-    sorted_decks = sorted(list(twd_decks.values()), key=lambda x: x["creation_date"], reverse=True)
+    sorted_decks = sorted(twd_decks.values(), key=lambda x: x["creation_date"], reverse=True)
     for i in range(quantity):
         deck = sorted_decks[i]
         decks.append(minify_twd(deck) if i > 9 else sanitize_twd(deck))
@@ -130,11 +138,9 @@ def get_random_twd_route(quantity):
 
 @app.route("/api/twd/<string:deckid>", methods=["GET"])
 def get_twd(deckid):
-    with open("twd_decks.json", "r") as twd_decks_file:
-        twd_decks = json.load(twd_decks_file)
-        deck = sanitize_twd(twd_decks[deckid])
+    deck = sanitize_twd(twd_decks[deckid])
 
-        return jsonify(deck)
+    return jsonify(deck)
 
 
 @app.route("/api/search/twd", methods=["POST"])
@@ -160,7 +166,10 @@ def search_twd_route():
     ]
     queries = [{"option": q, "value": request.json[q]} for q in query_priority if q in request.json]
 
-    result = search_decks(queries, twd_decks.values())
+    result = search_decks(
+        queries,
+        twd_decks_with_finalist.values() if request.json.get("finalist") else twd_decks.values(),
+    )
 
     matchInventory = request.json.get("matchInventory")
     if matchInventory:

@@ -5,7 +5,7 @@ import TagFill from "@icons/tag-fill.svg?react";
 import TrophyFill from "@icons/trophy-fill.svg?react";
 import { Link, useNavigate } from "react-router";
 import { TwdResultDescriptionTextTr, TwdResultTags } from "@/components";
-import { AUTHOR, CREATION_DATE, DECKID, EVENT, LOCATION, NAME, TAGS, TWD } from "@/constants";
+import { LINK, AUTHOR, CREATION_DATE, DECKID, EVENT, LOCATION, NAME, TAGS, TWD } from "@/constants";
 import { clearSearchForm, searchTwdForm, useApp } from "@/context";
 
 const TwdResultDescriptionText = ({ deck }) => {
@@ -37,7 +37,7 @@ const TwdResultDescriptionText = ({ deck }) => {
             <Link
               target="_blank"
               rel="noreferrer"
-              to={`https://www.vekn.net/event-calendar/event/${deck[DECKID]}`}
+              to={deck[LINK]}
             >
               {deck[EVENT]}
             </Link>
@@ -69,7 +69,9 @@ const TwdResultDescriptionText = ({ deck }) => {
           </TwdResultDescriptionTextTr>
         </tbody>
       </table>
-      {!isNarrow && <TwdResultTags tags={deck[TAGS]} />}
+    <div className="max-md:hidden">
+      <TwdResultTags tags={deck[TAGS]} />
+    </div>
     </>
   );
 };

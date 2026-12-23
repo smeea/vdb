@@ -24,6 +24,7 @@ def generate_twd(i):
         "players": i["event"]["players_count"] if i["event"]["players_count"] else "Unknown",
         "sect": None,
         "traits": [],
+        "finalist": bool(i.get("finalist")),
     }
 
     crypt = {}
@@ -67,7 +68,7 @@ def generate_twd(i):
                 if q / total_crypt_ex_ac > 0.33:
                     deck["traits"].append("star")
 
-            for d in c["disciplines"].keys():
+            for d in c["disciplines"]:
                 crypt_disciplines.add(d)
 
     for clan, q in clans.items():
@@ -82,7 +83,7 @@ def generate_twd(i):
             deck["sect"] = sect
 
     deck["capacity"] = round(total_capacity_ex_ac / total_crypt_ex_ac, 1)
-    deck["disciplines"] = sorted(list(disciplines))
+    deck["disciplines"] = sorted(disciplines)
 
     for card in i["cards"]:
         id = card["id"]
@@ -132,18 +133,17 @@ with (
     open("twda.json", "r") as twda_input,
     open("twda_archon.json", "r") as twda_archon_input,
     open("twd_decks.json", "w") as twd_decks_file,
+    open("twd_finalist_decks.json", "w") as twd_finalist_decks_file,
     open("twd_locations.json", "w") as twd_locations_file,
     open("twd_players.json", "w") as twd_players_file,
 ):
     decks = []
     decks_by_id = {}
+    decks_by_id_finalist = {}
 
     twda_krcg = json.load(twda_input)
     twda_archon = json.load(twda_archon_input)
-
     twda = (twda_archon | twda_krcg).values()
-
-    total = len(twda)
 
     pool = multiprocessing.Pool(processes=4)
     decks = pool.map(generate_twd, twda)
@@ -152,13 +152,17 @@ with (
         if len(deck["deckid"]) == 9:
             deck["deckid"] = f"{deck['deckid']}0"
 
-        decks_by_id[deck["deckid"]] = deck
+        if deck["finalist"]:
+            decks_by_id_finalist[deck["deckid"]] = deck
+        else:
+            decks_by_id[deck["deckid"]] = deck
 
     json.dump(decks_by_id, twd_decks_file, indent=4, separators=(",", ":"))
+    json.dump(decks_by_id_finalist, twd_finalist_decks_file, indent=4, separators=(",", ":"))
 
-    cities = set(())
-    countries = set(())
-    players = set(())
+    cities = set()
+    countries = set()
+    players = set()
 
     for i in twda:
         place = i["event"]["place"].split(", ")

@@ -10,7 +10,7 @@ import {
   TwdResultLibraryKeyCardsTable,
   TwdResultTags,
 } from "@/components";
-import { CARDS, CRYPT, LIBRARY, TAGS } from "@/constants";
+import { FINALIST, CARDS, CRYPT, LIBRARY, TAGS } from "@/constants";
 import { useApp } from "@/context";
 import { useDeckLibrary } from "@/hooks";
 import { parseDeck } from "@/utils";
@@ -35,7 +35,7 @@ const TwdDeck = ({ deck, inPda, inTda }) => {
           ) : (
             <TwdResultDescription deck={parsedDeck} />
           )}
-          <div className="flex px-2 sm:hidden">
+          <div className="flex items-center max-sm:px-2 md:hidden">
             <div className="basis-4/9">
               <TwdResultTags tags={parsedDeck[TAGS]} />
             </div>

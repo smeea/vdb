@@ -73,5 +73,6 @@
   "matchV5": {
     "crypt": "any",
     "library": "any"
-  }
+  },
+  "finalist": false
 }

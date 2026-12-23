@@ -103,9 +103,6 @@ with (
             "isNC": t["rank"] in ["National Championship", "Continental Championship"],
         }
 
-        # if e["info"]["date"] is None:
-        #     print("WRONG DATE: ", tuid)
-
     for tuid, dks in decks.items():
         for uuid, deck in dks.items():
             idx = next((i for i, d in enumerate(data[tuid]["players"]) if d["uuid"] == uuid), None)

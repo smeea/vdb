@@ -36,6 +36,7 @@ import { deepClone } from "@/utils";
 
 const sanitizeFormState = (target, state) => {
   const input = deepClone(state);
+
   let forms = [];
 
   switch (target) {
@@ -101,7 +102,7 @@ const sanitizeFormState = (target, state) => {
   switch (target) {
     case PDA:
     case TWD:
-      forms = [MATCH_INVENTORY, MATCH_V5];
+    forms = [MATCH_INVENTORY, MATCH_V5];
       break;
     default:
       forms = [];
@@ -215,7 +216,7 @@ const sanitizeFormState = (target, state) => {
       !input[k] ||
       input[k].length === 0 ||
       (input[k].value && input[k].value.length === 0) ||
-      Object.keys(input[k]).length === 0
+      (typeof input[k] === "object" && Object.keys(input[k]).length === 0)
     ) {
       delete input[k];
     }
