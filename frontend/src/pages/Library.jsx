@@ -4,6 +4,7 @@ import { twMerge } from "tailwind-merge";
 import { useSnapshot } from "valtio";
 import {
   ButtonFloatAdd,
+  ButtonFloatInventory,
   ButtonFloatClose,
   ButtonFloatDeckOrSearch,
   DeckSelectorAndDisplay,
@@ -99,6 +100,7 @@ const Library = () => {
       <Activity mode={showFloatingButtons && showResultCol ? "visible" : "hidden"}>
         <ButtonFloatClose className="sm:hidden" handleClose={handleClear} />
         <ButtonFloatAdd className="sm:hidden" />
+        <ButtonFloatInventory className="sm:hidden" position="top" />
       </Activity>
     </div>
   );

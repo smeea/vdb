@@ -198,6 +198,7 @@ export { default as ButtonCloseModal } from "./misc/ButtonCloseModal.jsx";
 export { default as ButtonFloatAdd } from "./misc/ButtonFloatAdd.jsx";
 export { default as ButtonFloatClose } from "./misc/ButtonFloatClose.jsx";
 export { default as ButtonFloatDeckOrSearch } from "./misc/ButtonFloatDeckOrSearch.jsx";
+export { default as ButtonFloatInventory } from "./misc/ButtonFloatInventory.jsx";
 export { default as ButtonFloatMenu } from "./misc/ButtonFloatMenu.jsx";
 export { default as ButtonFloatSearch } from "./misc/ButtonFloatSearch.jsx";
 export { default as ButtonPlayableBy } from "./misc/ButtonPlayableBy.jsx";

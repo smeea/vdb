@@ -6,6 +6,7 @@ import { useSnapshot } from "valtio";
 import {
   ButtonClose,
   ButtonFloatClose,
+  ButtonFloatInventory,
   ErrorMessage,
   FlexGapped,
   Header,
@@ -263,6 +264,9 @@ const Tda = () => {
           </FlexGapped>
         </Activity>
       </FlexGapped>
+      {!showForm && decks && info && (
+        <ButtonFloatInventory className="sm:hidden" position="middle" />
+      )}
       {!showForm && decks && info && (
         <ButtonFloatClose className="sm:hidden" handleClose={handleClear} />
       )}
