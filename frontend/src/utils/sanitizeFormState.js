@@ -31,6 +31,7 @@ import {
   TWD,
   TYPE,
   VALUE,
+  FINALIST,
 } from "@/constants";
 import { deepClone } from "@/utils";
 
@@ -220,6 +221,19 @@ const sanitizeFormState = (target, state) => {
     ) {
       delete input[k];
     }
+  });
+
+  switch (target) {
+    case TWD:
+      forms = [FINALIST];
+      break;
+    default:
+      forms = [];
+  }
+  forms.forEach((i) => {
+    if (Object.keys(input).length === 1 && i in input) {
+      delete input[i];
+    };
   });
 
   return input;
