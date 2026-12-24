@@ -1,148 +1,4 @@
 {
-    "SXNM3N_5878888": {
-        "author": "5878888",
-        "cards": {
-            "100199": 3,
-            "100236": 3,
-            "100362": 3,
-            "100401": 5,
-            "100492": 1,
-            "100518": 3,
-            "100588": 2,
-            "100620": 1,
-            "100680": 3,
-            "100687": 5,
-            "100788": 10,
-            "100824": 1,
-            "100845": 11,
-            "100903": 1,
-            "100984": 6,
-            "101125": 5,
-            "101139": 2,
-            "101259": 2,
-            "101292": 2,
-            "101321": 2,
-            "101578": 2,
-            "101613": 4,
-            "101712": 4,
-            "101913": 4,
-            "102323": 1,
-            "102330": 4,
-            "201533": 1,
-            "201634": 2,
-            "201735": 4,
-            "201743": 1,
-            "201751": 3,
-            "201796": 1
-        },
-        "cardtypes_ratio": {
-            "master": 0.18,
-            "action modifier": 0.4,
-            "reaction": 0.13,
-            "action": 0.17,
-            "equipment": 0.01,
-            "combat": 0.07,
-            "action modifier/combat": 0.04
-        },
-        "clan": "Cathari",
-        "creation_date": "2026-12-12",
-        "deckid": "SXNM3N_5878888",
-        "description": "Unknown",
-        "event": "Sarrafada Natalina",
-        "url": "https://archon.vekn.net/tournaments/01a26465-91b9-701e-9793-9fdc4e298236",
-        "location": "Poços de Caldas, Brazil",
-        "name": "Beijos Mineiros",
-        "players": 9,
-        "sect": "Sabbat",
-        "traits": [
-            "star"
-        ],
-        "finalist": true,
-        "capacity": 7.3,
-        "disciplines": [],
-        "crypt_total": 12,
-        "library_total": 90,
-        "v5_crypt": 1,
-        "v5_library": 0.98,
-        "tags": {
-            "superior": [],
-            "base": [
-                "accel",
-                "bleed",
-                "stealth"
-            ]
-        }
-    },
-    "13277_3830008": {
-        "author": "3830008",
-        "cards": {
-            "100059": 1,
-            "100106": 11,
-            "100364": 4,
-            "100400": 4,
-            "100414": 1,
-            "100418": 1,
-            "100617": 1,
-            "100687": 2,
-            "100727": 2,
-            "100769": 5,
-            "100788": 6,
-            "101035": 4,
-            "101056": 2,
-            "101125": 4,
-            "101353": 3,
-            "101500": 4,
-            "101567": 1,
-            "101762": 1,
-            "102076": 3,
-            "102097": 2,
-            "102121": 3,
-            "102270": 1,
-            "200235": 1,
-            "200422": 1,
-            "200520": 5,
-            "200538": 1,
-            "201022": 1,
-            "201060": 1,
-            "201141": 1,
-            "201243": 1
-        },
-        "cardtypes_ratio": {
-            "political action": 0.14,
-            "master": 0.27,
-            "action modifier": 0.36,
-            "action": 0.17,
-            "equipment": 0.06
-        },
-        "clan": null,
-        "creation_date": "2026-06-06",
-        "deckid": "13277_3830008",
-        "description": "Giotto Princes\n",
-        "event": "Liga Andaluza 2025/26 J7 Málaga",
-        "url": "https://archon.vekn.net/tournaments/019f1a1a-e5a1-738a-9273-3f9ff0f1b354",
-        "location": "Málaga, Spain",
-        "name": "Unknown",
-        "players": 23,
-        "sect": null,
-        "traits": [
-            "star"
-        ],
-        "finalist": true,
-        "capacity": 6.8,
-        "disciplines": [],
-        "crypt_total": 12,
-        "library_total": 66,
-        "v5_crypt": 0,
-        "v5_library": 0.64,
-        "tags": {
-            "superior": [
-                "vote"
-            ],
-            "base": [
-                "stealth"
-            ]
-        }
-    },
     "13599_4520003": {
         "author": "4520003",
         "cards": {
@@ -1830,6 +1686,91 @@
             ]
         }
     },
+    "T1ZAJQ_3830008": {
+        "author": "3830008",
+        "cards": {
+            "100058": 1,
+            "100266": 1,
+            "100401": 3,
+            "100491": 2,
+            "100495": 6,
+            "100518": 5,
+            "100573": 2,
+            "100723": 1,
+            "100765": 1,
+            "100801": 1,
+            "100845": 9,
+            "100852": 2,
+            "100897": 5,
+            "100959": 7,
+            "101056": 3,
+            "101256": 3,
+            "101384": 1,
+            "101418": 4,
+            "101578": 3,
+            "101743": 4,
+            "101774": 2,
+            "101775": 3,
+            "101798": 4,
+            "101945": 3,
+            "101993": 6,
+            "102063": 4,
+            "102121": 2,
+            "102299": 1,
+            "102390": 1,
+            "200085": 1,
+            "200160": 1,
+            "200203": 1,
+            "200435": 1,
+            "200857": 1,
+            "200878": 1,
+            "201086": 1,
+            "201104": 1,
+            "201452": 1,
+            "201513": 2,
+            "201517": 1
+        },
+        "cardtypes_ratio": {
+            "master": 0.16,
+            "action": 0.26,
+            "action modifier": 0.14,
+            "combat": 0.29,
+            "reaction": 0.09,
+            "political action": 0.03,
+            "action modifier/reaction": 0.03
+        },
+        "clan": "Lasombra",
+        "creation_date": "2026-12-12",
+        "deckid": "T1ZAJQ_3830008",
+        "description": "Unknown",
+        "event": "III JORNADA LIGA ANDALUZA - GRANADA",
+        "url": "https://archon.vekn.net/tournaments/01a24b8b-9f26-739d-96bb-082cc1b45b17",
+        "location": "Granada, Spain",
+        "name": "Lasombra",
+        "players": 12,
+        "sect": "Sabbat",
+        "traits": [
+            "star",
+            "monoclan"
+        ],
+        "finalist": true,
+        "capacity": 6.1,
+        "disciplines": [],
+        "crypt_total": 12,
+        "library_total": 90,
+        "v5_crypt": 0,
+        "v5_library": 0.71,
+        "tags": {
+            "superior": [
+                "vote"
+            ],
+            "base": [
+                "bleed",
+                "combat",
+                "rush"
+            ]
+        }
+    },
     "13273_3370036": {
         "author": "3370036",
         "cards": {
@@ -2870,6 +2811,87 @@
             "base": [
                 "stealth"
             ]
+        }
+    },
+    "Q89Y85_8930017": {
+        "author": "8930017",
+        "cards": {
+            "100058": 1,
+            "100085": 1,
+            "100366": 1,
+            "100406": 1,
+            "100485": 4,
+            "100519": 1,
+            "100588": 3,
+            "100617": 4,
+            "100652": 2,
+            "100687": 4,
+            "100725": 2,
+            "100777": 1,
+            "100824": 1,
+            "100903": 1,
+            "101125": 4,
+            "101144": 2,
+            "101199": 8,
+            "101265": 1,
+            "101321": 2,
+            "101429": 6,
+            "101896": 1,
+            "101913": 4,
+            "102052": 1,
+            "102166": 2,
+            "102247": 16,
+            "102254": 2,
+            "102264": 6,
+            "102265": 6,
+            "102353": 2,
+            "200076": 2,
+            "201670": 1,
+            "201672": 2,
+            "201675": 1,
+            "201681": 2,
+            "201683": 2,
+            "201692": 1,
+            "201783": 1
+        },
+        "cardtypes_ratio": {
+            "master": 0.18,
+            "reaction": 0.16,
+            "action modifier": 0.36,
+            "action": 0.22,
+            "equipment": 0.01,
+            "combat": 0.02,
+            "event": 0.01,
+            "action modifier/combat": 0.04
+        },
+        "clan": "Ravnos",
+        "creation_date": "2026-12-12",
+        "deckid": "Q89Y85_8930017",
+        "description": "Unknown",
+        "event": "Woody's Trophy VIIl,tercera jornada liga Madrid 26/27",
+        "url": "https://archon.vekn.net/tournaments/01a20ee8-b7a9-7256-86f6-0c584a99eec6",
+        "location": "Alcalá de Henares, Spain",
+        "name": "New Ravnos del Lianchi ",
+        "players": 29,
+        "sect": "Anarch",
+        "traits": [
+            "star",
+            "monoclan"
+        ],
+        "finalist": true,
+        "capacity": 5.5,
+        "disciplines": [],
+        "crypt_total": 12,
+        "library_total": 90,
+        "v5_crypt": 0.83,
+        "v5_library": 0.79,
+        "tags": {
+            "superior": [
+                "accel",
+                "bleed",
+                "stealth"
+            ],
+            "base": []
         }
     },
     "13723_1930003": {
@@ -6965,6 +6987,84 @@
             ]
         }
     },
+    "Q89Y85_8830001": {
+        "author": "8830001",
+        "cards": {
+            "100236": 6,
+            "100243": 1,
+            "100435": 1,
+            "100518": 4,
+            "100545": 1,
+            "100588": 3,
+            "100598": 2,
+            "100645": 1,
+            "100657": 1,
+            "100680": 8,
+            "100788": 6,
+            "100824": 1,
+            "100845": 12,
+            "100984": 1,
+            "101019": 1,
+            "101143": 2,
+            "101223": 8,
+            "101238": 1,
+            "101256": 1,
+            "101259": 2,
+            "101309": 10,
+            "101321": 2,
+            "101419": 1,
+            "101439": 1,
+            "101536": 1,
+            "101578": 1,
+            "101949": 2,
+            "102062": 3,
+            "102121": 6,
+            "200242": 5,
+            "200508": 2,
+            "201621": 2,
+            "201634": 2,
+            "201751": 1
+        },
+        "cardtypes_ratio": {
+            "action modifier": 0.27,
+            "equipment": 0.02,
+            "master": 0.19,
+            "reaction": 0.34,
+            "action": 0.16,
+            "action modifier/reaction": 0.01,
+            "ally": 0.01
+        },
+        "clan": null,
+        "creation_date": "2026-12-12",
+        "deckid": "Q89Y85_8830001",
+        "description": "Unknown",
+        "event": "Woody's Trophy VIIl,tercera jornada liga Madrid 26/27",
+        "url": "https://archon.vekn.net/tournaments/01a20ee8-b7a9-7256-86f6-0c584a99eec6",
+        "location": "Alcalá de Henares, Spain",
+        "name": "Capuchin and Friends",
+        "players": 29,
+        "sect": null,
+        "traits": [
+            "star"
+        ],
+        "finalist": true,
+        "capacity": 9.7,
+        "disciplines": [],
+        "crypt_total": 12,
+        "library_total": 90,
+        "v5_crypt": 0.42,
+        "v5_library": 0.9,
+        "tags": {
+            "superior": [
+                "accel",
+                "bleed",
+                "block"
+            ],
+            "base": [
+                "stealth"
+            ]
+        }
+    },
     "13700_4460064": {
         "author": "4460064",
         "cards": {
@@ -7307,6 +7407,92 @@
             ],
             "base": [
                 "stealth"
+            ]
+        }
+    },
+    "84DKP1_5000020": {
+        "author": "5000020",
+        "cards": {
+            "100001": 1,
+            "100031": 1,
+            "100035": 1,
+            "100052": 1,
+            "100227": 2,
+            "100266": 3,
+            "100297": 1,
+            "100392": 3,
+            "100529": 4,
+            "100597": 7,
+            "100698": 1,
+            "100744": 2,
+            "100897": 2,
+            "100910": 3,
+            "101147": 2,
+            "101239": 1,
+            "101249": 1,
+            "101277": 2,
+            "101321": 3,
+            "101501": 3,
+            "101507": 5,
+            "101523": 2,
+            "101532": 4,
+            "101610": 3,
+            "101945": 5,
+            "101958": 1,
+            "101982": 4,
+            "101983": 4,
+            "102113": 2,
+            "102121": 2,
+            "102218": 5,
+            "102229": 3,
+            "102230": 5,
+            "102368": 1,
+            "201526": 1,
+            "201576": 2,
+            "201579": 2,
+            "201581": 1,
+            "201609": 1,
+            "201612": 1,
+            "201614": 2,
+            "201820": 2
+        },
+        "cardtypes_ratio": {
+            "equipment": 0.06,
+            "action modifier": 0.02,
+            "master": 0.16,
+            "combat": 0.46,
+            "action": 0.09,
+            "retainer": 0.01,
+            "reaction": 0.18,
+            "action modifier/combat": 0.03
+        },
+        "clan": "Brujah",
+        "creation_date": "2026-12-13",
+        "deckid": "84DKP1_5000020",
+        "description": "Combat",
+        "event": "The Devouring of the Childer",
+        "url": "https://archon.vekn.net/tournaments/01a254b0-7f48-7515-9009-207439fc4f8d",
+        "location": "Cape Town, South Africa",
+        "name": "Brujah Barons on Strike!",
+        "players": 12,
+        "sect": "Anarch",
+        "traits": [
+            "star",
+            "monoclan"
+        ],
+        "finalist": true,
+        "capacity": 6.3,
+        "disciplines": [],
+        "crypt_total": 12,
+        "library_total": 90,
+        "v5_crypt": 1,
+        "v5_library": 0.73,
+        "tags": {
+            "superior": [
+                "combat"
+            ],
+            "base": [
+                "rush"
             ]
         }
     },
@@ -9380,6 +9566,80 @@
                 "bleed"
             ],
             "base": [
+                "stealth"
+            ]
+        }
+    },
+    "SXNM3N_5878888": {
+        "author": "5878888",
+        "cards": {
+            "100199": 3,
+            "100236": 3,
+            "100362": 3,
+            "100401": 5,
+            "100492": 1,
+            "100518": 3,
+            "100588": 2,
+            "100620": 1,
+            "100680": 3,
+            "100687": 5,
+            "100788": 10,
+            "100824": 1,
+            "100845": 11,
+            "100903": 1,
+            "100984": 6,
+            "101125": 5,
+            "101139": 2,
+            "101259": 2,
+            "101292": 2,
+            "101321": 2,
+            "101578": 2,
+            "101613": 4,
+            "101712": 4,
+            "101913": 4,
+            "102323": 1,
+            "102330": 4,
+            "201533": 1,
+            "201634": 2,
+            "201735": 4,
+            "201743": 1,
+            "201751": 3,
+            "201796": 1
+        },
+        "cardtypes_ratio": {
+            "master": 0.18,
+            "action modifier": 0.4,
+            "reaction": 0.13,
+            "action": 0.17,
+            "equipment": 0.01,
+            "combat": 0.07,
+            "action modifier/combat": 0.04
+        },
+        "clan": "Cathari",
+        "creation_date": "2026-12-12",
+        "deckid": "SXNM3N_5878888",
+        "description": "Unknown",
+        "event": "Sarrafada Natalina",
+        "url": "https://archon.vekn.net/tournaments/01a26465-91b9-701e-9793-9fdc4e298236",
+        "location": "Poços de Caldas, Brazil",
+        "name": "Beijos Mineiros",
+        "players": 9,
+        "sect": "Sabbat",
+        "traits": [
+            "star"
+        ],
+        "finalist": true,
+        "capacity": 7.3,
+        "disciplines": [],
+        "crypt_total": 12,
+        "library_total": 90,
+        "v5_crypt": 1,
+        "v5_library": 0.98,
+        "tags": {
+            "superior": [],
+            "base": [
+                "accel",
+                "bleed",
                 "stealth"
             ]
         }

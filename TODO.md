@@ -1,6 +1,5 @@
 # FIX
 - Author in TWDA
-- Change Estel name
 
 # FIX ON HOLD
 
