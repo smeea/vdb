@@ -24,9 +24,9 @@ const TwdResultDescription = ({ deck }) => {
             title={deck[FINALIST] ? "Finalist" : "Winner"}
           >
             {deck[FINALIST] ? (
-              <ForkKnife width="18" height="18" viewBox="0 0 16 16" />
+              <ForkKnife width="17" height="17" viewBox="0 0 16 16" />
             ) : (
-              <TrophyFill width="15" height="15" viewBox="0 0 16 16" />
+              <TrophyFill width="14" height="14" viewBox="0 0 16 16" />
             )}
           </div>
         </div>
@@ -42,9 +42,9 @@ const TwdResultDescription = ({ deck }) => {
             title={deck[FINALIST] ? "Finalist" : "Winner"}
           >
             {deck[FINALIST] ? (
-              <ForkKnife width="18" height="18" viewBox="0 0 16 16" />
+              <ForkKnife width="17" height="17" viewBox="0 0 16 16" />
             ) : (
-              <TrophyFill width="15" height="15" viewBox="0 0 16 16" />
+              <TrophyFill width="14" height="14" viewBox="0 0 16 16" />
             )}
           </div>
         </div>

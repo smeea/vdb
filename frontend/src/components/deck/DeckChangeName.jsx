@@ -54,8 +54,23 @@ const DeckChangeName = ({ deck }) => {
           ${deck[IS_AUTHOR] || deck[IS_NON_EDITABLE] || deck[IS_PUBLIC] || isTwd ? "" : "border-r"}`}
       />
       {(deck[IS_PUBLIC] || isTwd) && (
-        <InputLabel title={deck[IS_PUBLIC] ? "Public Deck" : deck[FINALIST] ? "Tournament Finalist Deck" : "Tournament Winning Deck"} isLast>
-          {deck[IS_PUBLIC] ? <PeopleFill /> : deck[FINALIST] ? <ForkKnife /> : <TrophyFill />}
+        <InputLabel
+          title={
+            deck[IS_PUBLIC]
+              ? "Public Deck"
+              : deck[FINALIST]
+                ? "Tournament Finalist Deck"
+                : "Tournament Winning Deck"
+          }
+          isLast
+        >
+          {deck[IS_PUBLIC] ? (
+            <PeopleFill />
+          ) : deck[FINALIST] ? (
+            <ForkKnife width="19" height="19" viewBox="0 0 16 16" />
+          ) : (
+            <TrophyFill width="16" height="16" viewBox="0 0 16 16" />
+          )}
         </InputLabel>
       )}
       {deck[IS_NON_EDITABLE] && (
