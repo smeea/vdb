@@ -1,5 +1,5 @@
 {
-  "version": "2026-12-24",
+  "version": "2026-12-25",
   "changes": [
     "Add Online Archon (https://archon.vekn.net) entries to TWD. https://www.vekn.fr/decks/twd.htm is preffered as a source if event exist in both (entries there pass extra review for correctness). There are no player names from Online Archon yet, provided are VEKN IDs (working on it)",
     "Add Finalist checkbox to TWD to include finalist decks (uploaded to Online Archon) in the results. Get YOUR free fame NOW by uploading your decks (works retrospectively, there is no time window to be included)!",
