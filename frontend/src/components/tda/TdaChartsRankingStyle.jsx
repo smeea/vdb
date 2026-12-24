@@ -70,6 +70,13 @@ const TdaChartsRankingStyle = ({ info, decks, searchResults }) => {
       });
   });
 
+  const emptyRows = []
+  Object.entries(d).forEach(([name, data]) => {
+    const hasValue = data.reduce((acc, n) => acc + n[VALUE], 0);
+    if (!hasValue) emptyRows.push(name)
+  });
+  emptyRows.forEach(idx => {delete d[idx]})
+
   const data = deepClone(d);
 
   return (
