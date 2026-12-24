@@ -1,5 +1,16 @@
 [
   {
+    "version": "2026-12-24",
+    "changes": [
+      "Add Online Archon (https://archon.vekn.net) entries to TWD. https://www.vekn.fr/decks/twd.htm is preffered as a source if event exist in both (entries there pass extra review for correctness). There are no player names from Online Archon yet, provided are VEKN IDs (working on it)",
+      "Add Finalist checkbox to TWD to include finalist decks (uploaded to Online Archon) in the results. Get YOUR free fame NOW by uploading your decks (works retrospectively, there is no time window to be included)!",
+      "Add search by card name to Shared Inventory",
+      "Add floating inventory-mode button to mobile for some pages (where it is used the most). It wont show if your inventory is empty, so if you are not using Inventory and like to hide it just do Inventory -> Delete Inventory",
+      "Update rulings",
+      "Small fixes and improvements"
+    ]
+  },
+  {
     "version": "2026-12-06",
     "changes": [
       "Update TWD and TDA",

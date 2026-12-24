@@ -1,5 +1,6 @@
 # FIX
 - Author in TWDA
+- Names to TWDA instead of VEKN ID
 
 # FIX ON HOLD
 
