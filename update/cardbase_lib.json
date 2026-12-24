@@ -64050,7 +64050,7 @@
         "banned":"",
         "blood":0,
         "burn":"",
-        "clan":"Hecata ",
+        "clan":"Hecata",
         "conviction":0,
         "discipline":"",
         "id":102386,
@@ -72673,9 +72673,6 @@
         "requirement":"",
         "rulings":[],
         "set":{
-            "P":{
-                "R":true
-            },
             "V5SN":{
                 "NBr":"1"
             }
