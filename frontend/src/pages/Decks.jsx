@@ -91,16 +91,19 @@ const Decks = () => {
   const { hasPlaytest } = getRestrictions(deck);
 
   const getDeck = async () => {
-    const deckData = await loaderData[DECK].catch((e) => {
-      switch (e?.response.status) {
-        case 400:
-          setError("NO DECK WITH THIS ID");
-          break;
-        default:
-          setError("CONNECTION PROBLEM");
-      }
-      setDeck(undefined);
-    });
+    const deckData = await loaderData[DECK]
+          .catch((e) => {
+            switch (e?.response.status) {
+              case 400:
+                setError("NO DECK WITH THIS ID");
+                break;
+              default:
+                setError("CONNECTION PROBLEM");
+              }
+              setDeck(undefined);
+            })
+
+    if (!deckData) return
 
     setError(false);
     const cardsData = parseDeck(cryptCardBase, libraryCardBase, deckData[CARDS]);

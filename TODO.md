@@ -1,8 +1,6 @@
 # FIX
 - Author in TWDA
 - Change Estel name
-- Bad url error
-- Remove check_twd_report code
 
 # FIX ON HOLD
 
