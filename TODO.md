@@ -1,6 +1,7 @@
 # FIX
 - Author in TWDA
 - Names to TWDA instead of VEKN ID
+- New/Random TWD decks to respect Finalist checkbox
 
 # FIX ON HOLD
 
