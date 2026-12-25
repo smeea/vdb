@@ -9,12 +9,12 @@ import {
   CRYPT,
   CRYPT_COMPARE,
   DISCIPLINES_OR,
+  FINALIST,
   LIBRARY,
   LIBRARY_COMPARE,
   PDA,
   TEXT,
   TWD,
-  FINALIST,
   VOTES,
 } from "@/constants";
 

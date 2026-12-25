@@ -3,7 +3,7 @@ import json
 import math
 import pycountry
 
-PLAYERS_THRESHOLD = 8
+PLAYERS_THRESHOLD = 10
 
 with (
     gzip.open("archon.jsonl.gz", "rt", encoding="utf-8") as archon_file,

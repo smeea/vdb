@@ -3,16 +3,16 @@ import { useLoaderData, useLocation, useNavigate, useParams, useSearchParams } f
 import { useSnapshot } from "valtio";
 import {
   ButtonFloatClose,
-  ButtonFloatMenu,
   ButtonFloatInventory,
+  ButtonFloatMenu,
   DeckButtons,
   DeckCrypt,
   DeckDetails,
   DeckDraw,
   DeckImport,
-  DeckImportUrl,
   DeckImportBadCardsModal,
   DeckImportText,
+  DeckImportUrl,
   DeckLibrary,
   DeckMissingModalWrapper,
   DeckNewCardFloating,
@@ -91,19 +91,18 @@ const Decks = () => {
   const { hasPlaytest } = getRestrictions(deck);
 
   const getDeck = async () => {
-    const deckData = await loaderData[DECK]
-          .catch((e) => {
-            switch (e?.response.status) {
-              case 400:
-                setError("NO DECK WITH THIS ID");
-                break;
-              default:
-                setError("CONNECTION PROBLEM");
-              }
-              setDeck(undefined);
-            })
+    const deckData = await loaderData[DECK].catch((e) => {
+      switch (e?.response.status) {
+        case 400:
+          setError("NO DECK WITH THIS ID");
+          break;
+        default:
+          setError("CONNECTION PROBLEM");
+      }
+      setDeck(undefined);
+    });
 
-    if (!deckData) return
+    if (!deckData) return;
 
     setError(false);
     const cardsData = parseDeck(cryptCardBase, libraryCardBase, deckData[CARDS]);
@@ -276,7 +275,7 @@ const Decks = () => {
         />
       )}
       <div className="sm:hidden">
-        <ButtonFloatInventory position={isEditable ? "top" : "middle"}/>
+        <ButtonFloatInventory position={isEditable ? "top" : "middle"} />
       </div>
       <div className="lg:hidden">
         <ButtonFloatMenu />

@@ -213,7 +213,7 @@ const Tda = () => {
       <FlexGapped className="flex-col">
         {!(info && decks) && (
           <div className="flex min-h-[70vh] flex-col place-items-center justify-center">
-            <div className="flex flex-col max-sm:w-full max-sm:p-2 gap-4">
+            <div className="flex flex-col gap-4 max-sm:w-full max-sm:p-2">
               <TdaList setError={setError} />
               <Hr />
               <Header className="justify-center p-2">

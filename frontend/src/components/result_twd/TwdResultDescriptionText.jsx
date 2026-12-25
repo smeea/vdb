@@ -5,11 +5,11 @@ import TagFill from "@icons/tag-fill.svg?react";
 import TrophyFill from "@icons/trophy-fill.svg?react";
 import { Link, useNavigate } from "react-router";
 import { TwdResultDescriptionTextTr, TwdResultTags } from "@/components";
-import { URL, AUTHOR, CREATION_DATE, DECKID, EVENT, LOCATION, NAME, TAGS, TWD } from "@/constants";
+import { AUTHOR, CREATION_DATE, EVENT, LOCATION, NAME, TAGS, TWD, URL } from "@/constants";
 import { clearSearchForm, searchTwdForm, useApp } from "@/context";
 
 const TwdResultDescriptionText = ({ deck }) => {
-  const { isNarrow, isMobile } = useApp();
+  const { isMobile } = useApp();
   const navigate = useNavigate();
 
   const handleClick = (target, value) => {
@@ -34,11 +34,7 @@ const TwdResultDescriptionText = ({ deck }) => {
             iconed={isMobile}
             title={isMobile ? <TrophyFill /> : "Event:"}
           >
-            <Link
-              target="_blank"
-              rel="noreferrer"
-              to={deck[URL]}
-            >
+            <Link target="_blank" rel="noreferrer" to={deck[URL]}>
               {deck[EVENT]}
             </Link>
           </TwdResultDescriptionTextTr>
@@ -69,9 +65,9 @@ const TwdResultDescriptionText = ({ deck }) => {
           </TwdResultDescriptionTextTr>
         </tbody>
       </table>
-    <div className="max-md:hidden">
-      <TwdResultTags tags={deck[TAGS]} />
-    </div>
+      <div className="max-md:hidden">
+        <TwdResultTags tags={deck[TAGS]} />
+      </div>
     </>
   );
 };

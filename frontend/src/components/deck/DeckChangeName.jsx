@@ -5,7 +5,7 @@ import TagFill from "@icons/tag-fill.svg?react";
 import TrophyFill from "@icons/trophy-fill.svg?react";
 import { useEffect, useState } from "react";
 import { DeckFreezeButton, Input, InputLabel } from "@/components";
-import { FINALIST, DECK, DECKID, IS_AUTHOR, IS_NON_EDITABLE, IS_PUBLIC, NAME } from "@/constants";
+import { DECK, DECKID, FINALIST, IS_AUTHOR, IS_NON_EDITABLE, IS_PUBLIC, NAME } from "@/constants";
 import { deckUpdate } from "@/context";
 import { getIsEditable } from "@/utils";
 

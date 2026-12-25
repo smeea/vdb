@@ -1,11 +1,8 @@
-import { useSnapshot } from "valtio";
 import ArchiveFill from "@icons/archive-fill.svg?react";
+import { useSnapshot } from "valtio";
 import { ButtonFloat } from "@/components";
+import { CRYPT, LIBRARY } from "@/constants";
 import { inventoryStore, useApp } from "@/context";
-import {
-  CRYPT,
-  LIBRARY
-} from "@/constants";
 
 const ButtonFloatInventory = ({ position, className }) => {
   const { toggleInventoryMode, inventoryMode, showFloatingButtons } = useApp();

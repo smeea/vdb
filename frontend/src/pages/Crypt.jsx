@@ -5,8 +5,8 @@ import { useSnapshot } from "valtio";
 import {
   ButtonFloatAdd,
   ButtonFloatClose,
-  ButtonFloatInventory,
   ButtonFloatDeckOrSearch,
+  ButtonFloatInventory,
   CryptSearchForm,
   DeckSelectorAndDisplay,
   FlexGapped,

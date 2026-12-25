@@ -16,3 +16,4 @@
 # TECH IMPROVEMENTS
 - Refactor with useEffectEvent https://react.dev/learn/separating-events-from-effects#extracting-non-reactive-logic-out-of-effects
 - Add Flask-Limiter
+- Migrate to oxc react compiler (once stable), oxftm, oxlint

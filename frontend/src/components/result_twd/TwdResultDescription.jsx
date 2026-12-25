@@ -6,7 +6,7 @@ import {
   TwdResultDescriptionPlayers,
   TwdResultDescriptionText,
 } from "@/components";
-import { FINALIST, DECKID, PLAYERS } from "@/constants";
+import { DECKID, FINALIST, PLAYERS } from "@/constants";
 import { useApp } from "@/context";
 
 const TwdResultDescription = ({ deck }) => {
@@ -20,7 +20,7 @@ const TwdResultDescription = ({ deck }) => {
             <TwdResultDescriptionPlayers players={deck[PLAYERS]} />
           </div>
           <div
-            className="flex min-w-[28px] rounded items-center justify-center bg-bgSecondary dark:bg-darkGrayDark text-fgFourth dark:text-fgPrimaryDark m-0.5"
+            className="bg-bgSecondary dark:bg-darkGrayDark text-fgFourth dark:text-fgPrimaryDark m-0.5 flex min-w-[28px] items-center justify-center rounded"
             title={deck[FINALIST] ? "Finalist" : "Winner"}
           >
             {deck[FINALIST] ? (
@@ -38,7 +38,7 @@ const TwdResultDescription = ({ deck }) => {
             <TwdResultDescriptionPlayers players={deck[PLAYERS]} />
           </div>
           <div
-            className="flex min-w-[28px] rounded items-center justify-center bg-bgSecondary dark:bg-darkGrayDark text-fgFourth dark:text-fgPrimaryDark m-0.5"
+            className="bg-bgSecondary dark:bg-darkGrayDark text-fgFourth dark:text-fgPrimaryDark m-0.5 flex min-w-[28px] items-center justify-center rounded"
             title={deck[FINALIST] ? "Finalist" : "Winner"}
           >
             {deck[FINALIST] ? (

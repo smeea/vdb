@@ -1,6 +1,6 @@
 from flask import jsonify
-from api import app
 import json
+from api import app
 
 
 @app.route("/api/version", methods=["GET"])

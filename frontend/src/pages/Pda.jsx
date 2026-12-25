@@ -1,7 +1,14 @@
 import { Activity, useEffect, useState } from "react";
 import { useSearchParams } from "react-router";
 import { useSnapshot } from "valtio";
-import { ButtonFloatInventory, ButtonFloatClose, ErrorMessage, FlexGapped, PdaResult, PdaSearchForm } from "@/components";
+import {
+  ButtonFloatClose,
+  ButtonFloatInventory,
+  ErrorMessage,
+  FlexGapped,
+  PdaResult,
+  PdaSearchForm,
+} from "@/components";
 import { PDA } from "@/constants";
 import { searchResults, setPdaResults, useApp } from "@/context";
 
@@ -35,9 +42,7 @@ const Pda = () => {
         </Activity>
       </FlexGapped>
 
-      {pdaResults && (
-        <ButtonFloatInventory className="sm:hidden" position="middle" />
-      )}
+      {pdaResults && <ButtonFloatInventory className="sm:hidden" position="middle" />}
       {showFloatingButtons && pdaResults && (
         <ButtonFloatClose className="sm:hidden" handleClose={handleClear} />
       )}

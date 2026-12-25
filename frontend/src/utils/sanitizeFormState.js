@@ -9,6 +9,7 @@ import {
   DISCIPLINE,
   DISCIPLINES,
   DISCIPLINES_OR,
+  FINALIST,
   GROUP,
   LIBRARY,
   LIBRARY_TOTAL,
@@ -31,7 +32,6 @@ import {
   TWD,
   TYPE,
   VALUE,
-  FINALIST,
 } from "@/constants";
 import { deepClone } from "@/utils";
 
@@ -103,7 +103,7 @@ const sanitizeFormState = (target, state) => {
   switch (target) {
     case PDA:
     case TWD:
-    forms = [MATCH_INVENTORY, MATCH_V5];
+      forms = [MATCH_INVENTORY, MATCH_V5];
       break;
     default:
       forms = [];
@@ -233,7 +233,7 @@ const sanitizeFormState = (target, state) => {
   forms.forEach((i) => {
     if (Object.keys(input).length === 1 && i in input) {
       delete input[i];
-    };
+    }
   });
 
   return input;

@@ -10,7 +10,7 @@ import {
   TwdResultLibraryKeyCardsTable,
   TwdResultTags,
 } from "@/components";
-import { FINALIST, CARDS, CRYPT, LIBRARY, TAGS } from "@/constants";
+import { CARDS, CRYPT, LIBRARY, TAGS } from "@/constants";
 import { useApp } from "@/context";
 import { useDeckLibrary } from "@/hooks";
 import { parseDeck } from "@/utils";
