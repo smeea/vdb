@@ -183,7 +183,7 @@ const PdaSearchForm = ({ error, setError }) => {
     setIsLoading(true);
 
     archiveServices
-      .getNewDecks(q, true)
+      .getNewDecks(q)
       .catch((error) => handleError(error))
       .finally(() => setIsLoading(false));
   };

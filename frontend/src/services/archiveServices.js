@@ -11,6 +11,15 @@ export const search = (query, inPda = false) => {
     .then((data) => setResults(data));
 };
 
+export const getNewDecks = (q) => {
+  const url = `${import.meta.env.VITE_API_URL}/pda/new/${q}`;
+
+  return ky
+    .get(url)
+    .json()
+    .then((data) => setPdaResults(data));
+};
+
 export const getRandomDecks = (q, inPda = false) => {
   const url = `${import.meta.env.VITE_API_URL}/${inPda ? "pda" : "twd"}/random/${q}`;
   const setResults = inPda ? setPdaResults : setTwdResults;

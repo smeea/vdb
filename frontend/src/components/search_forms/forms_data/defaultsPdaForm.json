@@ -65,5 +65,7 @@
     "crypt": "any",
     "library": "any"
   },
-  "src": "any"
+  "src": "any",
+  "new": false,
+  "random": false
 }
