@@ -1,15 +1,13 @@
-from flask import jsonify, request, abort, session
-from flask_login import current_user
-from datetime import datetime
 import json
-import requests
 from random import random
+
+from flask import abort, jsonify, request
+from flask_login import current_user
+
+from api import app
+from hall_of_fame import get_hof_players
 from search_decks import search_decks
 from search_decks_components import match_inventory
-from hall_of_fame import get_hof_players
-from api import app
-from models import Deck
-
 
 with open("twd_locations.json", "r") as twd_locations_file:
     twd_locations = json.load(twd_locations_file)
@@ -84,17 +82,6 @@ def get_twd_hof_players():
     return jsonify(get_hof_players(twd_decks.values()))
 
 
-@app.route("/api/twd/new/<int:quantity>", methods=["GET"])
-def get_new_twd_route(quantity):
-    decks = []
-    sorted_decks = sorted(twd_decks.values(), key=lambda x: x["creation_date"], reverse=True)
-    for i in range(quantity):
-        deck = sorted_decks[i]
-        decks.append(minify_twd(deck) if i > 9 else sanitize_twd(deck))
-
-    return jsonify(decks)
-
-
 @app.route("/api/twd/random/<int:quantity>", methods=["GET"])
 def get_random_twd_route(quantity):
     all_decks = list(twd_decks.values())
@@ -141,11 +128,18 @@ def search_twd_route():
         "matchV5",
     ]
     queries = [{"option": q, "value": request.json[q]} for q in query_priority if q in request.json]
+    decks = twd_decks_with_finalist.values() if request.json.get("finalist") else twd_decks.values()
+    result = []
 
-    result = search_decks(
-        queries,
-        twd_decks_with_finalist.values() if request.json.get("finalist") else twd_decks.values(),
-    )
+    if "new" in request.json:
+        sorted_decks = sorted(decks, key=lambda x: x["creation_date"], reverse=True)
+        for i in range(request.json["new"]):
+            result.append(sorted_decks[i])
+    else:
+        result = search_decks(
+            queries,
+            decks,
+        )
 
     matchInventory = request.json.get("matchInventory")
     if matchInventory:

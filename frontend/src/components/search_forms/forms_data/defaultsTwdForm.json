@@ -74,5 +74,7 @@
     "crypt": "any",
     "library": "any"
   },
-  "finalist": false
+  "finalist": false,
+  "new": false,
+  "random": false
 }

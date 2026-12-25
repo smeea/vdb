@@ -71,11 +71,13 @@ const TwdSearchForm = ({ error, setError }) => {
 
   useEffect(() => {
     if (query) {
-      Object.keys(query).forEach((i) => {
-        searchTwdForm[i] = query[i];
-      });
-      if (query[RANDOM]) searchRandom(query[RANDOM]);
-      if (query[NEW]) searchNew(query[NEW]);
+      if (RANDOM in query) {
+        searchRandom(query[RANDOM]);
+      } else {
+        Object.keys(query).forEach((i) => {
+          searchTwdForm[i] = query[i];
+        });
+      }
     }
   }, []);
 
@@ -83,7 +85,7 @@ const TwdSearchForm = ({ error, setError }) => {
     if (!isMobile && cryptCardBase && libraryCardBase) {
       const sanitizedForm = sanitizeFormState(TWD, twdFormState);
       if (Object.keys(sanitizedForm).length === 0) {
-        if (query && !(query[RANDOM] || query[NEW])) setSearchParams();
+        if (query && !query[RANDOM]) setSearchParams();
         setError(false);
       } else if (!searchTwdForm[EVENT] || searchTwdForm[EVENT].length > 2) {
         processSearch();
@@ -91,7 +93,7 @@ const TwdSearchForm = ({ error, setError }) => {
     } else if (
       isMobile &&
       query &&
-      !(query[RANDOM] || query[NEW]) &&
+      !query[RANDOM] &&
       twdFormState &&
       cryptCardBase &&
       libraryCardBase
@@ -183,24 +185,12 @@ const TwdSearchForm = ({ error, setError }) => {
   };
 
   const getNew = (q) => {
-    setSearchParams({ q: JSON.stringify({ new: q }) });
-    searchNew(q);
-  };
-
-  const searchNew = (q) => {
-    setError(false);
-    setIsLoading(true);
-
-    archiveServices
-      .getNewDecks(q)
-      .catch((error) => handleError(error))
-      .finally(() => setIsLoading(false));
+    searchTwdForm[NEW] = q;
   };
 
   const searchRandom = (q) => {
     setError(false);
     setIsLoading(true);
-
     archiveServices
       .getRandomDecks(q)
       .catch((error) => handleError(error))

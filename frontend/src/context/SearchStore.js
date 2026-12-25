@@ -9,7 +9,6 @@ import {
   CRYPT,
   CRYPT_COMPARE,
   DISCIPLINES_OR,
-  FINALIST,
   LIBRARY,
   LIBRARY_COMPARE,
   PDA,
@@ -87,8 +86,6 @@ export const clearSearchForm = (target) => {
       });
       break;
     case TWD:
-      searchCryptForm[FINALIST] = false;
-
       Object.keys(defaultsTwdForm).forEach((k) => {
         searchTwdForm[k] = structuredClone(defaultsTwdForm[k]);
       });
