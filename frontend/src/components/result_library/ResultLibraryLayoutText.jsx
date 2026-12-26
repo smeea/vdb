@@ -29,6 +29,7 @@ import {
   REQUIREMENT,
   TRIFLE,
   TYPE,
+  V5,
 } from "@/constants";
 import { useApp } from "@/context";
 
@@ -93,6 +94,11 @@ const ResultLibraryLayoutText = ({ card, handleClose, noClose, inPopover, noWarn
           </div>
           {card[AKA] && <ResultNameAka card={card} />}
         </div>
+        {card[V5] && (
+          <div className="bg-bgButton dark:bg-bgButtonDark max-h-[26px] rounded-sm px-1.5 py-1 text-sm font-bold">
+            V5
+          </div>
+        )}
         <div
           className={
             noClose || inPopover || isNarrow

@@ -19,7 +19,14 @@ const ResultLayoutTextCommon = ({ handleClose, card, inPopover, setIsHotkeysDisa
     <div className="flex flex-col gap-3">
       <div className="flex gap-2">
         <div className="text-fgSecondary dark:text-fgSecondaryDark font-bold">Sets:</div>
-        <ResultLayoutTextSets card={card} />
+        <div className="flex w-full justify-between gap-2">
+          <ResultLayoutTextSets card={card} />
+          {card[ID] > 200000 && card[V5] && (
+            <div className="bg-bgButton dark:bg-bgButtonDark max-h-[26px] rounded-sm px-1.5 py-1 text-sm font-bold">
+              V5
+            </div>
+          )}
+        </div>
       </div>
       {Object.keys(card[RULINGS]).length > 0 && (
         <div className="flex flex-col gap-1">
@@ -36,7 +43,7 @@ const ResultLayoutTextCommon = ({ handleClose, card, inPopover, setIsHotkeysDisa
           <ResultLayoutTextRulings rulings={card[RULINGS]} />
         </div>
       )}
-      <div className="flex justify-between gap-2">
+      {!inPopover && (
         <div className="flex gap-2">
           <div className="text-fgSecondary dark:text-fgSecondaryDark font-bold">Artist:</div>
           <div className="flex flex-wrap gap-x-2.5 gap-y-0.5">
@@ -47,14 +54,7 @@ const ResultLayoutTextCommon = ({ handleClose, card, inPopover, setIsHotkeysDisa
             />
           </div>
         </div>
-        {card[V5] && (
-          <div className="flex items-end">
-            <div className="bg-bgButton dark:bg-bgButtonDark max-h-[26px] rounded-sm px-1.5 py-1 text-sm font-bold">
-              V5
-            </div>
-          </div>
-        )}
-      </div>
+      )}
       {!isPlaytest && !inPopover && inventoryMode && (
         <>
           <Hr />
