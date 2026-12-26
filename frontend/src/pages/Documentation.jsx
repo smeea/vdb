@@ -415,6 +415,14 @@ const Documentation = () => {
               other cards of the deck will continue to be of the deck status
             </p>
           </div>
+          <SubTitle>Missing / surplus</SubTitle>
+          <p>
+            Normally VDB calculate missing cards or surplus based on the cards used in (non-virtual)
+            decks only. You can change it behavior for each card by selecting different Target
+            (default "disabled" is exact used-cards approach) - to set surplus you want to have on
+            top of cards you use, or to set particular target quantity regardless of what you use in
+            the decks.
+          </p>
         </div>
 
         <div className="flex flex-col gap-1">

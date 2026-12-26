@@ -5,8 +5,6 @@
 # FIX ON HOLD
 
 # FEATURES
-- Inventory target documentation
-- Missing to show cards for decks in cart
 - Search deck/missing in shared inventory
 
 # FEATURES ON HOLD
