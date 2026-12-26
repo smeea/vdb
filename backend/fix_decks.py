@@ -1,6 +1,7 @@
+import json
+
 from api import app, db
 from models import Deck
-import json
 
 with open("../frontend/public/data/cardbase_crypt.json", "r") as crypt_file:
     crypt_db = json.load(crypt_file)

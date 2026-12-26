@@ -1,7 +1,8 @@
-from flask import jsonify
 import json
-from api import app
 
+from flask import jsonify
+
+from api import app
 
 with open("tda.json", "r") as tda_file:
     tda = json.load(tda_file)

@@ -1,5 +1,7 @@
 import json
+
 from flask_login import current_user
+
 from models import Deck
 
 with open("twd_decks.json", "r") as twd_decks_file:
@@ -32,13 +34,11 @@ def get_decks_by_crypt(crypt_request, decks):
                     counter += 1
 
             elif m == "lt":
-                if q:
-                    if card in deck["crypt"] and deck["crypt"][card] <= q:
+                if q and card in deck["crypt"] and deck["crypt"][card] <= q:
                         counter += 1
 
-            elif m == "lt0":
-                if card in deck["crypt"] and deck["crypt"][card] <= q or card not in deck["crypt"]:
-                    counter += 1
+            elif m == "lt0" and card in deck["crypt"] and deck["crypt"][card] <= q or card not in deck["crypt"]:
+                counter += 1
 
         if counter == cards_counter:
             match_decks.append(deck)
@@ -69,16 +69,10 @@ def get_decks_by_library(library_request, decks):
                     counter += 1
 
             elif m == "lt":
-                if q:
-                    if card in deck["library"] and deck["library"][card] <= q:
+                if q and card in deck["library"] and deck["library"][card] <= q:
                         counter += 1
 
-            elif m == "lt0":
-                if (
-                    card in deck["library"]
-                    and deck["library"][card] <= q
-                    or card not in deck["library"]
-                ):
+            elif m == "lt0" and card in deck["library"] and deck["library"][card] <= q or card not in deck["library"]:
                     counter += 1
 
         if counter == cards_counter:
@@ -97,8 +91,8 @@ def get_decks_by_author(author, decks):
 
 
 def get_decks_by_location(location, decks):
-    country = location["country"] if "country" in location else ""
-    city = location["city"] if "city" in location else ""
+    country = location.get("country", "")
+    city = location.get("city", "")
     match_decks = []
     for deck in decks:
         if deck["location"].startswith(city) and deck["location"].endswith(country):
@@ -147,12 +141,11 @@ def get_decks_by_clan(value, decks):
     match_decks = []
     for deck in decks:
         for clan in clans:
-            if logic == "or":
-                if deck["clan"] and deck["clan"].lower() == clan:
-                    match_decks.append(deck)
-            if logic == "not":
-                if not deck["clan"] or deck["clan"].lower() != clan:
-                    match_decks.append(deck)
+            if logic == "or" and deck["clan"] and deck["clan"].lower() == clan:
+                match_decks.append(deck)
+
+            if logic == "not" and not deck["clan"] or deck["clan"].lower() != clan:
+                match_decks.append(deck)
 
     return match_decks
 
@@ -163,12 +156,11 @@ def get_decks_by_sect(value, decks):
     match_decks = []
     for deck in decks:
         for sect in sects:
-            if logic == "or":
-                if deck["sect"] and deck["sect"].lower() == sect:
-                    match_decks.append(deck)
-            if logic == "not":
-                if not deck["sect"] or deck["sect"].lower() != sect:
-                    match_decks.append(deck)
+            if logic == "or" and deck["sect"] and deck["sect"].lower() == sect:
+                match_decks.append(deck)
+
+            if logic == "not" and not deck["sect"] or deck["sect"].lower() != sect:
+                match_decks.append(deck)
 
     return match_decks
 
@@ -197,7 +189,7 @@ def get_decks_by_disciplines(disciplines, decks):
 
     for deck in decks:
         counter = 0
-        for discipline in disciplines.keys():
+        for discipline in disciplines:
             if discipline in deck["disciplines"]:
                 counter += 1
 
@@ -238,7 +230,7 @@ def get_decks_by_cardtypes(cardtype_input, decks):
 
 def get_decks_by_capacity(capacity_input, decks):
     capacity_brackets = []
-    for k in capacity_input.keys():
+    for k in capacity_input:
         capacity_brackets.append([int(i) for i in k.split("-")])
 
     match_cards = []
@@ -257,7 +249,7 @@ def get_decks_by_traits(traits, decks):
     for deck in decks:
         counter = 0
 
-        for trait in traits.keys():
+        for trait in traits:
             if trait in deck["traits"]:
                 counter += 1
 
@@ -289,7 +281,7 @@ def get_decks_by_src(src, decks):
 
 def get_decks_by_libraryTotal(total_input, decks):
     total_brackets = []
-    for k in total_input.keys():
+    for k in total_input:
         total_brackets.append([int(i) for i in k.split("-")])
 
     match_cards = []
@@ -356,13 +348,11 @@ def get_decks_by_matchV5(request, decks):
     match_decks = []
 
     for deck in decks:
-        if crypt_ratio:
-            if deck["v5_crypt"] < crypt_ratio:
-                continue
+        if crypt_ratio and deck["v5_crypt"] < crypt_ratio:
+            continue
 
-        if library_ratio:
-            if deck["v5_library"] < library_ratio:
-                continue
+        if library_ratio and deck["v5_library"] < library_ratio:
+            continue
 
         match_decks.append(deck)
 

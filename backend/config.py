@@ -1,11 +1,13 @@
 import os
+
 from dotenv import load_dotenv
 
 basedir = os.path.abspath(os.path.dirname(__file__))
 load_dotenv()
 
 
-class Config(object):
+
+class Config:
     # SECRET_KEY is used for cookie session signature.
     # PLAYTEST_KEY is used for playtest access.
     # You should set both in backend/.env file (create it).

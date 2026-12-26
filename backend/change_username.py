@@ -1,13 +1,13 @@
+from sys import argv, exit
+
 from api import app, db
 from models import User
-from sys import argv, exit
 
 if len(argv) <= 1:
     exit("need username as argument")
 
 old_name = argv[1].lower()
 new_name = argv[2].lower()
-
 
 with app.app_context():
     new_name_user = User.query.filter_by(username=new_name).first()

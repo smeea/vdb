@@ -1,13 +1,15 @@
-from flask import jsonify, request, abort
-from flask_login import current_user, login_required
-from datetime import date, datetime
 import json
-from nanoid import non_secure_generate
+from datetime import date, datetime
 from random import random
-from search_decks import search_decks
-from search_decks_components import match_inventory
+
+from flask import abort, jsonify, request
+from flask_login import current_user, login_required
+from nanoid import non_secure_generate
+
 from api import app, db, login
 from models import Deck
+from search_decks import search_decks
+from search_decks_components import match_inventory
 
 CRYPT_LIMIT = 40
 LIBRARY_LIMIT = 90
@@ -89,7 +91,7 @@ def get_missing_fields(source):
                 if c["q"] / total_crypt_ex_ac > 0.33:
                     deck["traits"].append("star")
 
-        for d in c["disciplines"].keys():
+        for d in c["disciplines"]:
             crypt_disciplines.add(d)
 
     for clan, q in clans.items():
@@ -107,7 +109,7 @@ def get_missing_fields(source):
 
     card_types = {}
 
-    for id, c in library.items():
+    for c in library.values():
         if c["type"] in card_types:
             card_types[c["type"]] += c["q"]
         else:
@@ -129,7 +131,7 @@ def get_missing_fields(source):
     for ct, q in card_types.items():
         deck["cardtypes_ratio"][ct.lower()] = q / deck["library_total"]
 
-    deck["disciplines"] = sorted(list(disciplines))
+    deck["disciplines"] = sorted(disciplines)
     deck["v5_crypt"] = round(crypt_v5_total / deck["crypt_total"], 2)
     deck["v5_library"] = round(library_v5_total / deck["library_total"], 2)
 
@@ -218,7 +220,6 @@ def get_pda_authors_route():
 @app.route("/api/search/pda", methods=["POST"])
 def search_pda_route():
     pda_decks = []
-    decks = []
     if request.json.get("src") in ["my-nonpublic", "my"]:
         decks = (
             Deck.query.filter(Deck.author == current_user).order_by(Deck.creation_date.desc()).all()
@@ -399,14 +400,12 @@ def delete_public_deck_route(child_id):
 def get_new_pda_route(quantity):
     decks = []
 
-    counter = 0
-    for d in (
+    for idx, d in enumerate(
         Deck.query.filter(Deck.public_parent != None).order_by(Deck.creation_date.desc()).all()
     ):
-        if counter == quantity:
+        if idx == quantity:
             break
 
-        counter += 1
         decks.append(sanitize_pda(d))
 
     return jsonify(decks)

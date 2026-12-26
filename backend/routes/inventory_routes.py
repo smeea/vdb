@@ -1,9 +1,11 @@
-from flask import jsonify, request, abort, Response
-from flask_login import current_user, login_required
-import json
 import copy
-from models import User
+import json
+
+from flask import Response, abort, jsonify, request
+from flask_login import current_user, login_required
+
 from api import app, db, login
+from models import User
 
 
 def parse_user_inventory(user_inventory):
@@ -128,7 +130,7 @@ def inventory_wishlist_update_route():
         for k, v in new_cards.items():
             k = int(k)
             payload = {}
-            target = merged_cards[k] if k in merged_cards else payload
+            target = merged_cards.get(k, payload)
             if "q" in v:
                 target["q"] = v["q"]
             if "logic" in v:

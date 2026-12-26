@@ -1,7 +1,8 @@
-from api import app, db
-from models import Deck
 import json
 import os
+
+from api import app, db
+from models import Deck
 
 with (
     open("../frontend/public/data/cardbase_crypt.json", "r") as crypt_file,

@@ -1,5 +1,7 @@
-from flask import jsonify
 import json
+
+from flask import jsonify
+
 from api import app
 
 

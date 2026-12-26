@@ -15,8 +15,8 @@ def get_hof_players(twd_decks):
         else:
             players_twd[deck["author"]].append(d)
 
-    for name in [n for n in players_twd.keys()]:
-        if len(players_twd[name]) < 5:
+    for name, decks in [*players_twd.items()]:
+        if len(decks) < 5:
             del players_twd[name]
 
     return players_twd

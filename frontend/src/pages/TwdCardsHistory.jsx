@@ -25,6 +25,7 @@ const TwdCardsHistory = () => {
   const crypt = {};
   const library = {};
   const players = {};
+  console.log();
 
   if (value && cryptCardBase && libraryCardBase) {
     Object.keys(value).forEach((cardid) => {

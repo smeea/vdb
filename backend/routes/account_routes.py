@@ -146,10 +146,10 @@ def account_create_route():
 @app.route("/api/account", methods=["PUT"])
 @login_required
 def account_update_route():
-    for k, v in request.json.items():
+    for k, val in request.json.items():
         match k:
             case "publicName":
-                current_user.public_name = request.json["publicName"]
+                current_user.public_name = val
                 db.session.commit()
                 return jsonify(success=True)
 
@@ -157,12 +157,12 @@ def account_update_route():
                 if not current_user.check_password(request.json["password"]):
                     abort(401)
 
-                current_user.email = request.json["email"]
+                current_user.email = val
                 db.session.commit()
                 return jsonify(success=True)
 
             case "inventory_key":
-                current_user.inventory_key = request.json["inventory_key"]
+                current_user.inventory_key = val
                 db.session.commit()
                 return jsonify(success=True)
 
@@ -171,7 +171,7 @@ def account_update_route():
                 for k, v in request.json["cards"].items():
                     cards[k] = { 'q': v }
                 current_user.inventory_surplus = cards
-                current_user.inventory_surplus_key = request.json["surplus_key"]
+                current_user.inventory_surplus_key = val
                 db.session.commit()
                 return jsonify(success=True)
 
@@ -179,7 +179,7 @@ def account_update_route():
                 if not current_user.check_password(request.json["password"]):
                     abort(401)
 
-                current_user.set_password(request.json["newPassword"])
+                current_user.set_password(val)
                 db.session.commit()
                 return jsonify(success=True)
 

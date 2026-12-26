@@ -1,9 +1,9 @@
-from werkzeug.security import generate_password_hash, check_password_hash
-from flask_login import UserMixin
 from datetime import datetime
 
-from api import db
-from api import login
+from flask_login import UserMixin
+from werkzeug.security import check_password_hash, generate_password_hash
+
+from api import db, login
 
 
 @login.user_loader
@@ -30,7 +30,7 @@ class User(UserMixin, db.Model):
     inventory_wishlist = db.Column(db.PickleType, default={})
 
     def __repr__(self):
-        return "<User {}>".format(self.username)
+        return f"<User {self.username}>"
 
     def set_password(self, password):
         self.password_hash = generate_password_hash(password)
@@ -73,4 +73,5 @@ class Deck(db.Model):
     v5_library = db.Column(db.Numeric(3, 2), default=0)
 
     def __repr__(self):
-        return "<Deck {}>".format(self.name)
+        return f"<Deck {self.name}>"
+

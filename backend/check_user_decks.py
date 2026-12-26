@@ -1,7 +1,8 @@
+import json
+from sys import argv, exit
+
 from api import app
 from models import User
-from sys import argv, exit
-import json
 
 with open("../frontend/public/data/cardbase_crypt.json", "r") as crypt_file:
     cardbase = json.load(crypt_file)

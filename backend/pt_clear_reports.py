@@ -1,12 +1,13 @@
+import copy
+
 from api import app, db
 from models import User
-import copy
 
 with app.app_context():
     for u in User.query.filter_by(playtester=True).all():
         if "cards" in u.playtest_report:
             cards = copy.deepcopy(u.playtest_report["cards"])
-            for id in u.playtest_report["cards"].keys():
+            for id in u.playtest_report["cards"]:
                 if not id.startswith("16") and not id.startswith("25"):
                     del cards[id]
             u.playtest_report["cards"] = copy.deepcopy(cards)

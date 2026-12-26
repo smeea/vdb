@@ -1,9 +1,11 @@
-from flask import jsonify, request, abort
-from flask_login import current_user, login_required
+import copy
 from datetime import date
+
+from flask import abort, jsonify, request
+from flask_login import current_user, login_required
+
 from api import app, db, login
 from models import User
-import copy
 
 
 @login.unauthorized_handler
@@ -107,12 +109,7 @@ def report_export_route(target, id):
     if not current_user.playtester:
         abort(401)
 
-    lang = (
-        current_user.playtest_profile["lang"]
-        if "lang" in current_user.playtest_profile
-        else "en-EN"
-    )
-
+    lang = current_user.playtest_profile.get("lang", "en-EN")
     reports = {}
     playtesters = (
         User.query.filter_by(playtester=True).all()

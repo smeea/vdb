@@ -1,12 +1,13 @@
+import copy
+
 from api import app, db
 from models import User
-import copy
 
 with app.app_context():
     for u in User.query.all():
         w = copy.deepcopy(u.inventory_wishlist)
 
-        for cardid in w.keys():
+        for cardid in w:
             if w[cardid].get('logic') == 'urplusFixed':
                 w[cardid]['logic'] = 'surplusFixed'
 

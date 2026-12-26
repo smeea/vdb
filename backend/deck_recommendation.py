@@ -14,13 +14,14 @@ CRYPT_RESULTS = 30
 LIBRARY_RESULTS = 40
 
 
+
 def deck_recommendation(cards):
     crypt = {}
     crypt_total = 0
     library = {}
 
     empty_cards = [k for k, v in cards.items() if v < 1]
-    playtest_cards = [k for k in cards.keys() if k > 210000 or (k > 110000 and k < 200000)]
+    playtest_cards = [k for k in cards if k > 210000 or (k > 110000 and k < 200000)]
     for k in set(empty_cards + playtest_cards):
         del cards[int(k)]
 
@@ -78,13 +79,13 @@ def deck_recommendation(cards):
             if r > 200000:
                 g = cardbase_crypt[str(r)]["group"]
 
-                for k in group_multiplier.keys():
+                for k, val in group_multiplier.items():
                     if g == "any" or k == "any":
                         pass
                     elif abs(int(k) - int(g)) <= 1:
-                        score = score * (1 + group_multiplier[k])
+                        score = score * (1 + val)
                     else:
-                        score = score * (1 - group_multiplier[k])
+                        score = score * (1 - val)
 
                 if r not in recommended_crypt:
                     recommended_crypt[r] = score

@@ -1,8 +1,9 @@
-from api import app, db
-from models import User
-from sys import argv, exit
 import random
 import string
+from sys import argv, exit
+
+from api import app, db
+from models import User
 
 if len(argv) <= 1:
     exit("need username as argument")
@@ -15,7 +16,7 @@ with app.app_context():
 
     if len(argv) == 2:
         if len(user.decks.all()) < 15:
-            print(f"Decks: {sorted([deck.name for deck in user.decks.all()])}", sep="\n")
+            print(f"Decks: {sorted([deck.name for deck in user.decks.all()])}")
         else:
             print(f"Decks: {len(user.decks.all())}")
             print(
@@ -29,7 +30,7 @@ with app.app_context():
                 )
             )
 
-        print("")
+        print()
         print(f"Username: '{user.username}'")
         print(f"Email: '{user.email}'")
         print(f"Inventory: '{len(user.inventory)}'")

@@ -1,10 +1,12 @@
-from flask import jsonify, request, abort
-from flask_login import current_user, login_required
-from datetime import date, datetime, timedelta
-from nanoid import non_secure_generate
 import json
-from deck_recommendation import deck_recommendation
+from datetime import date, datetime
+
+from flask import abort, jsonify, request
+from flask_login import current_user, login_required
+from nanoid import non_secure_generate
+
 from api import app, db, login
+from deck_recommendation import deck_recommendation
 from models import Deck
 
 
@@ -432,7 +434,7 @@ def create_branch_route(deckid):
             author_public_name=b["author"],
             description=b["description"],
             author=current_user,
-            tags=b["tags"] if "tags" in b else [],
+            tags=b.get("tags", []),
             master=deckid,
             cards=cards,
         )
