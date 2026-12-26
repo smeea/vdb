@@ -1,14 +1,24 @@
-from flask import jsonify, request, abort
-from flask_login import current_user, login_user, logout_user, login_required
+import os
+
+from dotenv import load_dotenv
+from flask import abort, jsonify, request
+from flask_limiter import Limiter
+from flask_limiter.util import get_remote_address
+from flask_login import current_user, login_required, login_user, logout_user
+
 from api import app, db, login
 from models import User
 from routes.decks_routes import parse_user_decks
 from routes.inventory_routes import parse_user_inventory
-import os
-from dotenv import load_dotenv
 
 load_dotenv()
 PLAYTEST_KEY = os.environ.get("PLAYTEST_KEY")
+
+limiter = Limiter(
+    get_remote_address,
+    app=app,
+    storage_uri="memory://",
+)
 
 
 @login.unauthorized_handler
@@ -17,6 +27,7 @@ def unauthorized_handler():
 
 
 @app.route("/api/login", methods=["POST"])
+@limiter.limit("50 per day")
 def login_route():
     user = User.query.filter_by(username=request.json["username"].lower()).first()
     if not user:
